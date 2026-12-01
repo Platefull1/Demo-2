@@ -166,27 +166,17 @@ after(async () => {
 });
 
 describe('GET /api/estoque/contagens — escopo por loja', () => {
-  it('Ahú e estoquecalenzano: só Ahú, mesma lista (incl. 6 abr–jul)', async () => {
+  it('Ahú: só Ahú (incl. 6 abr–jul)', async () => {
     asActor('calenzano.ahu@gmail.com');
     const ahu = await jsonOf(await GET());
-    asActor('estoquecalenzano@gmail.com');
-    const est = await jsonOf(await GET());
 
     assert.equal(ahu.status, 200);
-    assert.equal(est.status, 200);
     assert.ok(Array.isArray(ahu.body));
     assert.ok(ahu.body.length >= 6);
 
     for (const row of ahu.body) {
       assert.equal(storeSlugFromLojaNome(row.lojaNome), 'ahu');
     }
-    for (const row of est.body) {
-      assert.equal(storeSlugFromLojaNome(row.lojaNome), 'ahu');
-    }
-
-    const idsAhu = ahu.body.map((r: { id: string }) => r.id).sort();
-    const idsEst = est.body.map((r: { id: string }) => r.id).sort();
-    assert.deepEqual(idsAhu, idsEst);
 
     const abrJul = ahu.body.filter((r: { dataCriacao: string }) => {
       const m = monthOf(r.dataCriacao);
@@ -196,6 +186,29 @@ describe('GET /api/estoque/contagens — escopo por loja', () => {
       abrJul.length >= 6,
       `esperado ≥6 contagens Ahú abr–jul, obtido ${abrJul.length}`,
     );
+  });
+
+  it('estoquecalenzano: todas as lojas (contador multi-loja)', async () => {
+    asActor('estoquecalenzano@gmail.com');
+    const est = await jsonOf(await GET());
+    asActor('platefull.app@gmail.com');
+    const full = await jsonOf(await GET());
+
+    assert.equal(est.status, 200);
+    assert.equal(full.status, 200);
+
+    const estIds = est.body.map((r: { id: string }) => r.id).sort();
+    const fullIds = full.body.map((r: { id: string }) => r.id).sort();
+    assert.deepEqual(estIds, fullIds);
+
+    const slugs = new Set(
+      est.body.map((r: { lojaNome: string | null }) =>
+        storeSlugFromLojaNome(r.lojaNome),
+      ),
+    );
+    assert.ok(slugs.has('ahu'));
+    assert.ok(slugs.has('pilarzinho'));
+    assert.ok(slugs.has('portao'));
   });
 
   it('Pilarzinho: só Pilarzinho', async () => {
@@ -393,12 +406,17 @@ describe('Controles positivos', () => {
 });
 
 describe('CMV Real — access + escopo', () => {
-  it('estoquecalenzano: canView e escopo só Ahú', async () => {
+  it('estoquecalenzano: canView e escopo em todas as lojas', async () => {
     asActor('estoquecalenzano@gmail.com');
     const { status, body } = await jsonOf(await getCmvAccess());
     assert.equal(status, 200);
     assert.equal(body.canView, true);
-    assert.deepEqual(body.allowedStoreSlugs, ['ahu']);
+    assert.deepEqual(body.allowedStoreSlugs, [
+      'ahu',
+      'pilarzinho',
+      'portao',
+      'uberaba',
+    ]);
     assert.equal(body.lojaNaoConfigurada, false);
   });
 

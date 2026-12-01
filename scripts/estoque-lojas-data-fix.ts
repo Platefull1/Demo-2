@@ -3,7 +3,7 @@
  *
  * NÃO destrutivo:
  * - UPDATE de 6 contagens sem loja → lojaNome Ahú
- * - UPDATE estoquecalenzano: lojas=['ahu'], perfil='gerente_loja'
+ * - UPDATE estoquecalenzano: lojas=todas (ahu/pilarzinho/portao/uberaba), perfil='gerente_loja'
  * - INSERT das 4 permissões cmv_real.* (skipDuplicates)
  *
  * NÃO altera UserToolPermission (menor privilégio).
@@ -78,6 +78,8 @@ const CONTAGEM_IDS_SEM_LOJA = [
 const LOJA_NOME_AHU = 'CALENZANO AHÚ';
 
 const ESTOQUE_EMAIL = 'estoquecalenzano@gmail.com';
+/** Contador multi-loja: precisa selecionar qualquer unidade na contagem. */
+const ESTOQUE_LOJAS = ['ahu', 'pilarzinho', 'portao', 'uberaba'] as const;
 
 const CMV_PERMS_AHU = [
   'cmv_real.visualizar',
@@ -159,7 +161,7 @@ async function main() {
   console.log({
     email: ESTOQUE_EMAIL,
     memberId: est.id,
-    lojas: { antes: est.lojas, depois: ['ahu'] },
+    lojas: { antes: est.lojas, depois: [...ESTOQUE_LOJAS] },
     perfil: { antes: est.perfil, depois: 'gerente_loja' },
     cmv_real_permissions: {
       antes: permsAntes,
@@ -191,7 +193,7 @@ async function main() {
     await tx.rhTeamMember.update({
       where: { id: est.id },
       data: {
-        lojas: ['ahu'],
+        lojas: [...ESTOQUE_LOJAS],
         perfil: 'gerente_loja',
       },
     });
