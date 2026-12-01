@@ -60,10 +60,39 @@ export default function EstoqueVisaoGeralPage() {
     };
   }, []);
 
+  const lojasComContagemAtiva = new Set(
+    sessions
+      .filter((s) => s.status === 'em_andamento' && s.lojaNome)
+      .map((s) => s.lojaNome!.trim().toLowerCase()),
+  );
+
+  const lojasDisponiveisParaNova = (access?.lojas ?? []).filter(
+    (loja) => !lojasComContagemAtiva.has(loja.nome.trim().toLowerCase()),
+  );
+
   const handleIniciarComLoja = useCallback(
     async (lojaNome?: string) => {
       setShowLojaModal(false);
       setStartError(null);
+
+      const lojaNorm = typeof lojaNome === 'string' ? lojaNome.trim() : '';
+      if (!lojaNorm) {
+        setStartError('Selecione uma loja para iniciar a contagem.');
+        return;
+      }
+
+      const jaAtiva = sessions.some(
+        (s) =>
+          s.status === 'em_andamento' &&
+          s.lojaNome?.trim().toLowerCase() === lojaNorm.toLowerCase(),
+      );
+      if (jaAtiva) {
+        setStartError(
+          `Já existe uma contagem em andamento para "${lojaNorm}". Use Continuar nessa contagem ou escolha outra loja.`,
+        );
+        return;
+      }
+
       try {
         const insumosAtualizados = await refetch();
         const sessoesIniciais = construirSessoes(
@@ -71,11 +100,12 @@ export default function EstoqueVisaoGeralPage() {
           config,
           productOrder,
         );
+        // forceNew=false: sem ativa para esta loja (já validado acima) → cria nova
         const session = await iniciarContagem(
           sessoesIniciais,
           'Gerente',
           false,
-          lojaNome,
+          lojaNorm,
         );
         await flushPendingSavesAsync();
         router.push(`/estoque/contagem/${session.id}`);
@@ -86,6 +116,7 @@ export default function EstoqueVisaoGeralPage() {
       }
     },
     [
+      sessions,
       refetch,
       produtos,
       config,
@@ -105,17 +136,27 @@ export default function EstoqueVisaoGeralPage() {
       return;
     }
 
-    const opcoes = access?.lojas ?? [];
-    if (opcoes.length === 1) {
-      await handleIniciarComLoja(opcoes[0]!.nome);
-      return;
-    }
-    if (opcoes.length === 0) {
+    const todas = access?.lojas ?? [];
+    if (todas.length === 0) {
       setStartError(
         'Nenhuma loja permitida para o seu usuário. Peça ao administrador para conferir o perfil no RH.',
       );
       return;
     }
+
+    // Só oferece lojas que ainda não têm contagem em andamento
+    if (lojasDisponiveisParaNova.length === 0) {
+      setStartError(
+        'Todas as lojas permitidas já têm contagem em andamento. Conclua ou continue uma delas.',
+      );
+      return;
+    }
+
+    if (lojasDisponiveisParaNova.length === 1) {
+      await handleIniciarComLoja(lojasDisponiveisParaNova[0]!.nome);
+      return;
+    }
+
     setShowLojaModal(true);
   };
 
@@ -152,8 +193,6 @@ export default function EstoqueVisaoGeralPage() {
     );
   }
 
-  const lojasModal = access?.lojas ?? [];
-
   return (
     <div className="relative">
       {(accessError || startError) && (
@@ -170,12 +209,12 @@ export default function EstoqueVisaoGeralPage() {
                 Qual loja está sendo contada?
               </h3>
               <p className="text-xs text-muted-foreground mt-0.5">
-                Selecione para identificar o histórico
+                Lojas com contagem em andamento não aparecem aqui
               </p>
             </div>
             <div className="p-3 space-y-1.5 max-h-72 overflow-y-auto">
-              {lojasModal.length > 0 ? (
-                lojasModal.map((loja) => (
+              {lojasDisponiveisParaNova.length > 0 ? (
+                lojasDisponiveisParaNova.map((loja) => (
                   <Button
                     key={loja.slug}
                     type="button"
@@ -188,7 +227,7 @@ export default function EstoqueVisaoGeralPage() {
                 ))
               ) : (
                 <p className="text-sm text-muted-foreground text-left py-4 px-1">
-                  Nenhuma loja permitida para o seu usuário
+                  Nenhuma outra loja disponível para nova contagem
                 </p>
               )}
             </div>
@@ -211,6 +250,7 @@ export default function EstoqueVisaoGeralPage() {
         onIniciar={abrirSelecaoLoja}
         onRetomar={handleRetomar}
         onExcluir={excluirContagem}
+        podeIniciarOutra={lojasDisponiveisParaNova.length > 0}
       />
     </div>
   );
