@@ -9,8 +9,6 @@ interface HomeScreenProps {
   onIniciar: () => void;
   onRetomar: (sessionId: string) => void;
   onExcluir: (sessionId: string) => void;
-  /** false quando não há outra loja sem contagem ativa */
-  podeIniciarOutra?: boolean;
 }
 
 function formatarData(iso: string) {
@@ -23,19 +21,12 @@ function formatarData(iso: string) {
   });
 }
 
-export function HomeScreen({
-  sessions,
-  onIniciar,
-  onRetomar,
-  onExcluir,
-  podeIniciarOutra = true,
-}: HomeScreenProps) {
+export function HomeScreen({ sessions, onIniciar, onRetomar, onExcluir }: HomeScreenProps) {
   const [confirmandoId, setConfirmandoId] = useState<string | null>(null);
 
   const emAndamento = sessions.filter(s => s.status === 'em_andamento');
   const concluidas  = sessions.filter(s => s.status === 'concluida');
   const temAtiva    = emAndamento.length > 0;
-  const mostrarIniciar = !temAtiva || podeIniciarOutra;
 
   return (
     <div className="min-h-screen bg-[#0a0a0a] flex flex-col">
@@ -128,24 +119,22 @@ export function HomeScreen({
         })}
 
         {/* ── Iniciar nova contagem ───────────────────────────────────────── */}
-        {mostrarIniciar && (
-          <button
-            onClick={onIniciar}
-            className="w-full bg-[#1c1c1e] border-2 border-dashed border-amber-500/40 hover:border-amber-500/80 hover:bg-amber-500/5 rounded-2xl p-8 flex flex-col items-center gap-3 transition-all active:scale-[0.98]"
-          >
-            <div className="w-14 h-14 rounded-2xl bg-amber-500/20 flex items-center justify-center">
-              <Plus className="w-7 h-7 text-amber-400" />
-            </div>
-            <div className="text-center">
-              <p className="font-bold text-white text-base">
-                {temAtiva ? 'Iniciar contagem para outra loja' : 'Iniciar nova contagem'}
-              </p>
-              <p className="text-xs text-gray-500 mt-1">
-                {new Date().toLocaleDateString('pt-BR', { weekday: 'long', day: '2-digit', month: 'long' })}
-              </p>
-            </div>
-          </button>
-        )}
+        <button
+          onClick={onIniciar}
+          className="w-full bg-[#1c1c1e] border-2 border-dashed border-amber-500/40 hover:border-amber-500/80 hover:bg-amber-500/5 rounded-2xl p-8 flex flex-col items-center gap-3 transition-all active:scale-[0.98]"
+        >
+          <div className="w-14 h-14 rounded-2xl bg-amber-500/20 flex items-center justify-center">
+            <Plus className="w-7 h-7 text-amber-400" />
+          </div>
+          <div className="text-center">
+            <p className="font-bold text-white text-base">
+              {temAtiva ? 'Iniciar outra contagem' : 'Iniciar nova contagem'}
+            </p>
+            <p className="text-xs text-gray-500 mt-1">
+              {new Date().toLocaleDateString('pt-BR', { weekday: 'long', day: '2-digit', month: 'long' })}
+            </p>
+          </div>
+        </button>
 
         {/* ── Últimas contagens ───────────────────────────────────────────── */}
         {concluidas.length > 0 && (

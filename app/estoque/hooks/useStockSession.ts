@@ -272,53 +272,20 @@ export function useStockSession() {
   const activeSession = sessions.find(s => s.id === activeSessionId) ?? null;
 
   // ── Criar nova contagem ────────────────────────────────────────────────────
-  // Uma contagem ativa por loja: se já existir para a mesma loja e forceNew=false,
-  // retoma a existente (Continuar). forceNew=true apaga a antiga e cria outra.
-  // Lojas diferentes podem ter várias contagens em_andamento ao mesmo tempo.
+  // Sempre cria uma contagem nova. Retomar a existente é só via Continuar / retomarContagem.
+  // Várias contagens em_andamento (mesmo na mesma loja) são permitidas.
   const iniciarContagem = useCallback(
-    async (sessoesIniciais?: StockCategory[], gerente = 'Gerente', forceNew = false, lojaNome?: string): Promise<StockSession> => {
-      const lojaKey =
-        typeof lojaNome === 'string' && lojaNome.trim()
-          ? lojaNome.trim().toLowerCase()
-          : null;
-
-      const existente = sessions.find((s) => {
-        if (s.status !== 'em_andamento') return false;
-        const sKey =
-          typeof s.lojaNome === 'string' && s.lojaNome.trim()
-            ? s.lojaNome.trim().toLowerCase()
-            : null;
-        return sKey === lojaKey;
-      });
-
-      if (existente && !forceNew) {
-        // Contagem em andamento na mesma loja: sincroniza catálogo no snapshot
-        const { sessoes, changed } = mesclarCatalogoNasSessoes(
-          existente.sessoes,
-          sessoesIniciais ?? [],
-        );
-        if (changed) {
-          const updated = { ...existente, sessoes };
-          setSessions(prev => prev.map(s => (s.id === existente.id ? updated : s)));
-          scheduleSave(existente.id, { sessoes });
-          setActiveSessionId(existente.id);
-          return updated;
-        }
-        setActiveSessionId(existente.id);
-        return existente;
-      }
-
-      if (existente && forceNew) {
-        await apiDelete(existente.id);
-        setSessions(prev => prev.filter(s => s.id !== existente.id));
-      }
-
+    async (
+      sessoesIniciais?: StockCategory[],
+      gerente = 'Gerente',
+      lojaNome?: string,
+    ): Promise<StockSession> => {
       const nova = await apiPost(sessoesIniciais ?? [], gerente, lojaNome);
-      setSessions(prev => [nova, ...prev]);
+      setSessions((prev) => [nova, ...prev]);
       setActiveSessionId(nova.id);
       return nova;
     },
-    [sessions, scheduleSave],
+    [],
   );
 
   // ── Retomar contagem existente ─────────────────────────────────────────────
