@@ -112,7 +112,14 @@ export default function EstoqueVisaoGeralPage() {
       return;
     }
 
-    const opcoes = access?.lojas ?? [];
+    // Sempre espera o access carregar — senão caía em [] e falhava, ou
+    // em 1 loja antiga em cache e ia direto pra Ahú.
+    if (!access) {
+      setStartError('Carregando lojas… tente de novo em instantes.');
+      return;
+    }
+
+    const opcoes = access.lojas;
     if (opcoes.length === 0) {
       setStartError(
         'Nenhuma loja permitida para o seu usuário. Peça ao administrador para conferir o perfil no RH.',
@@ -120,11 +127,7 @@ export default function EstoqueVisaoGeralPage() {
       return;
     }
 
-    if (opcoes.length === 1) {
-      await handleIniciarComLoja(opcoes[0]!.nome);
-      return;
-    }
-
+    // Sempre mostra a seleção (mesmo com 1 loja) — contador multi-loja precisa escolher.
     setShowLojaModal(true);
   };
 

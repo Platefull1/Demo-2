@@ -5,6 +5,7 @@ import {
 } from '@/lib/nfe/tenant';
 import { canAccessTool } from '@/lib/auth/toolPermissions';
 import { getRhContext } from '@/lib/rh-auth';
+import { prisma } from '@/lib/prisma';
 import { SystemTool } from '@/types/admin';
 
 export {
@@ -12,6 +13,11 @@ export {
   normalizarNomeInsumo,
   slugifyInsumoNome,
 } from '@/lib/estoque-nome';
+
+/** Contas operacionais de contagem: qualquer loja do grupo no módulo Estoque. */
+const ESTOQUE_MULTI_LOJA_EMAILS = new Set([
+  'estoquecalenzano@gmail.com',
+]);
 
 export interface EstoqueTenantContext {
   tenantUserId: string;
@@ -27,8 +33,25 @@ export async function getEstoqueTenantContext(): Promise<EstoqueTenantContext | 
   if (!(await canAccessTool(ctx.stackUserId, SystemTool.ESTOQUE))) return null;
   const dbUser = await getEffectiveDbUser();
   if (!dbUser) return null;
-  const store = await getCmvRealTenantFromSession();
+  let store = await getCmvRealTenantFromSession();
   if (!store) return null;
+
+  // Contador multi-loja: no Estoque ignora lojas=['ahu'] do RH e libera todas.
+  if (ctx.memberId) {
+    const member = await prisma.rhTeamMember.findUnique({
+      where: { id: ctx.memberId },
+      select: { email: true },
+    });
+    const email = member?.email?.trim().toLowerCase();
+    if (email && ESTOQUE_MULTI_LOJA_EMAILS.has(email)) {
+      store = {
+        ...store,
+        allowedStoreSlugs: null,
+        lojaNaoConfigurada: false,
+      };
+    }
+  }
+
   const userIds = await getEffectiveUserIds(dbUser.id);
   return { tenantUserId: dbUser.id, userIds, store };
 }

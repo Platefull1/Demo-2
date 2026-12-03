@@ -24,7 +24,8 @@
     "test:vitest": "vitest run",
     "test:nfe": "tsx --test src/lib/nfe/pipeline.test.ts",
     "test:pontos": "tsx --test src/lib/pontos/classificarDia.test.ts",
-    "test:ocorrencias": "tsx --test src/lib/ocorrencias-*.test.ts"
+    "test:ocorrencias": "tsx --test src/lib/ocorrencias-*.test.ts",
+    "postinstall": "patch-package"
   },
   "dependencies": {
     "@hookform/resolvers": "^5.2.2",
@@ -57,7 +58,7 @@
     "@types/react-dom": "^19",
     "@types/three": "^0.180.0",
     "@vercel/blob": "^2.4.0",
-    "@whiskeysockets/baileys": "^7.0.0-rc14",
+    "@whiskeysockets/baileys": "7.0.0-rc14",
     "@wppconnect-team/wppconnect": "^2.2.6",
     "@wppconnect/wa-version": "^1.5.4468",
     "autoprefixer": "^10.4.20",
@@ -82,6 +83,7 @@
     "lucide-react": "^0.545.0",
     "next": "^16.0.7",
     "node-cron": "^4.6.0",
+    "patch-package": "^8.0.1",
     "pdf-lib": "^1.17.1",
     "pdfjs-dist": "^6.5.438",
     "postcss": "^8.4.49",
