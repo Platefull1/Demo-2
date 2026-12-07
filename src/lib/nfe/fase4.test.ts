@@ -44,6 +44,8 @@ describe('qtdContagemParaKg', () => {
       modoContagem: 'unidade',
       kgPorUnidadeItem: 0.9,
       kgPorUnidadeConfig: 0.9,
+      unidadeItem: 'kg',
+      unidadeCmv: 'KG',
     });
     assert.equal(r.qtdKg, 18);
     assert.equal(r.convertidaDeUnidade, false);
@@ -53,8 +55,31 @@ describe('qtdContagemParaKg', () => {
       modoContagem: 'unidade',
       kgPorUnidadeItem: null,
       kgPorUnidadeConfig: 0.9,
+      unidadeItem: 'kg',
+      unidadeCmv: 'KG',
     });
     assert.equal(r.qtdKg, 18);
     assert.equal(r.convertidaDeUnidade, true);
+  });
+  it('não converte produto UN mesmo com kgPorUnidade no config', () => {
+    const r = qtdContagemParaKg(1438, {
+      modoContagem: 'unidade',
+      kgPorUnidadeItem: null,
+      kgPorUnidadeConfig: 650,
+      unidadeItem: 'un',
+      unidadeCmv: 'UN',
+    });
+    assert.equal(r.qtdKg, 1438);
+    assert.equal(r.convertidaDeUnidade, false);
+  });
+  it('não converte quando unidade do item é un', () => {
+    const r = qtdContagemParaKg(821, {
+      modoContagem: 'unidade',
+      kgPorUnidadeItem: null,
+      kgPorUnidadeConfig: 649.901,
+      unidadeItem: 'un',
+    });
+    assert.equal(r.qtdKg, 821);
+    assert.equal(r.convertidaDeUnidade, false);
   });
 });

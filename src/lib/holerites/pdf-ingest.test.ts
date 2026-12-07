@@ -110,6 +110,61 @@ describe('agruparPaginas', () => {
     assert.equal(semVinculo.length, 1);
     assert.equal(semVinculo[0]!.motivo, 'pagina_sem_texto');
   });
+
+  it('1 página / 1 CPF distinto → N grupos na ordem', () => {
+    const { grupos, semVinculo } = agruparPaginas([
+      { index: 0, cpf: '39053344705', semTexto: false },
+      { index: 1, cpf: '52998224725', semTexto: false },
+      { index: 2, cpf: '15350946056', semTexto: false },
+      { index: 3, cpf: '11144477735', semTexto: false },
+      { index: 4, cpf: '05796057952', semTexto: false },
+    ]);
+    assert.equal(semVinculo.length, 0);
+    assert.equal(grupos.length, 5);
+    assert.deepEqual(
+      grupos.map((g) => g.cpf),
+      [
+        '39053344705',
+        '52998224725',
+        '15350946056',
+        '11144477735',
+        '05796057952',
+      ],
+    );
+    assert.ok(grupos.every((g) => g.pageIndexes.length === 1));
+  });
+
+  it('mesmo CPF não consecutivo → grupos separados (duplicata no lote)', () => {
+    const { grupos, semVinculo } = agruparPaginas([
+      { index: 0, cpf: '05796057952', semTexto: false },
+      { index: 1, cpf: '08753260996', semTexto: false },
+      { index: 2, cpf: '05796057952', semTexto: false },
+    ]);
+    assert.equal(semVinculo.length, 0);
+    assert.equal(grupos.length, 3);
+    assert.equal(grupos[0]!.cpf, '05796057952');
+    assert.equal(grupos[2]!.cpf, '05796057952');
+  });
+});
+
+describe('extrairCpfsDaPagina — layout folha + CNPJ', () => {
+  it('não confunde CNPJ da empresa com CPF do empregado', () => {
+    const texto = [
+      'BRULUVAS LTDA 58.422.757/0001-53CNPJ: CC:',
+      'ADRIANA JACHECHEN PIRES Nome do Funcionário',
+      'CPF do empregado: 390.533.447-05',
+      'Líquido a receber 1.599,09',
+    ].join('\n');
+    const { principal } = extrairCpfsDaPagina(texto);
+    assert.equal(principal, '39053344705');
+  });
+
+  it('CPF inválido na página → principal null (não inventa match)', () => {
+    const { principal } = extrairCpfsDaPagina(
+      'Folha completa do Beltrano CPF do empregado: 886.215.779-49 liquido 2000',
+    );
+    assert.equal(principal, null);
+  });
 });
 
 describe('extrairLiquido', () => {

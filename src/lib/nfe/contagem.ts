@@ -52,10 +52,12 @@ function asCategories(raw: unknown): StockCategoryJson[] {
 }
 
 /**
- * Converte quantidade contada para kg conforme regra CMV.
- * No app de estoque, com kgPorUnidade a qtd já costuma estar em kg;
- * se modoContagem=unidade e só temos kgPorUnidade do config (sem no item),
- * multiplica. Se puro unidade (sem fator), mantém como UN.
+ * Converte quantidade contada para a unidade do CMV.
+ * - Produto de catálogo `un` (embalagens etc.): nunca multiplica por kgPorUnidade
+ *   (esse fator é só para MP em KG contada por peça).
+ * - No app de estoque, com kgPorUnidade a qtd já costuma estar em kg;
+ *   se modoContagem=unidade e só temos kgPorUnidade do config (sem no item),
+ *   multiplica UN→KG. Se puro unidade (sem fator), mantém como UN.
  */
 export function qtdContagemParaKg(
   qtd: number,
@@ -63,12 +65,23 @@ export function qtdContagemParaKg(
     modoContagem?: 'kg' | 'unidade' | null;
     kgPorUnidadeItem?: number | null;
     kgPorUnidadeConfig?: number | null;
+    /** Unidade do item no catálogo de estoque (`un` | `kg` | …). */
+    unidadeItem?: string | null;
+    /** Unidade no CMV Real (`KG` | `UN`). Se UN, não converte. */
+    unidadeCmv?: 'KG' | 'UN' | null;
   },
 ): { qtdKg: number; convertidaDeUnidade: boolean; kgPorUnidade: number | null } {
   const modo = opts.modoContagem ?? 'kg';
   const kgItem = opts.kgPorUnidadeItem;
   const kgCfg = opts.kgPorUnidadeConfig;
   const kg = kgItem ?? kgCfg ?? null;
+  const unidadeItem = String(opts.unidadeItem || '').toLowerCase();
+  const unidadeCmv = opts.unidadeCmv ?? null;
+
+  // Embalagens e demais produtos UN: quantidade já é a unidade final do CMV.
+  if (unidadeCmv === 'UN' || unidadeItem === 'un') {
+    return { qtdKg: qtd, convertidaDeUnidade: false, kgPorUnidade: null };
+  }
 
   if (modo !== 'unidade') {
     return { qtdKg: qtd, convertidaDeUnidade: false, kgPorUnidade: kg };
@@ -79,7 +92,7 @@ export function qtdContagemParaKg(
     return { qtdKg: qtd, convertidaDeUnidade: false, kgPorUnidade: kgItem };
   }
 
-  // Só config: assume digitado em unidade → converter
+  // Só config: assume digitado em unidade → converter para KG
   if (kgCfg != null && kgCfg > 0) {
     return {
       qtdKg: Math.round(qtd * kgCfg * 10000) / 10000,
@@ -123,6 +136,32 @@ export async function listarContagensConcluidasGrupo(params: {
     ]),
   );
 
+  // Unidade CMV (KG|UN) por slug — evita converter embalagens UN com fator de caixa
+  const insumosGrupo = await prisma.estoqueInsumo.findMany({
+    where: { userId: { in: params.memberUserIds } },
+    select: { id: true, userId: true, insumoId: true },
+  });
+  const cmvConfigs = await prisma.cmvRealInsumoConfig.findMany({
+    where: {
+      userId: { in: params.memberUserIds },
+      ativo: true,
+      estoqueInsumoId: { in: insumosGrupo.map((i) => i.id) },
+    },
+    select: { userId: true, estoqueInsumoId: true, unidade: true },
+  });
+  const insumoById = new Map(insumosGrupo.map((i) => [i.id, i]));
+  const unidadeCmvByUserSlug = new Map<string, 'KG' | 'UN'>();
+  for (const cfg of cmvConfigs) {
+    const ins = insumoById.get(cfg.estoqueInsumoId);
+    if (!ins) continue;
+    const u = String(cfg.unidade || '').toUpperCase() === 'UN' ? 'UN' : 'KG';
+    unidadeCmvByUserSlug.set(cfgKey(cfg.userId, ins.insumoId), u);
+    // Também indexa só por slug (tenant dono ≠ userId da contagem)
+    if (!unidadeCmvByUserSlug.has(ins.insumoId)) {
+      unidadeCmvByUserSlug.set(ins.insumoId, u);
+    }
+  }
+
   const out: ContagemResumo[] = [];
   for (const c of contagens) {
     const slug = storeSlugFromLojaNome(c.lojaNome);
@@ -140,10 +179,16 @@ export async function listarContagensConcluidasGrupo(params: {
         const cfg = cfgMap.get(cfgKey(c.userId, it.insumoId));
         const modo =
           it.modoContagem ?? cfg?.modoContagem ?? ('kg' as const);
+        const unidadeCmv =
+          unidadeCmvByUserSlug.get(cfgKey(c.userId, it.insumoId)) ??
+          unidadeCmvByUserSlug.get(it.insumoId) ??
+          null;
         const conv = qtdContagemParaKg(Number(it.quantidadeContada), {
           modoContagem: modo,
           kgPorUnidadeItem: it.kgPorUnidade ?? null,
           kgPorUnidadeConfig: cfg?.kgPorUnidade ?? null,
+          unidadeItem: it.unidade ?? null,
+          unidadeCmv,
         });
         itens.push({
           insumoSlug: it.insumoId,
