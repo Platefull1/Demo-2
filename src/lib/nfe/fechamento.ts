@@ -3,11 +3,15 @@
  *
  * consumo = inicial + compras + transfRecebida - transfEnviada - desperdicio - final
  * (transf enviada abate do consumo da loja que envia, como na planilha)
+ *
+ * Regra: consumo negativo (qtd ou R$) é zerado — vale para todas as competências.
+ * Ex.: item que entra na contagem com final > entradas fica Consumo/R$ = 0.
  */
 
 import { prisma } from '@/lib/prisma';
 import { calcularCustoRefeicoes, cmvMpDeConsumo } from '@/lib/cmv-real/refeicoes';
 import { quantidadeEValorDeCompra } from './bonificacao';
+import { aplicarRegraConsumoNaoNegativo } from './consumo-nao-negativo';
 import { semanaFromDataEntrada } from './dates';
 import { preencherCustosPendentesFechamento } from './importar-saldo';
 import { competenciaAnterior, storeLabel } from './lojas';
@@ -311,7 +315,7 @@ export async function montarFechamento(params: {
     const custoOrigemDetalheFinal = fim?.custoOrigemDetalhe ?? null;
 
     // consumo: inicial + compras + recebida − enviada − desperdício − final
-    const consumoQtd =
+    const consumoQtdBruto =
       estoqueInicial +
       comprasQtd +
       transfRecebidaQtd -
@@ -338,9 +342,21 @@ export async function montarFechamento(params: {
       desperdicioValor > 0 || desperdicioQtd === 0
         ? desperdicioValor
         : desperdicioQtd * custoMedio;
-    const consumoValor = Math.round(
-      (iniValor + comprasValor + transfRecebidaValor - transfEnviadaValor - despValorEfetivo - fimValor) * 100,
-    ) / 100;
+    const consumoValorBruto =
+      Math.round(
+        (iniValor +
+          comprasValor +
+          transfRecebidaValor -
+          transfEnviadaValor -
+          despValorEfetivo -
+          fimValor) *
+          100,
+      ) / 100;
+
+    const { consumoQtd, consumoValor } = aplicarRegraConsumoNaoNegativo(
+      consumoQtdBruto,
+      consumoValorBruto,
+    );
 
     return {
       estoqueInsumoId: id,
