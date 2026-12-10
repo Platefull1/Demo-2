@@ -58,6 +58,7 @@ describe('matriz de permissões — APIs ocorrências', () => {
     const p = PROFILES.P1;
     assert.equal(apiAccess(p, 'POST', '/api/ocorrencias'), 201);
     assert.equal(apiAccess(p, 'GET', '/api/ocorrencias/opcoes'), 200);
+    assert.equal(apiAccess(p, 'GET', '/api/ocorrencias/insumos'), 200);
     assert.equal(apiAccess(p, 'GET', '/api/ocorrencias/isolation'), 200);
     assert.equal(apiAccess(p, 'POST', '/api/ocorrencias/set-mode'), 200);
     assert.equal(apiAccess(p, 'DELETE', '/api/ocorrencias/set-mode'), 200);

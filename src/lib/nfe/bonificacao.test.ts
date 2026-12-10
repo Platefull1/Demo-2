@@ -93,7 +93,7 @@ describe('bonificação e troca no custo do saldo', () => {
       ]),
       cmvTeorico: new Map([['coca', { custo: 2, nomeIng: 'COCA' }]]),
     });
-    assert.equal(semLoja.custoOrigem, 'ULTIMA_COMPRA_GRUPO');
+    assert.equal(semLoja.custoOrigem, 'MEDIA_MES_GRUPO');
     assert.equal(semLoja.custoMedio, 3.1);
 
     const soTeorico = resolverUmCusto({

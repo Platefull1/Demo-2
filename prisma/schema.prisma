@@ -2206,6 +2206,10 @@ enum CmvCustoOrigem {
   PLANILHA_RECALCULADO
   ULTIMA_COMPRA_LOJA
   ULTIMA_COMPRA_GRUPO
+  /// Média ponderada (valor÷qtd) das compras do mês na própria loja.
+  MEDIA_MES_LOJA
+  /// Média ponderada das compras do mês em qualquer loja do grupo.
+  MEDIA_MES_GRUPO
   OUTRA_LOJA
   PLANILHA_MES_ANTERIOR
   CMV_TEORICO
@@ -2726,6 +2730,10 @@ model Ocorrencia {
   canalExterno        CanalOcorrencia?
   categorias          CategoriaOcorrencia[] @default([OUTROS])
   descricao           String           @db.Text
+  /// Snapshot dos insumos que faltaram (FALTOU_NA_LOJA) — ids do catálogo de estoque
+  faltouInsumoIds     String[]         @default([])
+  /// Nomes no momento do registro (ata não quebra se o produto for renomeado/apagado)
+  faltouInsumoNomes   String[]         @default([])
   /// Path interno da primeira foto no bucket privado ocorrencias-fotos (nunca URL pública)
   fotoPath            String?
   /// Todas as fotos (inclui a primeira). Vazio quando não há foto.

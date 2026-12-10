@@ -9,11 +9,22 @@ import {
   type CustoOrigemSaldo,
 } from './importar-saldo-parse';
 
+/** Hit legado (última compra) — mantido para testes/ordenação. */
 export type CompraHit = {
   custo: number;
   storeSlug: string;
   numero: string;
   dataEntrada: Date;
+};
+
+/** Média ponderada das compras (NFs + manuais) de uma competência. */
+export type MediaMesHit = {
+  custo: number;
+  storeSlug: string;
+  competencia: string;
+  nCompras: number;
+  qtdTotal: number;
+  valorTotal: number;
 };
 
 export type CompraOrdenavel = {
@@ -42,6 +53,26 @@ export function compararUltimaCompra(a: CompraOrdenavel, b: CompraOrdenavel): nu
   return String(b.numero).localeCompare(String(a.numero), 'pt-BR');
 }
 
+/** Soma qtd/valor e devolve média ponderada (ou null se denominador ≤ 0). */
+export function mediaPonderadaCompras(
+  partes: Array<{ quantidade: number; valor: number }>,
+): { custo: number; qtdTotal: number; valorTotal: number; nCompras: number } | null {
+  let qtdTotal = 0;
+  let valorTotal = 0;
+  let nCompras = 0;
+  for (const p of partes) {
+    if (!Number.isFinite(p.quantidade) || !Number.isFinite(p.valor)) continue;
+    // Devolução entra com sinal negativo e reduz a média corretamente.
+    qtdTotal += p.quantidade;
+    valorTotal += p.valor;
+    nCompras += 1;
+  }
+  if (!(qtdTotal > 0) || !(valorTotal > 0)) return null;
+  const custo = valorTotal / qtdTotal;
+  if (!(custo > 0) || !Number.isFinite(custo)) return null;
+  return { custo, qtdTotal, valorTotal, nCompras };
+}
+
 export type CustoResolvido = {
   custoMedio: number | null;
   custoOrigem: CustoOrigemSaldo | null;
@@ -49,32 +80,47 @@ export type CustoResolvido = {
   custoAntigo?: boolean;
 };
 
-function fmtDataBr(d: Date): string {
-  const dd = String(d.getUTCDate()).padStart(2, '0');
-  const mm = String(d.getUTCMonth() + 1).padStart(2, '0');
-  const yyyy = d.getUTCFullYear();
-  return `${dd}/${mm}/${yyyy}`;
+function fmtCompetencia(comp: string): string {
+  const [y, m] = comp.split('-');
+  const meses = [
+    'jan',
+    'fev',
+    'mar',
+    'abr',
+    'mai',
+    'jun',
+    'jul',
+    'ago',
+    'set',
+    'out',
+    'nov',
+    'dez',
+  ];
+  const mi = Number(m) - 1;
+  const label = mi >= 0 && mi < 12 ? meses[mi] : m;
+  return `${label}/${y}`;
 }
 
-function detalheCompra(hit: CompraHit): string {
-  return `NF ${hit.numero} ${storeLabel(hit.storeSlug)} ${fmtDataBr(hit.dataEntrada)}`;
+function detalheMedia(hit: MediaMesHit, escopo: 'loja' | 'grupo'): string {
+  const onde =
+    escopo === 'loja' ? storeLabel(hit.storeSlug) : `grupo (${storeLabel(hit.storeSlug)})`;
+  return `Média ${hit.nCompras} compra(s) ${onde} ${fmtCompetencia(hit.competencia)}`;
 }
 
 /**
  * Ordem:
- * 1) recalcular linha
- * 2) compra loja
+ * 1) recalcular linha (planilha)
+ * 2) média das compras do mês na loja
  * 3) mês anterior planilha (por nome)
- * 4) compra grupo / outra loja
+ * 4) média das compras do mês no grupo / outra loja
  * 5) CMV teórico
  * 6) pendente
  */
 /**
- * O saldo entra no recálculo quando o mês está aberto e a quantidade é positiva.
- * PLANILHA e MANUAL nunca são sobrescritos (mesmo com `recalcularExistentes`).
- * Custo vazio/pendente entra sempre. Custo positivo de outras origens
- * (ex.: ULTIMA_COMPRA_*, OUTRA_LOJA) só entra com `recalcularExistentes`
- * (fechamento aberto, nota aprovada/editada ou contagem).
+ * O saldo entra no recálculo quando a quantidade é positiva.
+ * MANUAL nunca é sobrescrito (exceto `sobrescreverProtegidos`).
+ * PLANILHA só é sobrescrito com `recalcularExistentes` (NF/contagem/backfill).
+ * Fechamento fechado bloqueia, salvo `ignorarFechamento`.
  */
 /** Variação acima de 50% para cima ou para baixo não grava sozinha. */
 export function variacaoCustoBloqueada(
@@ -91,18 +137,25 @@ export function custoSaldoEntraNoRecalculo(params: {
   custoOrigem: string | null;
   custoMedio: number | null;
   recalcularExistentes: boolean;
+  /** Backfill histórico: recalcula mesmo com mês FECHADO. */
+  ignorarFechamento?: boolean;
+  /** Backfill: também sobrescreve MANUAL (e PLANILHA sem gatilho). */
+  sobrescreverProtegidos?: boolean;
 }): boolean {
-  if (params.fechamentoFechado) return false;
+  if (params.fechamentoFechado && !params.ignorarFechamento) return false;
   if (!(params.qtd > 0)) return false;
-  if (params.custoOrigem === 'MANUAL' || params.custoOrigem === 'PLANILHA') {
-    return false;
+  if (!params.sobrescreverProtegidos) {
+    if (params.custoOrigem === 'MANUAL') return false;
+    if (params.custoOrigem === 'PLANILHA' && !params.recalcularExistentes) {
+      return false;
+    }
   }
   const vazio =
     params.custoOrigem === 'PENDENTE' ||
     params.custoMedio == null ||
     !(params.custoMedio > 0);
   if (vazio) return true;
-  return params.recalcularExistentes;
+  return params.recalcularExistentes || params.sobrescreverProtegidos === true;
 }
 
 export function resolverUmCusto(params: {
@@ -111,8 +164,14 @@ export function resolverUmCusto(params: {
   estoqueInsumoId?: string;
   competencia: string;
   agAnterior?: Map<string, AgAnteriorHit>;
-  comprasLoja?: Map<string, CompraHit>;
-  comprasGrupo?: Map<string, CompraHit>;
+  /** Média ponderada das compras do mês na loja. */
+  mediaLoja?: Map<string, MediaMesHit>;
+  /** Média ponderada das compras do mês no grupo. */
+  mediaGrupo?: Map<string, MediaMesHit>;
+  /** @deprecated Preferir mediaLoja — aceito por compatibilidade de testes. */
+  comprasLoja?: Map<string, CompraHit | MediaMesHit>;
+  /** @deprecated Preferir mediaGrupo. */
+  comprasGrupo?: Map<string, CompraHit | MediaMesHit>;
   outraLoja?: Map<string, { custo: number; storeSlug: string }>;
   cmvTeorico?: Map<string, { custo: number; nomeIng: string }>;
 }): CustoResolvido {
@@ -125,14 +184,27 @@ export function resolverUmCusto(params: {
   }
 
   const id = params.estoqueInsumoId;
+  const mediaLoja = params.mediaLoja ?? params.comprasLoja;
+  const mediaGrupo = params.mediaGrupo ?? params.comprasGrupo;
 
   if (id) {
-    const loja = params.comprasLoja?.get(id);
-    if (loja) {
+    const loja = mediaLoja?.get(id);
+    if (loja && loja.custo > 0) {
+      const isMedia = 'nCompras' in loja || 'competencia' in loja;
+      if (isMedia && 'nCompras' in loja && 'competencia' in loja) {
+        const hit = loja as MediaMesHit;
+        return {
+          custoMedio: hit.custo,
+          custoOrigem: 'MEDIA_MES_LOJA',
+          custoOrigemDetalhe: detalheMedia(hit, 'loja'),
+        };
+      }
+      // Compat: CompraHit legado tratado como média de 1 compra
+      const hit = loja as CompraHit;
       return {
-        custoMedio: loja.custo,
-        custoOrigem: 'ULTIMA_COMPRA_LOJA',
-        custoOrigemDetalhe: detalheCompra(loja),
+        custoMedio: hit.custo,
+        custoOrigem: 'MEDIA_MES_LOJA',
+        custoOrigemDetalhe: `Média compras ${storeLabel(hit.storeSlug)} ${fmtCompetencia(params.competencia)}`,
       };
     }
   }
@@ -150,12 +222,21 @@ export function resolverUmCusto(params: {
   }
 
   if (id) {
-    const grupo = params.comprasGrupo?.get(id);
-    if (grupo) {
+    const grupo = mediaGrupo?.get(id);
+    if (grupo && grupo.custo > 0) {
+      if ('nCompras' in grupo && 'competencia' in grupo) {
+        const hit = grupo as MediaMesHit;
+        return {
+          custoMedio: hit.custo,
+          custoOrigem: 'MEDIA_MES_GRUPO',
+          custoOrigemDetalhe: detalheMedia(hit, 'grupo'),
+        };
+      }
+      const hit = grupo as CompraHit;
       return {
-        custoMedio: grupo.custo,
-        custoOrigem: 'ULTIMA_COMPRA_GRUPO',
-        custoOrigemDetalhe: detalheCompra(grupo),
+        custoMedio: hit.custo,
+        custoOrigem: 'MEDIA_MES_GRUPO',
+        custoOrigemDetalhe: `Média compras grupo ${fmtCompetencia(params.competencia)}`,
       };
     }
 

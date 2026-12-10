@@ -71,6 +71,32 @@ describe('ocorrenciaBodySchema', () => {
     assert.equal(fail.success, false);
   });
 
+  it('QUALIDADE exige descrição; FALTOU_NA_LOJA exige itens', () => {
+    const semDesc = ocorrenciaBodySchema.safeParse(
+      base({ categorias: ['QUALIDADE'], descricao: '' }),
+    );
+    assert.equal(semDesc.success, false);
+
+    const comDesc = ocorrenciaBodySchema.safeParse(
+      base({ categorias: ['QUALIDADE'], descricao: 'Massa veio crua no meio' }),
+    );
+    assert.equal(comDesc.success, true);
+
+    const semItem = ocorrenciaBodySchema.safeParse(
+      base({ categorias: ['FALTOU_NA_LOJA'], descricao: '', faltouInsumos: [] }),
+    );
+    assert.equal(semItem.success, false);
+
+    const comItem = ocorrenciaBodySchema.safeParse(
+      base({
+        categorias: ['FALTOU_NA_LOJA'],
+        descricao: '',
+        faltouInsumos: [{ id: 'ins-1', nome: 'FARINHA' }],
+      }),
+    );
+    assert.equal(comItem.success, true);
+  });
+
   it('descrição só espaços conta como vazia', () => {
     const r = ocorrenciaBodySchema.safeParse(base({ descricao: '          ' }));
     assert.equal(r.success, false);

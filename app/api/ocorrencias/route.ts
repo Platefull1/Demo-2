@@ -25,10 +25,12 @@ import { resolverCategorias, TODAS_CATEGORIAS } from '@/lib/ocorrencias-categori
 import {
   ocorrenciaBodySchema,
   parseCategorias,
+  parseFaltouInsumos,
   parsePage,
   parsePageSize,
   clampBusca,
 } from '@/lib/ocorrencias-validation';
+import { getEffectiveUserIds } from '@/lib/effective-user';
 import {
   MAX_FOTO_BYTES,
   MAX_OCORRENCIA_FOTOS,
@@ -135,6 +137,7 @@ export async function POST(request: NextRequest) {
     descricao: (formData.get('descricao') as string | null) || '',
     motoboyId: formData.get('motoboyId') || undefined,
     categorias: parseCategorias(formData.get('categorias')),
+    faltouInsumos: parseFaltouInsumos(formData.get('faltouInsumos')),
     idempotencyKey: (formData.get('idempotencyKey') as string | null) || undefined,
     ocorridoEm: (formData.get('ocorridoEm') as string | null) || undefined,
   };
@@ -155,6 +158,7 @@ export async function POST(request: NextRequest) {
     descricao,
     motoboyId,
     categorias: categoriasEnviadas,
+    faltouInsumos,
     idempotencyKey,
     ocorridoEm: ocorridoEmRaw,
   } = parsed.data;
@@ -184,6 +188,29 @@ export async function POST(request: NextRequest) {
   });
   if (!loja || isLojaEscritorio(loja.nome)) {
     return NextResponse.json({ error: 'Loja inválida' }, { status: 400 });
+  }
+
+  let faltouInsumoIds: string[] = [];
+  let faltouInsumoNomes: string[] = [];
+  if (cats.categorias.includes('FALTOU_NA_LOJA')) {
+    const userIds = await getEffectiveUserIds(ctx.userId);
+    const ids = [...new Set(faltouInsumos.map((i) => i.id))];
+    const found = await prisma.estoqueInsumo.findMany({
+      where: { id: { in: ids }, userId: { in: userIds } },
+      select: { id: true, nome: true },
+    });
+    if (found.length !== ids.length) {
+      return NextResponse.json(
+        { error: 'Item de estoque inválido' },
+        { status: 400 },
+      );
+    }
+    const byId = new Map(found.map((f) => [f.id, f.nome]));
+    for (const item of faltouInsumos) {
+      if (faltouInsumoIds.includes(item.id)) continue;
+      faltouInsumoIds.push(item.id);
+      faltouInsumoNomes.push(byId.get(item.id) ?? item.nome);
+    }
   }
 
   if (motoboyId) {
@@ -239,6 +266,8 @@ export async function POST(request: NextRequest) {
           : null,
         categorias: cats.categorias as CategoriaOcorrencia[],
         descricao: descricao.trim(),
+        faltouInsumoIds,
+        faltouInsumoNomes,
         fotoPath,
         fotoPaths,
         motoboyId: motoboyId || null,

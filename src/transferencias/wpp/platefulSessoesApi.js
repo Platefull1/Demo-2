@@ -25,6 +25,20 @@ async function fetchComRetry(url, options = {}, tentativas = 3) {
   }
 }
 
+export function apiPrepararCustos(sessaoId, body) {
+  return fetchComRetry(
+    `${BASE_URL}/api/bot/transferencias/sessoes/${sessaoId}/preparar-custos`,
+    { method: 'POST', body: JSON.stringify(body) },
+  );
+}
+
+export function apiInformarCustos(sessaoId, body) {
+  return fetchComRetry(
+    `${BASE_URL}/api/bot/transferencias/sessoes/${sessaoId}/informar-custos`,
+    { method: 'POST', body: JSON.stringify(body) },
+  );
+}
+
 export function apiConfirmarOrigem(sessaoId, body) {
   return fetchComRetry(
     `${BASE_URL}/api/bot/transferencias/sessoes/${sessaoId}/confirmar-origem`,

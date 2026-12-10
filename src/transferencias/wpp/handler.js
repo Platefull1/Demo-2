@@ -20,6 +20,8 @@ import {
   interpretarRespostaDestino,
 } from './interpretacaoIA.js';
 import {
+  apiPrepararCustos,
+  apiInformarCustos,
   apiConfirmarOrigem,
   apiConfirmarRecebimento,
   apiCancelarSessao,
@@ -29,9 +31,11 @@ import {
   isConfirmacaoEstrita,
   isNegacaoEstrita,
   extrairCodigo,
+  extrairCustosEmOrdem,
 } from './confirmacao.js';
 import {
   msgConfirmacaoOrigem,
+  msgPedirMedia,
   msgPedidoDestino,
   msgConcluida,
   msgJaConfirmada,
@@ -384,14 +388,56 @@ async function tratarRespostaOrigem({
     return;
   }
 
-  if (!isConfirmacaoEstrita(texto)) {
-    await client.sendText(
-      message.from,
-      `#${sessao.codigo}: confirma o envio? Responda sim ou não.`,
-    );
+  const itens = sessao.itens || [];
+  const custosPreparados = itens.some(
+    (it) => it.custoOrigem != null && String(it.custoOrigem).length > 0,
+  );
+  const todosComCusto = itens.every(
+    (it) => it.custoUnitario != null && Number(it.custoUnitario) > 0,
+  );
+
+  // Após qtd: se mandou valores de média, aplica e pede confirmação
+  const custosLidos = extrairCustosEmOrdem(texto);
+  if (custosPreparados && custosLidos.length > 0) {
+    const info = await apiInformarCustos(sessao.id, {
+      gerenteId: sessao.gerenteOrigemId,
+      custosEmOrdem: custosLidos,
+    });
+    const sessaoInfo = info.sessao || info;
+    logger.info(`[transf/${sessao.codigo}] médias informadas via WhatsApp`);
+    await client.sendText(message.from, msgPedirMedia(sessaoInfo));
     return;
   }
 
+  if (!isConfirmacaoEstrita(texto)) {
+    if (custosPreparados) {
+      await client.sendText(message.from, msgPedirMedia(sessao));
+    } else {
+      await client.sendText(
+        message.from,
+        `#${sessao.codigo}: confirma as quantidades? Responda sim ou não.`,
+      );
+    }
+    return;
+  }
+
+  // 1º sim: só qtd → prepara/libera médias e pede confirmação da média
+  if (!custosPreparados) {
+    const prep = await apiPrepararCustos(sessao.id, {
+      gerenteId: sessao.gerenteOrigemId,
+    });
+    const sessaoPrep = prep.sessao || prep;
+    logger.info(`[transf/${sessao.codigo}] qtd ok → pedindo média`);
+    await client.sendText(message.from, msgPedirMedia(sessaoPrep));
+    return;
+  }
+
+  if (!todosComCusto) {
+    await client.sendText(message.from, msgPedirMedia(sessao));
+    return;
+  }
+
+  // 2º sim: médias ok → congela e avisa destino
   const conf = await apiConfirmarOrigem(sessao.id, {
     gerenteId: sessao.gerenteOrigemId,
   });

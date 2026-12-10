@@ -151,7 +151,10 @@ export function apiAccess(
     return 200;
   }
 
-  if (path === '/api/ocorrencias/opcoes' && m === 'GET') {
+  if (
+    (path === '/api/ocorrencias/opcoes' || path === '/api/ocorrencias/insumos') &&
+    m === 'GET'
+  ) {
     if (!profile.loggedIn) return 401;
     if (!profile.canRegister && !profile.canView) return 401;
     return 200;
@@ -188,7 +191,7 @@ export function apiAccess(
     return 200;
   }
 
-  const RESERVED = new Set(['opcoes', 'isolation', 'set-mode', 'atas', 'atrasos']);
+  const RESERVED = new Set(['opcoes', 'insumos', 'isolation', 'set-mode', 'atas', 'atrasos']);
   const idMatch = path.match(/^\/api\/ocorrencias\/([^/]+)(\/foto)?$/);
   if (idMatch && m === 'GET' && !RESERVED.has(idMatch[1]!)) {
     if (!profile.loggedIn) return 401;

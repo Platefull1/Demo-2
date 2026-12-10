@@ -195,21 +195,64 @@ export function TransferenciaForm({
       .slice(0, 8);
   }, [busca, produtos, itens]);
 
-  const addProduto = async (p: Produto) => {
-    setBusca('');
-    let custo = '';
-    let origem: string | null = null;
-    if (lojaOrigem && data) {
-      const comp = data.slice(0, 7);
-      const res = await fetch(
-        `/api/cmv-real/transferencias?acao=custo&lojaOrigem=${lojaOrigem}&estoqueInsumoId=${p.estoqueInsumoId}&competencia=${comp}`,
-      );
-      const d = await res.json();
-      if (res.ok && d.custo != null) {
-        custo = String(d.custo).replace('.', ',');
-        origem = d.origem;
-      }
+  const qtdValida = (qtdStr: string) => {
+    const q = Number(String(qtdStr).replace(',', '.'));
+    return Number.isFinite(q) && q > 0;
+  };
+
+  /** Busca média sugerida só depois que a quantidade (KG/UN) está preenchida. */
+  const buscarCustoSugerido = async (
+    estoqueInsumoId: string,
+  ): Promise<{ custo: string; origem: string | null }> => {
+    if (!lojaOrigem || !data) return { custo: '', origem: null };
+    const comp = data.slice(0, 7);
+    const res = await fetch(
+      `/api/cmv-real/transferencias?acao=custo&lojaOrigem=${lojaOrigem}&estoqueInsumoId=${estoqueInsumoId}&competencia=${comp}`,
+    );
+    const d = await res.json();
+    if (res.ok && d.custo != null) {
+      return { custo: String(d.custo).replace('.', ','), origem: d.origem ?? null };
     }
+    return { custo: '', origem: null };
+  };
+
+  const onQuantidadeChange = async (
+    key: string,
+    estoqueInsumoId: string,
+    quantidade: string,
+    preservarManual: boolean,
+  ) => {
+    setItens((prev) =>
+      prev.map((x) => {
+        if (x.key !== key) return x;
+        if (!qtdValida(quantidade)) {
+          // Sem KG: trava e limpa a média
+          return { ...x, quantidade, custoUnitario: '', custoOrigem: null };
+        }
+        return { ...x, quantidade };
+      }),
+    );
+
+    if (!qtdValida(quantidade) || preservarManual) return;
+
+    const sug = await buscarCustoSugerido(estoqueInsumoId);
+    setItens((prev) =>
+      prev.map((x) => {
+        if (x.key !== key) return x;
+        if (!qtdValida(x.quantidade)) return x;
+        if (x.custoOrigem === 'CUSTO_MANUAL' && x.custoUnitario.trim()) return x;
+        return {
+          ...x,
+          custoUnitario: sug.custo,
+          custoOrigem: sug.origem,
+        };
+      }),
+    );
+  };
+
+  const addProduto = (p: Produto) => {
+    setBusca('');
+    // Não busca média aqui — só depois do KG/qtd
     setItens((prev) => [
       ...prev,
       {
@@ -218,8 +261,8 @@ export function TransferenciaForm({
         nome: p.nome,
         unidade: p.unidade,
         quantidade: '',
-        custoUnitario: custo,
-        custoOrigem: origem,
+        custoUnitario: '',
+        custoOrigem: null,
       },
     ]);
   };
@@ -233,12 +276,18 @@ export function TransferenciaForm({
     }, 0);
   }, [itens]);
 
+  const mediaValida = (custoStr: string) => {
+    const c = Number(String(custoStr).replace(',', '.'));
+    return Number.isFinite(c) && c > 0;
+  };
+
   const canSave =
     lojaOrigem &&
     lojaDestino &&
     lojaOrigem !== lojaDestino &&
     data &&
     itens.length > 0 &&
+    itens.every((it) => qtdValida(it.quantidade) && mediaValida(it.custoUnitario)) &&
     !saving;
 
   const salvar = async () => {
@@ -249,16 +298,20 @@ export function TransferenciaForm({
       if (!lojaDestino) throw new Error('Escolha a loja de destino');
       if (lojaOrigem === lojaDestino) throw new Error('Origem e destino não podem ser iguais');
 
+      for (const it of itens) {
+        if (!qtdValida(it.quantidade)) {
+          throw new Error(`Informe a quantidade (KG/UN) de ${it.nome} antes da média`);
+        }
+        if (!mediaValida(it.custoUnitario)) {
+          throw new Error(`Informe a média (R$/${it.unidade}) de ${it.nome}`);
+        }
+      }
       const payloadItens = itens.map((it) => ({
         estoqueInsumoId: it.estoqueInsumoId,
         quantidade: Number(it.quantidade.replace(',', '.')),
-        custoUnitario: it.custoUnitario
-          ? Number(it.custoUnitario.replace(',', '.'))
-          : null,
+        // Média preenchida entra como custo informado (CUSTO_MANUAL na cascata)
+        custoUnitario: Number(it.custoUnitario.replace(',', '.')),
       }));
-      if (payloadItens.some((i) => !(i.quantidade > 0))) {
-        throw new Error('Informe a quantidade de todos os itens');
-      }
 
       let res: Response;
       if (isEdicao && edicao) {
@@ -431,27 +484,32 @@ export function TransferenciaForm({
                 </div>
                 <div className="grid grid-cols-2 gap-2">
                   <div>
-                    <p className="text-xs text-muted-foreground mb-1">Qtd ({it.unidade})</p>
+                    <p className="text-xs text-muted-foreground mb-1">
+                      Qtd ({it.unidade}) <span className="text-destructive">*</span>
+                    </p>
                     <Input
                       inputMode="decimal"
                       value={it.quantidade}
                       onChange={(e) =>
-                        setItens((prev) =>
-                          prev.map((x) =>
-                            x.key === it.key ? { ...x, quantidade: e.target.value } : x,
-                          ),
+                        void onQuantidadeChange(
+                          it.key,
+                          it.estoqueInsumoId,
+                          e.target.value,
+                          it.custoOrigem === 'CUSTO_MANUAL' && !!it.custoUnitario.trim(),
                         )
                       }
                       className="h-9 tabular-nums"
+                      placeholder="Informe primeiro"
                     />
                   </div>
                   <div>
                     <p className="text-xs text-muted-foreground mb-1">
-                      Custo / {it.unidade}
+                      Média / {it.unidade}
                     </p>
                     <Input
                       inputMode="decimal"
                       value={it.custoUnitario}
+                      disabled={!qtdValida(it.quantidade)}
                       onChange={(e) =>
                         setItens((prev) =>
                           prev.map((x) =>
@@ -461,18 +519,25 @@ export function TransferenciaForm({
                           ),
                         )
                       }
-                      className="h-9 tabular-nums"
+                      className="h-9 tabular-nums disabled:opacity-50"
+                      placeholder={qtdValida(it.quantidade) ? 'Valor médio' : 'Preencha a qtd'}
                     />
                   </div>
                 </div>
-                {it.custoOrigem && it.custoOrigem !== 'CUSTO_MANUAL' ? (
+                {!qtdValida(it.quantidade) ? (
                   <p className="text-xs text-muted-foreground">
-                    Custo sugerido da origem
+                    Preencha a quantidade primeiro — a média fica bloqueada
+                  </p>
+                ) : it.custoOrigem && it.custoOrigem !== 'CUSTO_MANUAL' ? (
+                  <p className="text-xs text-muted-foreground">
+                    Média sugerida da origem (pode ajustar)
                   </p>
                 ) : it.custoOrigem === 'CUSTO_MANUAL' ? (
-                  <p className="text-xs text-muted-foreground">Custo manual</p>
+                  <p className="text-xs text-muted-foreground">Média manual</p>
                 ) : (
-                  <p className="text-xs text-muted-foreground">Preencha o custo — sem histórico</p>
+                  <p className="text-xs text-muted-foreground">
+                    Informe a média — sem histórico na origem
+                  </p>
                 )}
               </div>
             ))}

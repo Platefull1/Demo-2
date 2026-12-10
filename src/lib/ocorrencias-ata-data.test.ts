@@ -15,6 +15,9 @@ import {
   rankMotoboys,
   somaAtrasos,
   totalOcorrenciasTexto,
+  comparacaoMesTexto,
+  faltouNaLojaDaAta,
+  narrativasQualidadeOutros,
   variacaoLabel,
   variacaoPainel,
   type OcorrenciaAtaRow,
@@ -36,6 +39,8 @@ function row(over: Partial<OcorrenciaAtaRow>): OcorrenciaAtaRow {
     canalExterno: over.canalExterno ?? null,
     descricao: over.descricao ?? '',
     fotoPaths: over.fotoPaths ?? [],
+    faltouInsumoIds: over.faltouInsumoIds ?? [],
+    faltouInsumoNomes: over.faltouInsumoNomes ?? [],
   };
 }
 
@@ -281,5 +286,51 @@ describe('dados do painel da ata (PDF)', () => {
     assert.equal(variacaoPainel(4, 4, true, 'setembro').indicador, '=');
     assert.equal(variacaoPainel(4, 4, true, 'setembro').cabecalho, 'estável');
     assert.equal(variacaoPainel(4, null, false, 'setembro').tom, 'none');
+  });
+
+  it('comparação mês mostra anterior → atual (diff)', () => {
+    assert.equal(comparacaoMesTexto(15, 12, true), '12 → 15 (+3)');
+    assert.equal(comparacaoMesTexto(8, 10, true), '10 → 8 (−2)');
+    assert.equal(comparacaoMesTexto(4, 4, true), '4 → 4 (0)');
+    assert.equal(comparacaoMesTexto(5, null, false), null);
+  });
+
+  it('faltou na loja lista dia da semana e itens', () => {
+    const linhas = faltouNaLojaDaAta([
+      row({
+        id: 'f1',
+        categorias: ['FALTOU_NA_LOJA'],
+        createdAt: '2026-12-08T15:00:00.000-03:00',
+        faltouInsumoNomes: ['FARINHA', 'QUEIJO'],
+        numeroPedidoSaipos: '55',
+      }),
+      row({ id: 'x', categorias: ['QUALIDADE'], descricao: 'frio' }),
+    ]);
+    assert.equal(linhas.length, 1);
+    assert.equal(linhas[0]!.itens, 'FARINHA, QUEIJO');
+    assert.match(linhas[0]!.quando, /feira,/i);
+    assert.equal(linhas[0]!.pedido, '55');
+  });
+
+  it('narrativas de qualidade e outros incluem descrição', () => {
+    const linhas = narrativasQualidadeOutros([
+      row({
+        id: 'q1',
+        categorias: ['QUALIDADE'],
+        descricao: 'Massa crua no centro',
+        createdAt: '2026-12-09T10:00:00.000-03:00',
+      }),
+      row({
+        id: 'o1',
+        categorias: ['OUTROS'],
+        descricao: 'Cliente reclamou do cheiro',
+      }),
+      row({ id: 'b1', categorias: ['FALTOU_BEBIDA'] }),
+    ]);
+    assert.equal(linhas.length, 2);
+    assert.deepEqual(
+      linhas.map((l) => l.descricao).sort(),
+      ['Cliente reclamou do cheiro', 'Massa crua no centro'],
+    );
   });
 });

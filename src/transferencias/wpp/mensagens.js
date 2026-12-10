@@ -32,7 +32,39 @@ export function msgConfirmacaoOrigem(sessao) {
   return (
     `Transferência #${sessao.codigo}: ${listaItensTexto(sessao.itens)} ` +
     `do ${storeLabel(sessao.lojaOrigem)} para o ${storeLabel(sessao.lojaDestino)}. ` +
-    `Confirma? (sim/não)`
+    `Confirma as quantidades? (sim/não)`
+  );
+}
+
+function formatMedia(valor) {
+  if (valor == null || !(Number(valor) > 0)) return null;
+  return Number(valor).toLocaleString('pt-BR', {
+    minimumFractionDigits: 2,
+    maximumFractionDigits: 2,
+  });
+}
+
+/**
+ * Pedido de média após KG/qtd confirmados — mesma regra da tela.
+ */
+export function msgPedirMedia(sessao) {
+  const linhas = (sessao.itens || []).map((it, idx) => {
+    const nome = it.textoOriginal || `item ${idx + 1}`;
+    const und = (it.unidade || 'KG').toLowerCase();
+    const media = formatMedia(it.custoUnitario);
+    if (media) return `${idx + 1}) ${nome}: R$ ${media}/${und} (sugerida)`;
+    return `${idx + 1}) ${nome}: sem histórico — informe a média (R$/${und})`;
+  });
+  const faltando = (sessao.itens || []).some(
+    (it) => !(it.custoUnitario != null && Number(it.custoUnitario) > 0),
+  );
+  const rodape = faltando
+    ? `Envie os valores na ordem (ex.: 12,50 / 8,00). Quando estiver completo, responda sim.`
+    : `Confirma essas médias? (sim/não) Ou envie outros valores na ordem.`;
+  return (
+    `#${sessao.codigo} — quantidades ok. Agora a média:\n` +
+    `${linhas.join('\n')}\n` +
+    rodape
   );
 }
 

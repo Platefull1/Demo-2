@@ -13,13 +13,13 @@ import {
   type EstoqueCatalogoItem,
 } from '@/lib/estoque/catalogo';
 import { listarAbas } from './importar-catalogo';
-import { ignorarNoCustoDoSaldo } from './bonificacao';
+import { ignorarNoCustoDoSaldo, quantidadeEValorDeCompra } from './bonificacao';
 import {
   custoSaldoEntraNoRecalculo,
-  compararUltimaCompra,
+  mediaPonderadaCompras,
   resolverUmCusto,
   variacaoCustoBloqueada,
-  type CompraHit,
+  type MediaMesHit,
   type CustoResolvido,
 } from './importar-saldo-custo-resolve';
 import { competenciaAnterior } from './lojas';
@@ -140,79 +140,95 @@ function statusExibicaoDe(item: PreviewSaldoItem): PreviewSaldoItem['statusExibi
   return item.status;
 }
 
-async function buscarUltimasComprasAprovadas(params: {
+/**
+ * Média ponderada (Σ valor ÷ Σ qtd) das compras da competência.
+ * Fonte: CmvLancamento COMPRA_NFE + COMPRA_MANUAL (respeita CFOP/bonificação).
+ */
+async function buscarMediaComprasCompetencia(params: {
   tenantUserId: string;
   storeSlug: string;
+  competencia: string;
   estoqueInsumoIds: string[];
-  fim: Date;
 }): Promise<{
-  mesmaLoja: Map<string, CompraHit>;
-  qualquerLoja: Map<string, CompraHit>;
+  mesmaLoja: Map<string, MediaMesHit>;
+  qualquerLoja: Map<string, MediaMesHit>;
 }> {
-  const mesmaLoja = new Map<string, CompraHit>();
-  const qualquerLoja = new Map<string, CompraHit>();
+  const mesmaLoja = new Map<string, MediaMesHit>();
+  const qualquerLoja = new Map<string, MediaMesHit>();
   if (params.estoqueInsumoIds.length === 0) return { mesmaLoja, qualquerLoja };
 
-  const itens = await prisma.nfeItem.findMany({
+  const lancs = await prisma.cmvLancamento.findMany({
     where: {
+      userId: params.tenantUserId,
+      competencia: params.competencia,
       estoqueInsumoId: { in: params.estoqueInsumoIds },
-      status: 'MAPEADO',
-      quantidadeConvertida: { gt: 0 },
-      valorLiquido: { gt: 0 },
-      nota: {
-        userId: params.tenantUserId,
-        status: 'APROVADA',
-        dataEntrada: { lt: params.fim },
-      },
+      tipo: { in: ['COMPRA_NFE', 'COMPRA_MANUAL'] },
     },
     select: {
       estoqueInsumoId: true,
-      valorLiquido: true,
-      quantidadeConvertida: true,
-      cfop: true,
-      alertas: true,
-      nota: {
-        select: {
-          numero: true,
-          storeSlug: true,
-          dataEntrada: true,
-          createdAt: true,
-        },
-      },
+      storeSlug: true,
+      quantidade: true,
+      valorTotal: true,
+      tipo: true,
+      nfeItem: { select: { cfop: true, alertas: true } },
     },
   });
 
-  type Hit = CompraHit & { createdAt: Date };
-  const melhor = (atual: Hit | undefined, novo: Hit): Hit => {
-    if (!atual) return novo;
-    return compararUltimaCompra(novo, atual) < 0 ? novo : atual;
-  };
-  const melhorLoja = new Map<string, Hit>();
-  const melhorGrupo = new Map<string, Hit>();
+  type Acc = { partes: Array<{ quantidade: number; valor: number }>; storeSlug: string };
+  const accLoja = new Map<string, Acc>();
+  const accGrupo = new Map<string, Acc>();
 
-  for (const it of itens) {
-    if (!it.estoqueInsumoId) continue;
-    if (ignorarNoCustoDoSaldo({ cfop: it.cfop, alertas: it.alertas })) continue;
-    const q = Number(it.quantidadeConvertida);
-    const v = Number(it.valorLiquido);
-    if (!(q > 0) || !(v > 0)) continue;
-    const custo = v / q;
-    if (!(custo > 0) || !Number.isFinite(custo)) continue;
-    const hit: Hit = {
-      custo,
-      storeSlug: it.nota.storeSlug,
-      numero: it.nota.numero,
-      dataEntrada: it.nota.dataEntrada,
-      createdAt: it.nota.createdAt,
-    };
-    melhorGrupo.set(it.estoqueInsumoId, melhor(melhorGrupo.get(it.estoqueInsumoId), hit));
-    if (it.nota.storeSlug === params.storeSlug) {
-      melhorLoja.set(it.estoqueInsumoId, melhor(melhorLoja.get(it.estoqueInsumoId), hit));
+  const push = (map: Map<string, Acc>, id: string, storeSlug: string, q: number, v: number) => {
+    const cur = map.get(id) ?? { partes: [], storeSlug };
+    cur.partes.push({ quantidade: q, valor: v });
+    // Guarda a loja alvo (ou a primeira vista no grupo)
+    if (!map.has(id)) cur.storeSlug = storeSlug;
+    map.set(id, cur);
+  };
+
+  for (const l of lancs) {
+    if (l.tipo === 'COMPRA_NFE' && l.nfeItem) {
+      if (ignorarNoCustoDoSaldo({ cfop: l.nfeItem.cfop, alertas: l.nfeItem.alertas })) {
+        continue;
+      }
+    }
+    const brutoQ = Number(l.quantidade);
+    const brutoV = Number(l.valorTotal);
+    const compra = quantidadeEValorDeCompra({
+      quantidade: brutoQ,
+      valor: brutoV,
+      cfop: l.tipo === 'COMPRA_NFE' ? l.nfeItem?.cfop : null,
+    });
+    if (!Number.isFinite(compra.quantidade) || !Number.isFinite(compra.valor)) continue;
+    if (compra.quantidade === 0 && compra.valor === 0) continue;
+
+    push(accGrupo, l.estoqueInsumoId, l.storeSlug, compra.quantidade, compra.valor);
+    if (l.storeSlug === params.storeSlug) {
+      push(accLoja, l.estoqueInsumoId, l.storeSlug, compra.quantidade, compra.valor);
     }
   }
 
-  for (const [id, hit] of melhorLoja) mesmaLoja.set(id, hit);
-  for (const [id, hit] of melhorGrupo) qualquerLoja.set(id, hit);
+  const toHit = (id: string, acc: Acc): MediaMesHit | null => {
+    const m = mediaPonderadaCompras(acc.partes);
+    if (!m) return null;
+    return {
+      custo: m.custo,
+      storeSlug: acc.storeSlug === params.storeSlug ? params.storeSlug : acc.storeSlug,
+      competencia: params.competencia,
+      nCompras: m.nCompras,
+      qtdTotal: m.qtdTotal,
+      valorTotal: m.valorTotal,
+    };
+  };
+
+  for (const [id, acc] of accLoja) {
+    const hit = toHit(id, acc);
+    if (hit) mesmaLoja.set(id, { ...hit, storeSlug: params.storeSlug });
+  }
+  for (const [id, acc] of accGrupo) {
+    const hit = toHit(id, acc);
+    if (hit) qualquerLoja.set(id, hit);
+  }
 
   return { mesmaLoja, qualquerLoja };
 }
@@ -355,7 +371,6 @@ export async function resolverCustosSaldo(params: {
 
   const comId = precisa.filter((i) => i.estoqueInsumoId);
   const ids = [...new Set(comId.map((i) => i.estoqueInsumoId!))];
-  const fim = fimCompetenciaUtc(params.competencia);
 
   const nomesSemCusto = precisa.map((i) => i.nome);
   const agAnterior = params.planilhaBuffer
@@ -367,11 +382,11 @@ export async function resolverCustosSaldo(params: {
     : new Map<string, AgAnteriorHit>();
 
   const [compras, outraLoja, cmvTeorico] = await Promise.all([
-    buscarUltimasComprasAprovadas({
+    buscarMediaComprasCompetencia({
       tenantUserId: params.tenantUserId,
       storeSlug: params.storeSlug,
+      competencia: params.competencia,
       estoqueInsumoIds: ids,
-      fim,
     }),
     buscarCustoOutraLoja({
       tenantUserId: params.tenantUserId,
@@ -399,8 +414,8 @@ export async function resolverCustosSaldo(params: {
       estoqueInsumoId: i.estoqueInsumoId,
       competencia: params.competencia,
       agAnterior,
-      comprasLoja: compras.mesmaLoja,
-      comprasGrupo: compras.qualquerLoja,
+      mediaLoja: compras.mesmaLoja,
+      mediaGrupo: compras.qualquerLoja,
       outraLoja,
       cmvTeorico,
     });
@@ -433,9 +448,15 @@ export async function preencherCustosPendentesFechamento(params: {
   competenciaSaldo: string;
   /**
    * true no fechamento aberto, na aprovação/edição de nota e na contagem:
-   * refaz também custo positivo que não seja MANUAL nem PLANILHA.
+   * refaz também custo positivo (PLANILHA inclusive; MANUAL continua protegido).
    */
   recalcularExistentes?: boolean;
+  /** Backfill: ignora status FECHADO do mês. */
+  ignorarFechamento?: boolean;
+  /** Backfill: também sobrescreve MANUAL. */
+  sobrescreverProtegidos?: boolean;
+  /** Backfill: não bloqueia variação >50% (média do mês é a fonte da verdade). */
+  ignorarBloqueioVariacao?: boolean;
   itens: Array<{
     estoqueInsumoId: string;
     nome: string;
@@ -462,19 +483,20 @@ export async function preencherCustosPendentesFechamento(params: {
       custoOrigem: i.custoOrigem,
       custoMedio: i.custoMedio,
       recalcularExistentes: params.recalcularExistentes === true,
+      ignorarFechamento: params.ignorarFechamento === true,
+      sobrescreverProtegidos: params.sobrescreverProtegidos === true,
     }),
   );
   if (!precisa.length) return { atualizados: 0, bloqueados: [] as CustoForaDoPadrao[] };
 
   const ids = precisa.map((i) => i.estoqueInsumoId);
-  const fim = fimCompetenciaUtc(params.competenciaSaldo);
 
   const [compras, outraLoja, cmvTeorico] = await Promise.all([
-    buscarUltimasComprasAprovadas({
+    buscarMediaComprasCompetencia({
       tenantUserId: params.tenantUserId,
       storeSlug: params.storeSlug,
+      competencia: params.competenciaSaldo,
       estoqueInsumoIds: ids,
-      fim,
     }),
     buscarCustoOutraLoja({
       tenantUserId: params.tenantUserId,
@@ -492,17 +514,30 @@ export async function preencherCustosPendentesFechamento(params: {
   let updated = 0;
   const bloqueados: CustoForaDoPadrao[] = [];
   for (const it of precisa) {
+    const hasMediaLoja = compras.mesmaLoja.has(it.estoqueInsumoId);
+    const temCustoAtual = it.custoMedio != null && it.custoMedio > 0;
+
+    // Sem compra na própria loja: não sobrescreve custo já preenchido com média/grupo
+    // de outra unidade (evita preço de fardo etc.). Só preenche se estiver pendente.
+    if (!hasMediaLoja && temCustoAtual && params.recalcularExistentes) {
+      continue;
+    }
+
     const resolved = resolverUmCusto({
       nomeProduto: it.nome,
       estoqueInsumoId: it.estoqueInsumoId,
       competencia: params.competenciaSaldo,
-      comprasLoja: compras.mesmaLoja,
-      comprasGrupo: compras.qualquerLoja,
-      outraLoja,
-      cmvTeorico,
+      mediaLoja: compras.mesmaLoja,
+      // Grupo só como fallback de pendente (sem custo atual)
+      mediaGrupo: temCustoAtual && hasMediaLoja ? undefined : compras.qualquerLoja,
+      outraLoja: temCustoAtual && hasMediaLoja ? undefined : outraLoja,
+      cmvTeorico: temCustoAtual && hasMediaLoja ? undefined : cmvTeorico,
     });
+    const isMediaLoja = resolved.custoOrigem === 'MEDIA_MES_LOJA';
     if (
       resolved.custoMedio != null &&
+      !params.ignorarBloqueioVariacao &&
+      !isMediaLoja &&
       variacaoCustoBloqueada(it.custoMedio, resolved.custoMedio)
     ) {
       bloqueados.push({

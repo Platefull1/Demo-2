@@ -3,6 +3,8 @@ import assert from 'node:assert/strict';
 import {
   compararUltimaCompra,
   custoSaldoEntraNoRecalculo,
+  mediaPonderadaCompras,
+  resolverUmCusto,
   variacaoCustoBloqueada,
 } from './importar-saldo-custo-resolve';
 
@@ -59,7 +61,7 @@ describe('custo do saldo final', () => {
     );
   });
 
-  it('custo da planilha não é sobrescrito mesmo com recalcularExistentes', () => {
+  it('custo da planilha é sobrescrito com recalcularExistentes (média do mês)', () => {
     assert.equal(
       custoSaldoEntraNoRecalculo({
         fechamentoFechado: false,
@@ -67,6 +69,19 @@ describe('custo do saldo final', () => {
         custoOrigem: 'PLANILHA',
         custoMedio: 15.2589,
         recalcularExistentes: true,
+      }),
+      true,
+    );
+  });
+
+  it('custo da planilha permanece sem o gatilho recalcularExistentes', () => {
+    assert.equal(
+      custoSaldoEntraNoRecalculo({
+        fechamentoFechado: false,
+        qtd: 53.795,
+        custoOrigem: 'PLANILHA',
+        custoMedio: 15.2589,
+        recalcularExistentes: false,
       }),
       false,
     );
@@ -166,5 +181,39 @@ describe('custo do saldo final', () => {
       }),
       false,
     );
+  });
+
+  it('média ponderada das compras do mês (abacaxi)', () => {
+    const m = mediaPonderadaCompras([
+      { quantidade: 4.8, valor: 174.04 },
+      { quantidade: 4.8, valor: 165.91 },
+      { quantidade: 4.8, valor: 149.39 },
+      { quantidade: 2.4, valor: 78.01 },
+    ]);
+    assert.ok(m);
+    assert.equal(m!.nCompras, 4);
+    assert.ok(Math.abs(m!.custo - 33.7708333333) < 0.0001);
+
+    const r = resolverUmCusto({
+      nomeProduto: 'ABACAXI',
+      estoqueInsumoId: 'aba',
+      competencia: '2026-11',
+      mediaLoja: new Map([
+        [
+          'aba',
+          {
+            custo: m!.custo,
+            storeSlug: 'uberaba',
+            competencia: '2026-11',
+            nCompras: m!.nCompras,
+            qtdTotal: m!.qtdTotal,
+            valorTotal: m!.valorTotal,
+          },
+        ],
+      ]),
+    });
+    assert.equal(r.custoOrigem, 'MEDIA_MES_LOJA');
+    assert.ok(Math.abs((r.custoMedio ?? 0) - 33.7708) < 0.001);
+    assert.match(r.custoOrigemDetalhe || '', /Média 4 compra/i);
   });
 });

@@ -6,6 +6,14 @@ export const SAIPOS_MAX = 20;
 export const EXTERNO_MAX = 30;
 export const PAGE_SIZE_MAX = 100;
 export const PAGE_SIZE_DEFAULT = 25;
+export const FALTOU_INSUMOS_MAX = 20;
+
+export const faltouInsumoSchema = z.object({
+  id: z.string().trim().min(1).max(64),
+  nome: z.string().trim().min(1).max(120),
+});
+
+export type FaltouInsumoInput = z.infer<typeof faltouInsumoSchema>;
 
 export const ocorrenciaBodySchema = z
   .object({
@@ -30,6 +38,7 @@ export const ocorrenciaBodySchema = z
       .optional()
       .transform((s) => (s && s.length > 0 ? s : undefined)),
     categorias: z.array(z.string().max(40)).max(CATEGORIA_CHIP_VALUES.length).default([]),
+    faltouInsumos: z.array(faltouInsumoSchema).max(FALTOU_INSUMOS_MAX).default([]),
     idempotencyKey: z.preprocess(
       (v) => (typeof v === 'string' && v.trim() === '' ? undefined : v),
       z.string().uuid().optional(),
@@ -46,10 +55,22 @@ export const ocorrenciaBodySchema = z
   .superRefine((data, ctx) => {
     const result = resolverCategorias(data.categorias, data.descricao);
     if (result.ok === false) {
+      const path: (string | number)[] =
+        result.error.toLowerCase().includes('qualidade') || data.categorias.length === 0
+          ? ['descricao']
+          : ['categorias'];
       ctx.addIssue({
         code: z.ZodIssueCode.custom,
         message: result.error,
-        path: data.categorias.length === 0 ? ['descricao'] : ['categorias'],
+        path,
+      });
+      return;
+    }
+    if (result.categorias.includes('FALTOU_NA_LOJA') && data.faltouInsumos.length === 0) {
+      ctx.addIssue({
+        code: z.ZodIssueCode.custom,
+        message: 'Selecione o que faltou na loja',
+        path: ['faltouInsumos'],
       });
     }
     if (data.numeroPedidoExterno && !data.canalExterno) {
@@ -71,6 +92,29 @@ export function parseCategorias(raw: FormDataEntryValue | null): string[] {
       .split(',')
       .map((s) => s.trim())
       .filter(Boolean);
+  }
+}
+
+export function parseFaltouInsumos(raw: FormDataEntryValue | null): FaltouInsumoInput[] {
+  if (!raw || typeof raw !== 'string') return [];
+  try {
+    const parsed = JSON.parse(raw);
+    if (!Array.isArray(parsed)) return [];
+    const out: FaltouInsumoInput[] = [];
+    for (const item of parsed) {
+      if (!item || typeof item !== 'object') continue;
+      const id = typeof (item as { id?: unknown }).id === 'string'
+        ? (item as { id: string }).id.trim()
+        : '';
+      const nome = typeof (item as { nome?: unknown }).nome === 'string'
+        ? (item as { nome: string }).nome.trim()
+        : '';
+      if (id && nome) out.push({ id, nome });
+      if (out.length >= FALTOU_INSUMOS_MAX) break;
+    }
+    return out;
+  } catch {
+    return [];
   }
 }
 

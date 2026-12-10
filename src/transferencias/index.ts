@@ -4,6 +4,8 @@ export { converterQuantidadeParaCmv } from './quantidade';
 export {
   listarSessoesVisiveis,
   criarSessao,
+  prepararCustosOrigem,
+  informarCustosOrigem,
   confirmarOrigem,
   pedirEsclarecimento,
   confirmarRecebimento,
