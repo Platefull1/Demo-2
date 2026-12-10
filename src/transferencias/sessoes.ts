@@ -183,7 +183,7 @@ export async function criarSessao(
 }
 
 function assertGerenteOrigem(
-  sessao: SessaoTransferenciaResumo,
+  sessao: SessaoRow,
   gerenteId: string,
   estados: SessaoTransferenciaEstado[],
 ) {
