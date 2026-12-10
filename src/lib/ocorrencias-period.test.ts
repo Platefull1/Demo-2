@@ -6,9 +6,12 @@ import {
   monthYearLabelSP,
   previousMonth,
   monthsOverlappingRange,
+  parseOcorridoEmYmd,
   spDayStart,
   spDayEnd,
+  spNoon,
   saoPauloYmd,
+  todayYmdSP,
   formatOcorrenciaDateTime,
 } from './ocorrencias-period';
 
@@ -51,5 +54,22 @@ describe('período America/Sao_Paulo', () => {
     assert.match(label, /31\/10\/26 23:15/);
     const utcIso = '2026-11-01T02:15:00.000Z';
     assert.match(formatOcorrenciaDateTime(utcIso), /31\/10\/26 23:15/);
+  });
+
+  it('parseOcorridoEmYmd aceita passado e rejeita futuro/inválido', () => {
+    const now = new Date('2026-05-10T15:00:00.000-03:00');
+    assert.equal(todayYmdSP(now), '2026-05-10');
+
+    const ok = parseOcorridoEmYmd('2026-04-15', now);
+    assert.equal(ok.ok, true);
+    if (ok.ok) {
+      assert.equal(ok.ymd, '2026-04-15');
+      assert.equal(spNoon(ok.ymd).toISOString(), '2026-04-15T15:00:00.000Z');
+    }
+
+    assert.equal(parseOcorridoEmYmd('2026-05-10', now).ok, true);
+    assert.equal(parseOcorridoEmYmd('2026-05-11', now).ok, false);
+    assert.equal(parseOcorridoEmYmd('2026-02-31', now).ok, false);
+    assert.equal(parseOcorridoEmYmd('abc', now).ok, false);
   });
 });

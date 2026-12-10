@@ -3,8 +3,14 @@ import { stackServerApp } from '@/stack';
 import { getOcorrenciasContext, isOcorrenciasOnlyUser } from '@/lib/ocorrencias-auth';
 import NovaOcorrenciaClient from './NovaOcorrenciaClient';
 
-export default async function NovaOcorrenciaPage() {
+export default async function NovaOcorrenciaPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ outroMes?: string }>;
+}) {
   const ctx = await getOcorrenciasContext();
+  const params = await searchParams;
+  const outroMes = params.outroMes === '1';
 
   if (!ctx) {
     const user = await stackServerApp.getUser({ or: 'return-null' });
@@ -12,7 +18,10 @@ export default async function NovaOcorrenciaPage() {
     if (user) redirect('/auth/continuar');
     redirect('/auth/login');
   }
-  if (!ctx.canRegister) {
+  // Registro normal: precisa registrar. Outro mês: só quem tem ver_ocorrencias.
+  if (outroMes) {
+    if (!ctx.canView) redirect('/ocorrencias/nova');
+  } else if (!ctx.canRegister) {
     if (ctx.canView) redirect('/ocorrencias');
     redirect('/auth/continuar');
   }
@@ -23,6 +32,7 @@ export default async function NovaOcorrenciaPage() {
     <NovaOcorrenciaClient
       isOcorrenciasOnly={isOcorrenciasOnly}
       canView={ctx.canView}
+      outroMes={outroMes && ctx.canView}
     />
   );
 }

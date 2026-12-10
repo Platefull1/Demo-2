@@ -134,8 +134,10 @@ function nomeExibicaoUsuario(nome: string): string {
 
 export default function OcorrenciasClient({
   canRegister = false,
+  canView = false,
 }: {
   canRegister?: boolean;
+  canView?: boolean;
 }) {
   const padrao = mesAtualYmd();
   const [inicio, setInicio] = useState(padrao.inicio);
@@ -402,13 +404,25 @@ export default function OcorrenciasClient({
         title="Central de Ocorrências"
         description="Ocorrências registradas pelos funcionários das lojas"
         actions={
-          canRegister ? (
-            <Button asChild>
-              <Link href="/ocorrencias/nova">
-                <Plus className="size-4" />
-                Registrar ocorrência
-              </Link>
-            </Button>
+          canRegister || canView ? (
+            <div className="flex flex-wrap items-center gap-2">
+              {canView && (
+                <Button variant="outline" asChild>
+                  <Link href="/ocorrencias/nova?outroMes=1">
+                    <Plus className="size-4" />
+                    Registrar de outro mês
+                  </Link>
+                </Button>
+              )}
+              {canRegister && (
+                <Button asChild>
+                  <Link href="/ocorrencias/nova">
+                    <Plus className="size-4" />
+                    Registrar ocorrência
+                  </Link>
+                </Button>
+              )}
+            </div>
           ) : undefined
         }
       />

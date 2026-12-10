@@ -106,9 +106,73 @@ export function spDayStart(ymd: string): Date {
   return new Date(`${ymd}T00:00:00.000${SP_OFFSET}`);
 }
 
+/** Interpreta YYYY-MM-DD como meio-dia em São Paulo (registro retroativo). */
+export function spNoon(ymd: string): Date {
+  return new Date(`${ymd}T12:00:00.000${SP_OFFSET}`);
+}
+
 /** Interpreta YYYY-MM-DD como fim do dia em São Paulo. */
 export function spDayEnd(ymd: string): Date {
   return new Date(`${ymd}T23:59:59.999${SP_OFFSET}`);
+}
+
+/** YYYY-MM-DD civil SP de hoje. */
+export function todayYmdSP(now = new Date()): string {
+  const { year, month, day } = saoPauloYmd(now);
+  return `${year}-${String(month).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
+}
+
+/**
+ * Data civil válida para registro retroativo (só quem tem ver_ocorrencias).
+ * Aceita qualquer dia até hoje (SP); rejeita futuro e datas inválidas.
+ */
+export function parseOcorridoEmYmd(
+  raw: string | null | undefined,
+  now = new Date(),
+): { ok: true; ymd: string } | { ok: false; error: string } {
+  if (raw == null || typeof raw !== 'string' || raw.trim() === '') {
+    return { ok: false, error: 'Data da ocorrência obrigatória' };
+  }
+  const ymd = raw.trim();
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(ymd)) {
+    return { ok: false, error: 'Data da ocorrência inválida' };
+  }
+  const [ys, ms, ds] = ymd.split('-');
+  const year = Number(ys);
+  const month = Number(ms);
+  const day = Number(ds);
+  if (
+    !Number.isFinite(year) ||
+    !Number.isFinite(month) ||
+    !Number.isFinite(day) ||
+    month < 1 ||
+    month > 12 ||
+    day < 1 ||
+    day > 31
+  ) {
+    return { ok: false, error: 'Data da ocorrência inválida' };
+  }
+  const probe = spNoon(ymd);
+  const check = saoPauloYmd(probe);
+  if (check.year !== year || check.month !== month || check.day !== day) {
+    return { ok: false, error: 'Data da ocorrência inválida' };
+  }
+  if (ymd > todayYmdSP(now)) {
+    return { ok: false, error: 'Data da ocorrência não pode ser no futuro' };
+  }
+  // Limite razoável: não antes de 24 meses civis
+  const { year: cy, month: cm } = saoPauloYmd(now);
+  let minY = cy;
+  let minM = cm - 24;
+  while (minM <= 0) {
+    minM += 12;
+    minY -= 1;
+  }
+  const minYmd = `${minY}-${String(minM).padStart(2, '0')}-01`;
+  if (ymd < minYmd) {
+    return { ok: false, error: 'Data da ocorrência muito antiga' };
+  }
+  return { ok: true, ymd };
 }
 
 /** Data/hora da ocorrência sempre em America/Sao_Paulo. */

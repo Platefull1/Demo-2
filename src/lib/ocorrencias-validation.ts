@@ -34,6 +34,14 @@ export const ocorrenciaBodySchema = z
       (v) => (typeof v === 'string' && v.trim() === '' ? undefined : v),
       z.string().uuid().optional(),
     ),
+    /** YYYY-MM-DD — só aceito na API se o usuário tiver ver_ocorrencias. */
+    ocorridoEm: z.preprocess(
+      (v) => (typeof v === 'string' && v.trim() === '' ? undefined : v),
+      z
+        .string()
+        .regex(/^\d{4}-\d{2}-\d{2}$/, 'Data da ocorrência inválida')
+        .optional(),
+    ),
   })
   .superRefine((data, ctx) => {
     const result = resolverCategorias(data.categorias, data.descricao);

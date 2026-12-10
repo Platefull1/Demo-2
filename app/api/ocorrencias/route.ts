@@ -14,8 +14,10 @@ import { displayLojaAta } from '@/lib/ocorrencias-ata-data';
 import {
   currentMonthBoundsSP,
   monthsOverlappingRange,
+  parseOcorridoEmYmd,
   spDayStart,
   spDayEnd,
+  spNoon,
   saoPauloYmd,
 } from '@/lib/ocorrencias-period';
 import { CanalOcorrencia, CategoriaOcorrencia, Prisma } from '@prisma/client';
@@ -52,7 +54,7 @@ function ymdFromIsoOrDate(value: string | null): string | null {
 
 // ── POST /api/ocorrencias ─────────────────────────────────────────────────────
 export async function POST(request: NextRequest) {
-  const { ctx, error } = await requireOcorrenciasContext('REGISTRAR');
+  const { ctx, error } = await requireOcorrenciasContext('ANY');
   if (error) return error;
 
   if (!rateLimitAllow(`post:${ctx.stackUserId}`, POST_OCORRENCIA_LIMIT, POST_OCORRENCIA_WINDOW_MS)) {
@@ -74,6 +76,26 @@ export async function POST(request: NextRequest) {
     return NextResponse.json(
       { error: 'Requisição inválida (multipart esperado)' },
       { status: 400 },
+    );
+  }
+
+  const ocorridoEmPreview =
+    typeof formData.get('ocorridoEm') === 'string'
+      ? String(formData.get('ocorridoEm')).trim()
+      : '';
+  // Sem data retroativa: exige registrar_ocorrencias.
+  // Com data: só ver_ocorrencias (lançamento de outros meses na central).
+  if (ocorridoEmPreview) {
+    if (!ctx.canView) {
+      return NextResponse.json(
+        { error: 'Sem permissão para registrar ocorrência em outra data' },
+        { status: 403 },
+      );
+    }
+  } else if (!ctx.canRegister) {
+    return NextResponse.json(
+      { error: 'Sem permissão para registrar ocorrências' },
+      { status: 403 },
     );
   }
 
@@ -114,6 +136,7 @@ export async function POST(request: NextRequest) {
     motoboyId: formData.get('motoboyId') || undefined,
     categorias: parseCategorias(formData.get('categorias')),
     idempotencyKey: (formData.get('idempotencyKey') as string | null) || undefined,
+    ocorridoEm: (formData.get('ocorridoEm') as string | null) || undefined,
   };
 
   const parsed = ocorrenciaBodySchema.safeParse(campos);
@@ -133,7 +156,17 @@ export async function POST(request: NextRequest) {
     motoboyId,
     categorias: categoriasEnviadas,
     idempotencyKey,
+    ocorridoEm: ocorridoEmRaw,
   } = parsed.data;
+
+  let createdAtOverride: Date | undefined;
+  if (ocorridoEmRaw) {
+    const ocorrido = parseOcorridoEmYmd(ocorridoEmRaw);
+    if (ocorrido.ok === false) {
+      return NextResponse.json({ error: ocorrido.error }, { status: 400 });
+    }
+    createdAtOverride = spNoon(ocorrido.ymd);
+  }
 
   const cats = resolverCategorias(categoriasEnviadas, descricao);
   if (cats.ok === false) {
@@ -171,8 +204,8 @@ export async function POST(request: NextRequest) {
   }
 
   const ocorrenciaId = randomUUID();
-  const { year, month } = saoPauloYmd();
-  const mesPasta = `${year}-${String(month).padStart(2, '0')}`;
+  const pastaRef = createdAtOverride ? saoPauloYmd(createdAtOverride) : saoPauloYmd();
+  const mesPasta = `${pastaRef.year}-${String(pastaRef.month).padStart(2, '0')}`;
   const fotoPaths = jpegBuffers.map((_, i) =>
     fotoPathFor(ctx.userId, ocorrenciaId, mesPasta, i),
   );
@@ -211,6 +244,7 @@ export async function POST(request: NextRequest) {
         motoboyId: motoboyId || null,
         criadoPorUserId: ctx.stackUserId,
         ...(idempotencyKey ? { idempotencyKey } : {}),
+        ...(createdAtOverride ? { createdAt: createdAtOverride } : {}),
       },
       select: {
         id: true,

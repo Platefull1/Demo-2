@@ -15,5 +15,10 @@ export default async function OcorrenciasPage() {
     redirect('/dashboard');
   }
 
-  return <OcorrenciasClient canRegister={ctx.canRegister} />;
+  return (
+    <OcorrenciasClient
+      canRegister={ctx.canRegister}
+      canView={ctx.canView}
+    />
+  );
 }

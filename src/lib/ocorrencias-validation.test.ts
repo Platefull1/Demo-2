@@ -105,6 +105,21 @@ describe('ocorrenciaBodySchema', () => {
       assert.equal('id' in r.data, false);
     }
   });
+
+  it('aceita ocorridoEm YYYY-MM-DD opcional', () => {
+    const ok = ocorrenciaBodySchema.safeParse(base({ ocorridoEm: '2026-03-01' }));
+    assert.equal(ok.success, true);
+    if (ok.success) assert.equal(ok.data.ocorridoEm, '2026-03-01');
+
+    const vazio = ocorrenciaBodySchema.safeParse(base({ ocorridoEm: '' }));
+    assert.equal(vazio.success, true);
+    if (vazio.success) assert.equal(vazio.data.ocorridoEm, undefined);
+
+    assert.equal(
+      ocorrenciaBodySchema.safeParse(base({ ocorridoEm: '01/03/2026' })).success,
+      false,
+    );
+  });
 });
 
 describe('paginação e busca', () => {

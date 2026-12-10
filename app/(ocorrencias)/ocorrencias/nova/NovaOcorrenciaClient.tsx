@@ -5,8 +5,10 @@ import { useUser } from '@stackframe/stack';
 import { useRouter } from 'next/navigation';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
+import { DatePicker } from '@/components/ui/date-picker';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
+import { previousMonth, saoPauloYmd, todayYmdSP } from '@/lib/ocorrencias-period';
 import {
   Command,
   CommandEmpty,
@@ -111,15 +113,26 @@ function formatBytes(n: number) {
 }
 
 
+function defaultOcorridoEmOutroMes(): string {
+  const { year, month } = saoPauloYmd();
+  const prev = previousMonth(year, month);
+  const lastDay = new Date(prev.ano, prev.mes, 0).getDate();
+  return `${prev.ano}-${String(prev.mes).padStart(2, '0')}-${String(lastDay).padStart(2, '0')}`;
+}
+
 export default function NovaOcorrenciaClient({
   isOcorrenciasOnly,
   canView = false,
+  outroMes = false,
 }: {
   isOcorrenciasOnly: boolean;
   canView?: boolean;
+  /** Só quem tem ver_ocorrencias pode abrir este modo (data retroativa). */
+  outroMes?: boolean;
 }) {
   const user = useUser({ or: 'return-null' });
   const router = useRouter();
+  const modoOutroMes = Boolean(canView && outroMes);
 
   const [lojas, setLojas] = useState<Loja[]>([]);
   const [motoboys, setMotoboys] = useState<Motoboy[]>([]);
@@ -138,6 +151,9 @@ export default function NovaOcorrenciaClient({
   const [erroMotoboys, setErroMotoboys] = useState(false);
   const [arrastando, setArrastando] = useState(false);
   const [categorias, setCategorias] = useState<CategoriaChip[]>([]);
+  const [ocorridoEm, setOcorridoEm] = useState(() =>
+    canView && outroMes ? defaultOcorridoEmOutroMes() : '',
+  );
 
   const [enviando, setEnviando] = useState(false);
   const [erro, setErro] = useState<string | null>(null);
@@ -147,6 +163,7 @@ export default function NovaOcorrenciaClient({
     canal?: string;
     descricao?: string;
     foto?: string;
+    ocorridoEm?: string;
   }>({});
 
   const fileInputRef = useRef<HTMLInputElement>(null);
@@ -277,6 +294,9 @@ export default function NovaOcorrenciaClient({
     if (categorias.length === 0 && descricao.trim().length < 10) {
       next.descricao = 'Descrição deve ter pelo menos 10 caracteres';
     }
+    if (modoOutroMes && !ocorridoEm) {
+      next.ocorridoEm = 'Informe a data da ocorrência';
+    }
     setErrosCampo(next);
     return Object.keys(next).length === 0;
   }
@@ -311,6 +331,7 @@ export default function NovaOcorrenciaClient({
       fd.append('descricao', descricao.trim());
       fd.append('categorias', JSON.stringify(categorias));
       if (motoboyId) fd.append('motoboyId', motoboyId);
+      if (modoOutroMes && ocorridoEm) fd.append('ocorridoEm', ocorridoEm);
       fd.append('idempotencyKey', idempotencyKeyRef.current);
 
       for (let i = 0; i < fotos.length; i++) {
@@ -488,7 +509,11 @@ export default function NovaOcorrenciaClient({
         <main className="flex-1 px-4 py-8 flex justify-center items-start">
           <div className="w-full max-w-[720px] rounded-xl border border-border bg-card p-6 md:p-8 mb-8">
             <h1 className="text-2xl font-semibold text-foreground mb-1">Qual loja?</h1>
-            <p className="text-sm text-muted-foreground mb-6">Escolha a loja da ocorrência</p>
+            <p className="text-sm text-muted-foreground mb-6">
+              {modoOutroMes
+                ? 'Registro em outra data — escolha a loja da ocorrência'
+                : 'Escolha a loja da ocorrência'}
+            </p>
 
             {carregandoOpcoes ? (
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -539,6 +564,30 @@ export default function NovaOcorrenciaClient({
               Trocar
             </button>
           </div>
+
+          {modoOutroMes && (
+            <div className="space-y-1.5">
+              <label className="text-xs text-muted-foreground">
+                Data da ocorrência <span className="text-destructive">*</span>
+              </label>
+              <DatePicker
+                value={ocorridoEm || null}
+                onChange={(v) => {
+                  setOcorridoEm(v ?? '');
+                  setErrosCampo((er) => ({ ...er, ocorridoEm: undefined }));
+                }}
+                max={todayYmdSP()}
+                placeholder="Selecionar data"
+                aria-label="Data da ocorrência"
+              />
+              <p className="text-xs text-muted-foreground">
+                Use para lançar ocorrências de meses anteriores.
+              </p>
+              {errosCampo.ocorridoEm && (
+                <p className="text-xs text-destructive">{errosCampo.ocorridoEm}</p>
+              )}
+            </div>
+          )}
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
             <div className="space-y-1.5">
