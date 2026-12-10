@@ -182,8 +182,142 @@ export async function criarSessao(
   return serializar(row);
 }
 
+function assertGerenteOrigem(
+  sessao: SessaoTransferenciaResumo,
+  gerenteId: string,
+  estados: SessaoTransferenciaEstado[],
+) {
+  if (!estados.includes(sessao.estado)) {
+    throw new Error(`Sessão ${sessao.codigo} não aceita esta ação no estado atual`);
+  }
+  if (gerenteId !== sessao.gerenteOrigemId) {
+    throw new Error('Só o gerente da loja de origem pode confirmar o envio');
+  }
+}
+
+/**
+ * Após as quantidades (KG/UN) estarem ok: sugere médias da origem.
+ * Não avança o estado — o WhatsApp pede confirmação/ajuste da média antes de congelar.
+ */
+export async function prepararCustosOrigem(params: {
+  sessaoId: string;
+  gerenteId: string;
+  dataRef?: Date;
+}): Promise<SessaoTransferenciaResumo> {
+  const sessao = await carregarSessao(params.sessaoId);
+  assertGerenteOrigem(sessao, params.gerenteId, [
+    'AGUARDANDO_CONFIRMACAO_ORIGEM',
+    'AGUARDANDO_ESCLARECIMENTO',
+  ]);
+
+  const data = params.dataRef ?? new Date();
+  const competencia = competenciaFromDataEntrada(data);
+  const itens = parseItens(sessao.itens);
+  const preparados: ItemSessaoTransferencia[] = [];
+
+  for (const it of itens) {
+    if (!(it.quantidade > 0)) {
+      throw new Error(
+        `Informe a quantidade (KG/UN) de ${it.textoOriginal || it.estoqueInsumoId} antes da média`,
+      );
+    }
+    // Já informado manualmente — mantém
+    if (it.custoUnitario != null && it.custoUnitario > 0 && it.custoOrigem === 'CUSTO_MANUAL') {
+      preparados.push({
+        ...it,
+        valorTotal: Math.round(it.quantidade * it.custoUnitario * 100) / 100,
+      });
+      continue;
+    }
+    const custo = await buscarCustoTransferencia({
+      userId: sessao.tenantUserId,
+      lojaOrigem: sessao.lojaOrigem,
+      estoqueInsumoId: it.estoqueInsumoId,
+      competencia,
+    });
+    if (custo.custo != null && custo.custo > 0) {
+      preparados.push({
+        ...it,
+        custoUnitario: custo.custo,
+        custoOrigem: custo.origem,
+        valorTotal: Math.round(it.quantidade * custo.custo * 100) / 100,
+      });
+    } else {
+      preparados.push({
+        ...it,
+        custoUnitario: null,
+        // Marcador JSON (não é enum Prisma): média liberada, ainda sem valor
+        custoOrigem: 'CUSTO_PENDENTE',
+        valorTotal: null,
+      });
+    }
+  }
+
+  const row = await prisma.sessaoTransferencia.update({
+    where: { id: sessao.id },
+    data: {
+      estado: 'AGUARDANDO_CONFIRMACAO_ORIGEM',
+      itens: preparados as unknown as Prisma.InputJsonValue,
+    },
+    include: includeSessao,
+  });
+  return serializar(row);
+}
+
+/**
+ * Aplica médias informadas na ordem dos itens (ou por estoqueInsumoId).
+ * Só depois que a quantidade já está preenchida.
+ */
+export async function informarCustosOrigem(params: {
+  sessaoId: string;
+  gerenteId: string;
+  /** Valores na ordem dos itens da sessão */
+  custosEmOrdem?: number[];
+  /** Ou mapa explícito */
+  custosPorInsumo?: Record<string, number>;
+}): Promise<SessaoTransferenciaResumo> {
+  const sessao = await carregarSessao(params.sessaoId);
+  assertGerenteOrigem(sessao, params.gerenteId, [
+    'AGUARDANDO_CONFIRMACAO_ORIGEM',
+    'AGUARDANDO_ESCLARECIMENTO',
+  ]);
+
+  const itens = parseItens(sessao.itens);
+  for (const it of itens) {
+    if (!(it.quantidade > 0)) {
+      throw new Error(
+        `Informe a quantidade (KG/UN) de ${it.textoOriginal || it.estoqueInsumoId} antes da média`,
+      );
+    }
+  }
+
+  const atualizados = itens.map((it, idx) => {
+    const porId = params.custosPorInsumo?.[it.estoqueInsumoId];
+    const porOrdem = params.custosEmOrdem?.[idx];
+    const valor = porId ?? porOrdem;
+    if (valor == null || !(valor > 0)) return it;
+    return {
+      ...it,
+      custoUnitario: valor,
+      custoOrigem: 'CUSTO_MANUAL',
+      valorTotal: Math.round(it.quantidade * valor * 100) / 100,
+    };
+  });
+
+  const row = await prisma.sessaoTransferencia.update({
+    where: { id: sessao.id },
+    data: {
+      estado: 'AGUARDANDO_CONFIRMACAO_ORIGEM',
+      itens: atualizados as unknown as Prisma.InputJsonValue,
+    },
+    include: includeSessao,
+  });
+  return serializar(row);
+}
+
 /**
  * Congela custo (competência = data da confirmação) e avança para aguardar recebimento.
+ * Usa média já preenchida nos itens; só busca histórico se ainda faltar.
  */
 export async function confirmarOrigem(params: {
   sessaoId: string;
@@ -191,12 +325,10 @@ export async function confirmarOrigem(params: {
   dataConfirmacao?: Date;
 }): Promise<SessaoTransferenciaResumo> {
   const sessao = await carregarSessao(params.sessaoId);
-  if (sessao.estado !== 'AGUARDANDO_CONFIRMACAO_ORIGEM' && sessao.estado !== 'AGUARDANDO_ESCLARECIMENTO') {
-    throw new Error(`Sessão ${sessao.codigo} não está aguardando confirmação da origem`);
-  }
-  if (params.gerenteId !== sessao.gerenteOrigemId) {
-    throw new Error('Só o gerente da loja de origem pode confirmar o envio');
-  }
+  assertGerenteOrigem(sessao, params.gerenteId, [
+    'AGUARDANDO_CONFIRMACAO_ORIGEM',
+    'AGUARDANDO_ESCLARECIMENTO',
+  ]);
 
   const data = params.dataConfirmacao ?? new Date();
   const competencia = competenciaFromDataEntrada(data);
@@ -204,6 +336,27 @@ export async function confirmarOrigem(params: {
   const comCusto: ItemSessaoTransferencia[] = [];
 
   for (const it of itens) {
+    if (!(it.quantidade > 0)) {
+      throw new Error(
+        `Informe a quantidade (KG/UN) de ${it.textoOriginal || it.estoqueInsumoId} antes da média`,
+      );
+    }
+
+    // Média já preenchida (sugerida ou manual) entra como está
+    if (it.custoUnitario != null && it.custoUnitario > 0) {
+      const origem =
+        it.custoOrigem && it.custoOrigem !== 'CUSTO_PENDENTE'
+          ? it.custoOrigem
+          : 'CUSTO_MANUAL';
+      comCusto.push({
+        ...it,
+        custoUnitario: it.custoUnitario,
+        custoOrigem: origem,
+        valorTotal: Math.round(it.quantidade * it.custoUnitario * 100) / 100,
+      });
+      continue;
+    }
+
     const custo = await buscarCustoTransferencia({
       userId: sessao.tenantUserId,
       lojaOrigem: sessao.lojaOrigem,
@@ -212,7 +365,7 @@ export async function confirmarOrigem(params: {
     });
     if (custo.exigePreenchimento || custo.custo == null) {
       throw new Error(
-        `Custo pendente para ${it.textoOriginal || it.estoqueInsumoId} — sem histórico na origem`,
+        `Custo pendente para ${it.textoOriginal || it.estoqueInsumoId} — informe a média`,
       );
     }
     comCusto.push({

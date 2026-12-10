@@ -98,12 +98,27 @@ export async function buscarCustoTransferencia(params: {
   estoqueInsumoId: string;
   competencia: string;
   custoInformado?: number | null;
+  /** Quando true (ou quando há custo informado > 0), o valor preenchido entra na transferência como está */
+  forcarManual?: boolean;
 }) {
   // Cascata de custo (ordem de preferência):
-  // 1. Custo médio ponderado da competência atual na origem (garante simetria centavo a centavo)
-  // 2. Custo do saldo inicial (competência anterior)
-  // 3. Último custo de compra em qualquer loja
-  // 4. Custo informado manualmente
+  // 1. Custo informado (média preenchida na tela/WhatsApp)
+  // 2. Custo médio ponderado da competência atual na origem
+  // 3. Custo do saldo inicial (competência anterior)
+  // 4. Último custo de compra em qualquer loja
+
+  const custoPreenchido =
+    params.custoInformado != null && params.custoInformado > 0
+      ? params.custoInformado
+      : null;
+  const forcarManual = params.forcarManual === true || custoPreenchido != null;
+  if (forcarManual && custoPreenchido != null) {
+    return {
+      custo: custoPreenchido,
+      origem: 'CUSTO_MANUAL' as const,
+      exigePreenchimento: false,
+    };
+  }
 
   const [lancamentosOrigem, saldoIni, ultimoQualquer] = await Promise.all([
     // Todas as entradas da competência atual na loja de origem
@@ -179,6 +194,7 @@ export async function buscarCustoTransferencia(params: {
       return n(compra.valorTotal) / n(compra.quantidade);
     })(),
     custoInformado: params.custoInformado,
+    forcarManual: params.forcarManual === true,
   });
 }
 
