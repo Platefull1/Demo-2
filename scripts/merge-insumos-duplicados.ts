@@ -4,6 +4,7 @@
  * Pares:
  *   CREME DE MORANGO      → RECHEIO DE MORANGO
  *   CARNE BOV DESFIADA    → COSTELA
+ *   SPRITE ZERO 2L        → SPRITE 2 LITROS ZERO
  *
  * Por loja: saldos/lançamentos/transferências de uma loja nunca misturam com outra.
  * Quando origem e destino já existem no mesmo (loja, competência), soma quantidades
@@ -27,6 +28,8 @@ import { normalizarNomeInsumo } from '../src/lib/estoque-nome';
 const OWNER = 'cmk5ykusf0001jz04iwmf8xa8';
 const EXECUTE = process.argv.includes('--execute');
 const CONFIRM_PROD = process.argv.includes('--confirm-prod');
+const ONLY_ARG = process.argv.find((a) => a.startsWith('--only='));
+const ONLY = ONLY_ARG ? ONLY_ARG.slice('--only='.length).toLowerCase() : null;
 
 const PRODUCTION_DATABASE_HOSTS = [
   'ep-odd-sunset-ac2loti5-pooler.sa-east-1.aws.neon.tech',
@@ -52,6 +55,11 @@ const PAIRS: MergePair[] = [
     fromNames: ['CARNE BOV DESFIADA', 'CARNE BOVINA DESFIADA', 'CARNE BOV. DESFIADA'],
     toNames: ['COSTELA'],
     preferredToSlug: 'costela',
+  },
+  {
+    label: 'SPRITE ZERO 2L → SPRITE 2 LITROS ZERO',
+    fromNames: ['SPRITE ZERO 2L', 'SPRITE ZERO 2 LITROS'],
+    toNames: ['SPRITE 2 LITROS ZERO', 'SPRITE 2L ZERO'],
   },
 ];
 
@@ -109,6 +117,7 @@ async function resolveTenantUserIds(): Promise<string[]> {
         { nome: { contains: 'MORANGO', mode: 'insensitive' } },
         { nome: { contains: 'COSTELA', mode: 'insensitive' } },
         { nome: { contains: 'DESFIAD', mode: 'insensitive' } },
+        { nome: { contains: 'SPRITE', mode: 'insensitive' } },
       ],
     },
     select: { userId: true },
@@ -632,6 +641,8 @@ async function verify(userIds: string[]) {
         { nome: { equals: 'CREME MORANGO', mode: 'insensitive' } },
         { nome: { contains: 'CARNE BOV DESFIADA', mode: 'insensitive' } },
         { nome: { contains: 'CARNE BOVINA DESFIADA', mode: 'insensitive' } },
+        { nome: { equals: 'SPRITE ZERO 2L', mode: 'insensitive' } },
+        { nome: { equals: 'SPRITE ZERO 2 LITROS', mode: 'insensitive' } },
       ],
     },
     select: { id: true, nome: true, insumoId: true, userId: true },
@@ -652,6 +663,8 @@ async function verify(userIds: string[]) {
         { nome: { contains: 'RECHEIO DE MORANGO', mode: 'insensitive' } },
         { nome: { equals: 'COSTELA', mode: 'insensitive' } },
         { insumoId: 'costela' },
+        { nome: { equals: 'SPRITE 2 LITROS ZERO', mode: 'insensitive' } },
+        { nome: { contains: 'SPRITE 2 LITROS ZERO', mode: 'insensitive' } },
       ],
     },
     select: { id: true, nome: true, insumoId: true },
@@ -705,7 +718,15 @@ async function main() {
   const userIds = await resolveTenantUserIds();
   console.log(`Tenant users: ${userIds.length} (owner ...${OWNER.slice(-6)})`);
 
-  for (const pair of PAIRS) {
+  const pairs = ONLY
+    ? PAIRS.filter((p) => p.label.toLowerCase().includes(ONLY) || p.fromNames.some((n) => n.toLowerCase().includes(ONLY)))
+    : PAIRS;
+  if (ONLY && pairs.length === 0) {
+    console.error(`Nenhum par bate com --only=${ONLY}`);
+    process.exit(1);
+  }
+
+  for (const pair of pairs) {
     await mergePair(pair, userIds);
   }
 
