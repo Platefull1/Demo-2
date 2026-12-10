@@ -176,12 +176,6 @@ export async function POST(request: NextRequest) {
   if (cats.ok === false) {
     return NextResponse.json({ error: cats.error }, { status: 400 });
   }
-  if (cats.categorias.includes('PEDIDO_ATRASADO')) {
-    return NextResponse.json(
-      { error: 'Pedido atrasado não é registrado por ocorrência' },
-      { status: 400 },
-    );
-  }
 
   const loja = await prisma.rhLoja.findFirst({
     where: { id: lojaId, userId: ctx.userId, ativo: true },
@@ -460,7 +454,6 @@ export async function GET(request: NextRequest) {
   const porCategoria: Record<string, number> = {};
   for (const row of catsRows) {
     for (const c of row.categorias) {
-      if (c === 'PEDIDO_ATRASADO') continue;
       porCategoria[c] = (porCategoria[c] ?? 0) + 1;
     }
   }
@@ -480,7 +473,9 @@ export async function GET(request: NextRequest) {
     (n, l) => n + (atrasoPorLoja.get(l.id) ?? 0),
     0,
   );
-  porCategoria.PEDIDO_ATRASADO = atrasosTotal;
+  // KPI: ocorrências registradas + número mensal informado na Central (ata).
+  porCategoria.PEDIDO_ATRASADO =
+    (porCategoria.PEDIDO_ATRASADO ?? 0) + atrasosTotal;
 
   const contadoresPorCategoria = Object.entries(porCategoria)
     .map(([categoria, totalCat]) => ({ categoria, total: totalCat }))

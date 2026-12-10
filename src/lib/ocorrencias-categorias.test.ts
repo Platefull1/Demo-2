@@ -41,9 +41,12 @@ describe('resolverCategorias', () => {
     assert.deepEqual(ok, { ok: true, categorias: ['QUALIDADE'] });
   });
 
-  it('rejeita PEDIDO_ATRASADO no registro', () => {
-    const fail = resolverCategorias(['PEDIDO_ATRASADO'], 'descrição longa suficiente');
-    assert.equal(fail.ok, false);
+  it('aceita PEDIDO_ATRASADO no formulário', () => {
+    const ok = resolverCategorias(['PEDIDO_ATRASADO'], '');
+    assert.deepEqual(ok, {
+      ok: true,
+      categorias: ['PEDIDO_ATRASADO'],
+    });
   });
 
   it('rejeita OUTROS misturado com chips', () => {

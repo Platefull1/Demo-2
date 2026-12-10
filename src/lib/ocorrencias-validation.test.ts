@@ -102,11 +102,11 @@ describe('ocorrenciaBodySchema', () => {
     assert.equal(r.success, false);
   });
 
-  it('rejeita PEDIDO_ATRASADO no POST', () => {
+  it('aceita PEDIDO_ATRASADO no POST', () => {
     const r = ocorrenciaBodySchema.safeParse(
-      base({ categorias: ['PEDIDO_ATRASADO'], descricao: 'atrasou bastante' }),
+      base({ categorias: ['PEDIDO_ATRASADO'], descricao: '' }),
     );
-    assert.equal(r.success, false);
+    assert.equal(r.success, true);
   });
 
   it('rejeita descrição acima de 2000', () => {

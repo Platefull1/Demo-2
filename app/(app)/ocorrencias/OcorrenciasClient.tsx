@@ -496,6 +496,7 @@ export default function OcorrenciasClient({
                 const selected = categoriasFiltro.length === 1 && categoriasFiltro[0] === c.key;
                 const atrasoNaoInf =
                   c.key === 'PEDIDO_ATRASADO' &&
+                  c.value === 0 &&
                   lojas.length > 0 &&
                   (dados.atrasosManuais?.lojasSemNumero.length ?? 0) >= lojas.length;
                 return (

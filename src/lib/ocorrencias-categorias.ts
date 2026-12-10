@@ -1,4 +1,4 @@
-/** Chips do formulário /ocorrencias/nova — sem pedido atrasado (número manual). */
+/** Chips do formulário /ocorrencias/nova. */
 export const CATEGORIA_CHIP_VALUES = [
   'PEDIDO_REVIRADO',
   'FALTOU_BEBIDA',
@@ -8,10 +8,11 @@ export const CATEGORIA_CHIP_VALUES = [
   'PEDIDO_TROCADO',
   'QUALIDADE',
   'PROBLEMAS_COM_BORDA',
+  'PEDIDO_ATRASADO',
 ] as const;
 
 export type CategoriaChip = (typeof CATEGORIA_CHIP_VALUES)[number];
-export type CategoriaOcorrenciaValor = CategoriaChip | 'PEDIDO_ATRASADO' | 'OUTROS';
+export type CategoriaOcorrenciaValor = CategoriaChip | 'OUTROS';
 
 export const CATEGORIA_LABELS: Record<CategoriaOcorrenciaValor, string> = {
   PEDIDO_ATRASADO: 'Pedido atrasado',
@@ -26,9 +27,17 @@ export const CATEGORIA_LABELS: Record<CategoriaOcorrenciaValor, string> = {
   OUTROS: 'Outros',
 };
 
+/** Ordem da Central / ata: atrasado primeiro; Outros por último. */
 export const TODAS_CATEGORIAS: CategoriaOcorrenciaValor[] = [
   'PEDIDO_ATRASADO',
-  ...CATEGORIA_CHIP_VALUES,
+  'PEDIDO_REVIRADO',
+  'FALTOU_BEBIDA',
+  'FALTOU_ITEM',
+  'FALTOU_NA_LOJA',
+  'PEDIDO_ERRADO',
+  'PEDIDO_TROCADO',
+  'QUALIDADE',
+  'PROBLEMAS_COM_BORDA',
   'OUTROS',
 ];
 
@@ -47,12 +56,6 @@ export function resolverCategorias(
   | { ok: true; categorias: CategoriaOcorrenciaValor[] }
   | { ok: false; error: string } {
   const unique = [...new Set(enviadas)];
-  if (unique.includes('PEDIDO_ATRASADO')) {
-    return {
-      ok: false,
-      error: 'Pedido atrasado não é registrado por ocorrência. Informe o número mensal na Central.',
-    };
-  }
   const unknown = unique.filter((c) => c !== 'OUTROS' && !isChip(c));
   if (unknown.length > 0) {
     return { ok: false, error: 'Categoria inválida' };
