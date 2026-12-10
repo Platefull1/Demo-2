@@ -2206,6 +2206,10 @@ enum CmvCustoOrigem {
   PLANILHA_RECALCULADO
   ULTIMA_COMPRA_LOJA
   ULTIMA_COMPRA_GRUPO
+  /// Média ponderada (valor÷qtd) das compras do mês na própria loja.
+  MEDIA_MES_LOJA
+  /// Média ponderada das compras do mês em qualquer loja do grupo.
+  MEDIA_MES_GRUPO
   OUTRA_LOJA
   PLANILHA_MES_ANTERIOR
   CMV_TEORICO

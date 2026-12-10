@@ -93,6 +93,8 @@ const CUSTO_ORIGEM_LABEL: Record<string, string> = {
   PLANILHA_RECALCULADO: 'Planilha (recalculado)',
   ULTIMA_COMPRA_LOJA: 'Última compra (loja)',
   ULTIMA_COMPRA_GRUPO: 'Última compra (grupo)',
+  MEDIA_MES_LOJA: 'Média do mês (loja)',
+  MEDIA_MES_GRUPO: 'Média do mês (grupo)',
   OUTRA_LOJA: 'Outra loja',
   PLANILHA_MES_ANTERIOR: 'Planilha mês anterior',
   CMV_TEORICO: 'CMV teórico',
