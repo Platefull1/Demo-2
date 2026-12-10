@@ -34,6 +34,13 @@ describe('resolverCategorias', () => {
     });
   });
 
+  it('QUALIDADE exige descrição', () => {
+    const fail = resolverCategorias(['QUALIDADE'], '');
+    assert.equal(fail.ok, false);
+    const ok = resolverCategorias(['QUALIDADE'], 'Massa veio crua no centro');
+    assert.deepEqual(ok, { ok: true, categorias: ['QUALIDADE'] });
+  });
+
   it('rejeita PEDIDO_ATRASADO no registro', () => {
     const fail = resolverCategorias(['PEDIDO_ATRASADO'], 'descrição longa suficiente');
     assert.equal(fail.ok, false);

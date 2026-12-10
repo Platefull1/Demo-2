@@ -46,6 +46,8 @@ async function loadMes(
         numeroPedidoExterno: true,
         canalExterno: true,
         descricao: true,
+        faltouInsumoIds: true,
+        faltouInsumoNomes: true,
         fotoPath: true,
         fotoPaths: true,
         loja: { select: { id: true, nome: true } },
@@ -77,6 +79,8 @@ async function loadMes(
       numeroPedidoExterno: o.numeroPedidoExterno,
       canalExterno: o.canalExterno,
       descricao: o.descricao,
+      faltouInsumoIds: o.faltouInsumoIds ?? [],
+      faltouInsumoNomes: o.faltouInsumoNomes ?? [],
       fotoPaths: o.destaqueAta
         ? fotosDoDestaque(
             ocorrenciaFotoPaths(o.fotoPath, o.fotoPaths),

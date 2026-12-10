@@ -29,9 +29,12 @@ import {
   buildLojaResumo,
   buildRedeResumo,
   canalAtaLabel,
+  comparacaoMesTexto,
   destaquesDaAta,
   displayLojaAta,
+  faltouNaLojaDaAta,
   formatNomePessoa,
+  narrativasQualidadeOutros,
   nomeEmpresaAta,
   quebraCategoriaLabel,
   type LojaAtaRef,
@@ -59,9 +62,9 @@ const COL = 4600;
 const GUTTER = 438;
 const HERO_LEFT = 6638;
 const HERO_RIGHT = 3000;
-const CAT_LABEL = 2300;
-const CAT_BAR = 1820;
-const CAT_QTD = 480;
+const CAT_LABEL = 2000;
+const CAT_BAR = 1200;
+const CAT_QTD = 1400;
 const MOTO_NOME = 3900;
 const MOTO_QTD = 700;
 const CARD = 4669;
@@ -372,7 +375,10 @@ function barra(value: number, max: number): Table {
   );
 }
 
-function painelCategorias(rows: ResumoCategoria[]): Table {
+function painelCategorias(
+  rows: ResumoCategoria[],
+  temDadosAnterior: boolean,
+): Table {
   const ordered = sortResumo(rows);
   const max = Math.max(
     0,
@@ -384,6 +390,9 @@ function painelCategorias(rows: ResumoCategoria[]): Table {
     [CAT_LABEL, CAT_BAR, CAT_QTD],
     ordered.map((r) => {
       const semNumero = r.quantidade === null;
+      const cmp = semNumero
+        ? null
+        : comparacaoMesTexto(r.quantidade, r.anterior, temDadosAnterior);
       const mid = semNumero
         ? [
             para([
@@ -407,8 +416,8 @@ function painelCategorias(rows: ResumoCategoria[]): Table {
             [
               para(
                 [
-                  run(semNumero ? '—' : String(r.quantidade ?? 0), {
-                    size: 18,
+                  run(semNumero ? '—' : (cmp ?? String(r.quantidade ?? 0)), {
+                    size: cmp ? 15 : 18,
                     bold: true,
                     color: C.ink,
                   }),
@@ -422,6 +431,62 @@ function painelCategorias(rows: ResumoCategoria[]): Table {
       });
     }),
   );
+}
+
+function secaoFaltouNaLoja(
+  items: OcorrenciaAtaRow[],
+  comLoja: boolean,
+): (Paragraph | Table)[] {
+  const linhas = faltouNaLojaDaAta(items);
+  if (linhas.length === 0) return [];
+  const out: (Paragraph | Table)[] = [
+    para([run('', { size: 20 })], { after: 200 }),
+    sectionLabel('FALTOU NA LOJA'),
+  ];
+  for (const l of linhas) {
+    out.push(
+      para([run(l.itens, { size: 18, bold: true, color: C.ink })]),
+      para(
+        [
+          run(
+            [l.quando, comLoja ? l.lojaNome : '', `Pedido ${l.pedido}`]
+              .filter(Boolean)
+              .join(' · '),
+            { size: 15, color: C.muted },
+          ),
+        ],
+        { after: 80 },
+      ),
+    );
+  }
+  return out;
+}
+
+function secaoNarrativas(
+  items: OcorrenciaAtaRow[],
+  comLoja: boolean,
+): (Paragraph | Table)[] {
+  const linhas = narrativasQualidadeOutros(items);
+  if (linhas.length === 0) return [];
+  const out: (Paragraph | Table)[] = [
+    para([run('', { size: 20 })], { after: 200 }),
+    sectionLabel('QUALIDADE E OUTROS'),
+  ];
+  for (const l of linhas) {
+    out.push(
+      para([run(l.categoriasLabel, { size: 18, bold: true, color: C.ink })]),
+      para([
+        run(
+          [l.quando, comLoja ? l.lojaNome : '', `Pedido ${l.pedido}`]
+            .filter(Boolean)
+            .join(' · '),
+          { size: 15, color: C.muted },
+        ),
+      ]),
+      para([run(l.descricao, { size: 17, color: C.ink })], { after: 100 }),
+    );
+  }
+  return out;
 }
 
 function detalheMotoboy(m: MotoboyAtaRow): string {
@@ -683,6 +748,9 @@ function montarPainel(opts: {
   ocorrencias: number;
   atrasos: number | null;
   resumo: ResumoCategoria[];
+  temDadosAnterior: boolean;
+  items: OcorrenciaAtaRow[];
+  comLojaNasListas?: boolean;
   direita: DocBlock[];
   banner: string | null;
   destaques: { row: OcorrenciaAtaRow; lojaNome?: string }[];
@@ -699,7 +767,10 @@ function montarPainel(opts: {
     regraHero(),
     emptyPara(),
     duasColunas(
-      [sectionLabel('POR CATEGORIA'), painelCategorias(opts.resumo)],
+      [
+        sectionLabel('POR CATEGORIA'),
+        painelCategorias(opts.resumo, opts.temDadosAnterior),
+      ],
       opts.direita,
     ),
   ];
@@ -707,6 +778,12 @@ function montarPainel(opts: {
     children.push(para([run('', { size: 20 })], { after: 240 }));
     children.push(banner(opts.banner));
   }
+  children.push(
+    ...secaoFaltouNaLoja(opts.items, Boolean(opts.comLojaNasListas)),
+  );
+  children.push(
+    ...secaoNarrativas(opts.items, Boolean(opts.comLojaNasListas)),
+  );
   if (opts.destaques.length > 0) {
     children.push(para([run('', { size: 20 })], { after: 280 }));
     children.push(sectionLabel('OCORRÊNCIAS EM DESTAQUE'));
@@ -755,6 +832,8 @@ export async function generateOcorrenciaAtaLojaDocx(opts: {
     ocorrencias: resumo.ocorrencias,
     atrasos: resumo.atrasos,
     resumo: resumo.resumo,
+    temDadosAnterior: opts.temDadosAnterior,
+    items: opts.items,
     direita: painelMotoboys(resumo.motoboys, false),
     banner: bannerText({
       mesNome,
@@ -830,6 +909,9 @@ export async function generateOcorrenciaAtaRedeDocx(opts: {
     ocorrencias: opts.items.length,
     atrasos: rede.matriz.totaisColuna.PEDIDO_ATRASADO ?? null,
     resumo: rede.resumo,
+    temDadosAnterior: opts.temDadosAnterior,
+    items: opts.items,
+    comLojaNasListas: true,
     direita: porLoja,
     banner: bannerText({
       mesNome,

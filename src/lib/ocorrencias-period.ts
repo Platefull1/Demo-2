@@ -125,3 +125,15 @@ export function formatOcorrenciaDateTime(iso: string): string {
   const get = (type: string) => parts.find((p) => p.type === type)?.value ?? '';
   return `${get('day')}/${get('month')}/${get('year')} ${get('hour')}:${get('minute')}`;
 }
+
+/** Dia da semana + data civil SP — ex.: "Terça-feira, 03/12/2026". */
+export function formatOcorrenciaWeekdayDate(iso: string | Date): string {
+  const d = new Date(iso);
+  const weekdayRaw = new Intl.DateTimeFormat('pt-BR', {
+    weekday: 'long',
+    timeZone: 'America/Sao_Paulo',
+  }).format(d);
+  const weekday =
+    weekdayRaw.charAt(0).toLocaleUpperCase('pt-BR') + weekdayRaw.slice(1);
+  return `${weekday}, ${formatDateSP(d)}`;
+}

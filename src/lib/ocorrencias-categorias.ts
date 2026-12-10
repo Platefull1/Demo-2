@@ -78,5 +78,12 @@ export function resolverCategorias(
     return { ok: true, categorias: ['OUTROS'] };
   }
 
+  if (chips.includes('QUALIDADE') && descricao.trim().length < 10) {
+    return {
+      ok: false,
+      error: 'Descreva o problema de qualidade (mín. 10 caracteres)',
+    };
+  }
+
   return { ok: true, categorias: chips };
 }

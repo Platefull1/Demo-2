@@ -22,6 +22,8 @@ function row(over: Partial<OcorrenciaAtaRow> = {}): OcorrenciaAtaRow {
     canalExterno: over.canalExterno ?? 'DELIVERY_DIRETO',
     descricao: over.descricao ?? 'borda queimada na foto',
     fotoPaths: over.fotoPaths ?? [],
+    faltouInsumoIds: over.faltouInsumoIds ?? [],
+    faltouInsumoNomes: over.faltouInsumoNomes ?? [],
   };
 }
 

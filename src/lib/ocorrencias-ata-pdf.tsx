@@ -30,9 +30,12 @@ import {
   buildLojaResumo,
   buildRedeResumo,
   canalAtaLabel,
+  comparacaoMesTexto,
   destaquesDaAta,
+  faltouNaLojaDaAta,
   formatNomePessoa,
   motoboysPainel,
+  narrativasQualidadeOutros,
   nomeEmpresaAta,
   ordenarCategoriasPainel,
   quebraCategoriaDetalhe,
@@ -146,8 +149,8 @@ const styles = StyleSheet.create({
     borderBottomWidth: 0.5,
     borderBottomColor: C.linha,
   },
-  catNome: { width: '50%', fontSize: 9, color: C.tinta },
-  catBarWrap: { width: '38%', paddingRight: 6 },
+  catNome: { width: '42%', fontSize: 9, color: C.tinta },
+  catBarWrap: { width: '22%', paddingRight: 4 },
   catTrack: {
     height: 7,
     backgroundColor: C.trilho,
@@ -156,8 +159,25 @@ const styles = StyleSheet.create({
   },
   catFill: { height: 7, backgroundColor: C.verde, borderRadius: 3.5 },
   catNaoInf: { fontSize: 7.5, fontStyle: 'italic', color: C.cinza },
-  catQtd: { width: '12%', fontSize: 9, fontWeight: 700, textAlign: 'right' },
+  catQtd: { width: '36%', fontSize: 8, fontWeight: 700, textAlign: 'right' },
   catVar: { fontSize: 7, marginLeft: 3 },
+  listaSecao: {
+    fontSize: 7.5,
+    fontWeight: 700,
+    color: C.verdeEsc,
+    letterSpacing: 1.5,
+    textTransform: 'uppercase',
+    marginTop: 14,
+    marginBottom: 8,
+  },
+  listaLinha: {
+    paddingVertical: 5,
+    borderBottomWidth: 0.5,
+    borderBottomColor: C.linha,
+  },
+  listaTitulo: { fontSize: 9, fontWeight: 700, color: C.tinta },
+  listaMeta: { fontSize: 7.5, color: C.cinza, marginTop: 1 },
+  listaDesc: { fontSize: 8.5, color: C.tinta, marginTop: 2 },
   motoRow: {
     flexDirection: 'row',
     alignItems: 'flex-start',
@@ -360,19 +380,79 @@ function ColCategorias({
         const naoInf = r.categoria === 'PEDIDO_ATRASADO' && r.quantidade === null;
         const pct = !naoInf && max > 0 ? Math.round(((r.quantidade ?? 0) / max) * 100) : 0;
         const v = variacaoPainel(r.quantidade, r.anterior, temDadosAnterior, mesAnterior);
+        const cmp = naoInf
+          ? null
+          : comparacaoMesTexto(r.quantidade, r.anterior, temDadosAnterior);
         return (
           <View key={r.categoria} style={styles.catRow} wrap={false}>
             <Text style={styles.catNome}>{r.label}</Text>
             <View style={styles.catBarWrap}>
               {naoInf ? <Text style={styles.catNaoInf}>não informado</Text> : <Barra pct={pct} />}
             </View>
-            <Text style={styles.catQtd}>{naoInf ? '—' : String(r.quantidade ?? 0)}</Text>
-            {v.tom !== 'none' ? (
-              <Text style={[styles.catVar, { color: tomCor(v.tom) }]}>{v.indicador}</Text>
-            ) : null}
+            <Text
+              style={[
+                styles.catQtd,
+                cmp && v.tom !== 'none' ? { color: tomCor(v.tom) } : null,
+              ]}
+            >
+              {naoInf ? '—' : (cmp ?? String(r.quantidade ?? 0))}
+            </Text>
           </View>
         );
       })}
+    </View>
+  );
+}
+
+function SecaoFaltouNaLoja({
+  items,
+  comLoja,
+}: {
+  items: OcorrenciaAtaRow[];
+  comLoja?: boolean;
+}) {
+  const linhas = faltouNaLojaDaAta(items);
+  if (linhas.length === 0) return null;
+  return (
+    <View>
+      <Text style={styles.listaSecao}>Faltou na loja</Text>
+      {linhas.map((l) => (
+        <View key={l.id} style={styles.listaLinha} wrap={false}>
+          <Text style={styles.listaTitulo}>{l.itens}</Text>
+          <Text style={styles.listaMeta}>
+            {[l.quando, comLoja ? l.lojaNome : '', `Pedido ${l.pedido}`]
+              .filter(Boolean)
+              .join(' · ')}
+          </Text>
+        </View>
+      ))}
+    </View>
+  );
+}
+
+function SecaoNarrativas({
+  items,
+  comLoja,
+}: {
+  items: OcorrenciaAtaRow[];
+  comLoja?: boolean;
+}) {
+  const linhas = narrativasQualidadeOutros(items);
+  if (linhas.length === 0) return null;
+  return (
+    <View>
+      <Text style={styles.listaSecao}>Qualidade e outros</Text>
+      {linhas.map((l) => (
+        <View key={l.id} style={styles.listaLinha} wrap={false}>
+          <Text style={styles.listaTitulo}>{l.categoriasLabel}</Text>
+          <Text style={styles.listaMeta}>
+            {[l.quando, comLoja ? l.lojaNome : '', `Pedido ${l.pedido}`]
+              .filter(Boolean)
+              .join(' · ')}
+          </Text>
+          <Text style={styles.listaDesc}>{l.descricao}</Text>
+        </View>
+      ))}
     </View>
   );
 }
@@ -568,6 +648,7 @@ function Cabecalho({
   total,
   ocorrenciasLabel,
   variacao,
+  totalAnterior,
 }: {
   empresa: string;
   titulo: string;
@@ -575,10 +656,15 @@ function Cabecalho({
   total: number;
   ocorrenciasLabel: string;
   variacao: ReturnType<typeof variacaoPainel>;
+  totalAnterior: number | null;
 }) {
   const eyebrow = empresa
     ? `${empresa.toLocaleUpperCase('pt-BR')} · ATA DE REUNIÃO`
     : 'ATA DE REUNIÃO';
+  const cmp =
+    variacao.tom !== 'none'
+      ? comparacaoMesTexto(total, totalAnterior, true)
+      : null;
   return (
     <View>
       <Text style={styles.eyebrow}>{eyebrow}</Text>
@@ -593,9 +679,9 @@ function Cabecalho({
         <View>
           <Text style={styles.totalNum}>{total}</Text>
           <Text style={styles.totalLabel}>{ocorrenciasLabel}</Text>
-          {variacao.tom !== 'none' ? (
+          {cmp ? (
             <Text style={{ fontSize: 8, color: tomCor(variacao.tom), textAlign: 'right', marginTop: 2 }}>
-              {variacao.cabecalho}
+              {cmp}
             </Text>
           ) : null}
         </View>
@@ -643,6 +729,7 @@ function AtaLojaPage(props: {
   resumo: ResumoCategoria[];
   motoboys: MotoboyAtaRow[];
   destaques: OcorrenciaAtaRow[];
+  items: OcorrenciaAtaRow[];
   fotos: Map<string, string>;
 }) {
   const variacao = variacaoPainel(
@@ -666,6 +753,7 @@ function AtaLojaPage(props: {
           total={props.total}
           ocorrenciasLabel="ocorrências registradas"
           variacao={variacao}
+          totalAnterior={props.totalAnterior}
         />
         <View style={styles.cols}>
           <ColCategorias
@@ -678,6 +766,8 @@ function AtaLojaPage(props: {
         </View>
         {aviso ? <Aviso texto={aviso} /> : null}
       </View>
+      <SecaoFaltouNaLoja items={props.items} />
+      <SecaoNarrativas items={props.items} />
       <GradeDestaques
         items={props.destaques}
         fotos={props.fotos}
@@ -697,6 +787,7 @@ function AtaRedePage(props: {
   temDadosAnterior: boolean;
   totalAnterior: number | null;
   rede: RedeResumoAta;
+  items: OcorrenciaAtaRow[];
   fotos: Map<string, string>;
 }) {
   const variacao = variacaoPainel(
@@ -721,6 +812,7 @@ function AtaRedePage(props: {
           total={props.rede.matriz.totalGeral}
           ocorrenciasLabel="ocorrências registradas"
           variacao={variacao}
+          totalAnterior={props.totalAnterior}
         />
         <MiniLojas ranking={props.rede.rankingLojas} />
         <View style={styles.cols}>
@@ -735,6 +827,8 @@ function AtaRedePage(props: {
       </View>
       <MatrizRede rede={props.rede} />
       {aviso ? <Aviso texto={aviso} /> : null}
+      <SecaoFaltouNaLoja items={props.items} comLoja />
+      <SecaoNarrativas items={props.items} comLoja />
       {props.rede.destaquesPorLoja.map((g) => (
         <GradeDestaques
           key={g.lojaId}
@@ -806,6 +900,7 @@ export async function generateOcorrenciaAtaLojaPdf(opts: {
         resumo: resumo.resumo,
         motoboys: resumo.motoboys,
         destaques,
+        items: opts.items,
         fotos,
       }),
     ),
@@ -862,6 +957,7 @@ export async function generateOcorrenciaAtaRedePdf(opts: {
         temDadosAnterior: opts.temDadosAnterior,
         totalAnterior: totalAnt,
         rede,
+        items: opts.items,
         fotos,
       }),
     ),

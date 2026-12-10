@@ -80,6 +80,8 @@ function row(over: Partial<OcorrenciaAtaRow> = {}): OcorrenciaAtaRow {
     canalExterno: over.canalExterno ?? null,
     descricao: over.descricao ?? '',
     fotoPaths: over.fotoPaths ?? [],
+    faltouInsumoIds: over.faltouInsumoIds ?? [],
+    faltouInsumoNomes: over.faltouInsumoNomes ?? [],
   };
 }
 

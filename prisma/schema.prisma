@@ -2730,6 +2730,10 @@ model Ocorrencia {
   canalExterno        CanalOcorrencia?
   categorias          CategoriaOcorrencia[] @default([OUTROS])
   descricao           String           @db.Text
+  /// Snapshot dos insumos que faltaram (FALTOU_NA_LOJA) — ids do catálogo de estoque
+  faltouInsumoIds     String[]         @default([])
+  /// Nomes no momento do registro (ata não quebra se o produto for renomeado/apagado)
+  faltouInsumoNomes   String[]         @default([])
   /// Path interno da primeira foto no bucket privado ocorrencias-fotos (nunca URL pública)
   fotoPath            String?
   /// Todas as fotos (inclui a primeira). Vazio quando não há foto.

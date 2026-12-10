@@ -11,6 +11,7 @@ import {
   type CategoriaOcorrenciaValor,
 } from '@/lib/ocorrencias-categorias';
 import { nomeCurtoLoja } from '@/lib/ocorrencias-lojas';
+import { formatOcorrenciaWeekdayDate } from '@/lib/ocorrencias-period';
 
 export const ESCOPO_REDE = 'REDE';
 export const ESCOPO_TODAS_LOJAS = 'TODAS_LOJAS';
@@ -35,6 +36,8 @@ export type OcorrenciaAtaRow = {
   canalExterno: string | null;
   descricao: string;
   fotoPaths: string[];
+  faltouInsumoIds: string[];
+  faltouInsumoNomes: string[];
 };
 
 export type LojaAtaRef = { id: string; nome: string };
@@ -561,4 +564,86 @@ export function avisoPainelAta(opts: {
   if (parts.length === 0) return null;
   if (parts.length === 1) return parts[0]!;
   return `${parts[0]!.replace(/\.$/, '')} e a comparação com o mês anterior estará disponível a partir do próximo mês.`;
+}
+
+/** Ex.: "12 → 15 (+3)" — mês anterior, atual e diferença. */
+export function comparacaoMesTexto(
+  atual: number | null,
+  anterior: number | null,
+  temDadosAnterior: boolean,
+): string | null {
+  if (!temDadosAnterior || anterior === null || atual === null) return null;
+  const delta = atual - anterior;
+  const diff = delta === 0 ? '0' : delta > 0 ? `+${delta}` : `−${Math.abs(delta)}`;
+  return `${anterior} → ${atual} (${diff})`;
+}
+
+export type FaltouNaLojaLinha = {
+  id: string;
+  lojaNome: string;
+  quando: string;
+  itens: string;
+  pedido: string;
+};
+
+/** Linhas da ata para Faltou na loja (dia da semana + itens). */
+export function faltouNaLojaDaAta(items: OcorrenciaAtaRow[]): FaltouNaLojaLinha[] {
+  return items
+    .filter(
+      (i) =>
+        i.categorias.includes('FALTOU_NA_LOJA') &&
+        (i.faltouInsumoNomes?.length ?? 0) > 0,
+    )
+    .sort((a, b) => {
+      const loja = displayLojaAta(a.lojaNome).localeCompare(
+        displayLojaAta(b.lojaNome),
+        'pt-BR',
+      );
+      if (loja !== 0) return loja;
+      return new Date(a.createdAt).getTime() - new Date(b.createdAt).getTime();
+    })
+    .map((i) => ({
+      id: i.id,
+      lojaNome: displayLojaAta(i.lojaNome),
+      quando: formatOcorrenciaWeekdayDate(i.createdAt),
+      itens: i.faltouInsumoNomes.join(', '),
+      pedido: i.numeroPedidoSaipos,
+    }));
+}
+
+export type NarrativaAtaLinha = {
+  id: string;
+  lojaNome: string;
+  categoriasLabel: string;
+  quando: string;
+  pedido: string;
+  descricao: string;
+};
+
+/** Qualidade e Outros com descrição para discutir na reunião. */
+export function narrativasQualidadeOutros(items: OcorrenciaAtaRow[]): NarrativaAtaLinha[] {
+  return items
+    .filter(
+      (i) =>
+        i.categorias.includes('QUALIDADE') || i.categorias.includes('OUTROS'),
+    )
+    .sort((a, b) => {
+      const loja = displayLojaAta(a.lojaNome).localeCompare(
+        displayLojaAta(b.lojaNome),
+        'pt-BR',
+      );
+      if (loja !== 0) return loja;
+      return new Date(a.createdAt).getTime() - new Date(b.createdAt).getTime();
+    })
+    .map((i) => {
+      const cats = i.categorias.filter((c) => c === 'QUALIDADE' || c === 'OUTROS');
+      return {
+        id: i.id,
+        lojaNome: displayLojaAta(i.lojaNome),
+        categoriasLabel: cats.map((c) => categoriaLabel(c)).join(' · '),
+        quando: formatOcorrenciaWeekdayDate(i.createdAt),
+        pedido: i.numeroPedidoSaipos,
+        descricao: i.descricao.trim() || 'Sem descrição',
+      };
+    });
 }

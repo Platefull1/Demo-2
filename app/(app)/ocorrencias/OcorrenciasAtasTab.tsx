@@ -36,7 +36,9 @@ import { cn } from '@/lib/utils';
 type ResumoCat = {
   categoria: string;
   label: string;
+  quantidade: number | null;
   quantidadeLabel: string;
+  anterior: number | null;
   variacao: string;
 };
 
@@ -72,16 +74,19 @@ function qtdCell(v: number | null) {
   return v === null ? '—' : String(v);
 }
 
-function variacaoVisual(v: string): { text: string; className: string } {
-  if (!v || v === '—') return { text: '—', className: 'text-muted-foreground' };
-  if (v === 'estável') return { text: '=', className: 'text-muted-foreground' };
-  if (v.startsWith('+') || v === '(novo)') {
-    return { text: `▲ ${v}`, className: 'text-destructive' };
+function diffVisual(
+  atual: number | null,
+  anterior: number | null,
+): { text: string; className: string } {
+  if (anterior === null || atual === null) {
+    return { text: '—', className: 'text-muted-foreground' };
   }
-  if (v.startsWith('-') || v === '(resolvido)') {
-    return { text: `▼ ${v}`, className: 'text-success' };
+  const delta = atual - anterior;
+  if (delta === 0) return { text: '0', className: 'text-muted-foreground' };
+  if (delta > 0) {
+    return { text: `+${delta}`, className: 'text-destructive' };
   }
-  return { text: v, className: 'text-muted-foreground' };
+  return { text: `−${Math.abs(delta)}`, className: 'text-success' };
 }
 
 function abrirNovaGuia(): Window | null {
@@ -395,21 +400,31 @@ export function OcorrenciasAtasTab({
               <TableHeader>
                 <TableRow className="hover:bg-transparent">
                   <TableHead className="text-xs">Categoria</TableHead>
-                  <TableHead className="text-xs text-right">Quantidade</TableHead>
-                  <TableHead className="text-xs text-right">Variação</TableHead>
+                  <TableHead className="text-xs text-right">Mês anterior</TableHead>
+                  <TableHead className="text-xs text-right">Mês atual</TableHead>
+                  <TableHead className="text-xs text-right">Diferença</TableHead>
                 </TableRow>
               </TableHeader>
               <TableBody>
                 {resumoFoco.map((r) => {
-                  const v = variacaoVisual(r.variacao);
+                  const d = diffVisual(r.quantidade, r.anterior);
+                  const naoInf = r.quantidadeLabel === 'não informado';
                   return (
                     <TableRow key={r.categoria} className="hover:bg-transparent">
                       <TableCell className="text-sm py-2">{r.label}</TableCell>
                       <TableCell className="text-sm tabular-nums text-right py-2">
-                        {r.quantidadeLabel === 'não informado' ? '—' : r.quantidadeLabel}
+                        {r.anterior === null ? '—' : r.anterior}
                       </TableCell>
-                      <TableCell className={cn('text-xs text-right py-2 tabular-nums', v.className)}>
-                        {v.text}
+                      <TableCell className="text-sm tabular-nums text-right py-2">
+                        {naoInf ? '—' : r.quantidadeLabel}
+                      </TableCell>
+                      <TableCell
+                        className={cn(
+                          'text-sm text-right py-2 tabular-nums',
+                          d.className,
+                        )}
+                      >
+                        {naoInf ? '—' : d.text}
                       </TableCell>
                     </TableRow>
                   );

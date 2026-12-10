@@ -52,6 +52,11 @@ interface Motoboy {
   id: string;
   nome: string;
 }
+interface InsumoOpcao {
+  id: string;
+  nome: string;
+  categoria?: string;
+}
 
 type Etapa = 'loja' | 'formulario' | 'sucesso';
 
@@ -138,6 +143,11 @@ export default function NovaOcorrenciaClient({
   const [erroMotoboys, setErroMotoboys] = useState(false);
   const [arrastando, setArrastando] = useState(false);
   const [categorias, setCategorias] = useState<CategoriaChip[]>([]);
+  const [insumos, setInsumos] = useState<InsumoOpcao[]>([]);
+  const [faltouInsumos, setFaltouInsumos] = useState<InsumoOpcao[]>([]);
+  const [faltouOpen, setFaltouOpen] = useState(false);
+  const [carregandoInsumos, setCarregandoInsumos] = useState(false);
+  const [erroInsumos, setErroInsumos] = useState(false);
 
   const [enviando, setEnviando] = useState(false);
   const [erro, setErro] = useState<string | null>(null);
@@ -146,6 +156,7 @@ export default function NovaOcorrenciaClient({
     saipos?: string;
     canal?: string;
     descricao?: string;
+    faltou?: string;
     foto?: string;
   }>({});
 
@@ -191,6 +202,33 @@ export default function NovaOcorrenciaClient({
     }
     carregarMotoboys(lojaSelecionada.id);
   }, [lojaSelecionada]);
+
+  const precisaInsumos = categorias.includes('FALTOU_NA_LOJA');
+  const precisaDescricaoQualidade = categorias.includes('QUALIDADE');
+  const descricaoObrigatoria = categorias.length === 0 || precisaDescricaoQualidade;
+
+  function carregarInsumos() {
+    setCarregandoInsumos(true);
+    setErroInsumos(false);
+    fetch('/api/ocorrencias/insumos')
+      .then((r) => {
+        if (!r.ok) throw new Error('insumos');
+        return r.json();
+      })
+      .then((data) => setInsumos(data.insumos || []))
+      .catch(() => {
+        setInsumos([]);
+        setErroInsumos(true);
+      })
+      .finally(() => setCarregandoInsumos(false));
+  }
+
+  useEffect(() => {
+    if (!precisaInsumos) return;
+    if (insumos.length > 0 || carregandoInsumos) return;
+    carregarInsumos();
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- carrega só ao marcar o chip
+  }, [precisaInsumos]);
 
   function novoIdFoto() {
     return typeof crypto !== 'undefined' && crypto.randomUUID
@@ -274,8 +312,13 @@ export default function NovaOcorrenciaClient({
     if (numeroPedidoExterno.trim() && !canalExterno) {
       next.canal = 'Escolha o canal do pedido externo';
     }
-    if (categorias.length === 0 && descricao.trim().length < 10) {
-      next.descricao = 'Descrição deve ter pelo menos 10 caracteres';
+    if (categorias.includes('FALTOU_NA_LOJA') && faltouInsumos.length === 0) {
+      next.faltou = 'Selecione o que faltou na loja';
+    }
+    if (descricaoObrigatoria && descricao.trim().length < 10) {
+      next.descricao = precisaDescricaoQualidade
+        ? 'Descreva o problema de qualidade (mín. 10 caracteres)'
+        : 'Descrição deve ter pelo menos 10 caracteres';
     }
     setErrosCampo(next);
     return Object.keys(next).length === 0;
@@ -286,8 +329,23 @@ export default function NovaOcorrenciaClient({
       const next = prev.includes(chip)
         ? prev.filter((c) => c !== chip)
         : [...prev, chip];
-      if (next.length > 0) {
+      if (!next.includes('FALTOU_NA_LOJA')) {
+        setFaltouInsumos([]);
+        setErrosCampo((er) => ({ ...er, faltou: undefined }));
+      }
+      if (next.length > 0 && !next.includes('QUALIDADE')) {
         setErrosCampo((er) => ({ ...er, descricao: undefined }));
+      }
+      return next;
+    });
+  }
+
+  function toggleFaltouInsumo(item: InsumoOpcao) {
+    setFaltouInsumos((prev) => {
+      const exists = prev.some((p) => p.id === item.id);
+      const next = exists ? prev.filter((p) => p.id !== item.id) : [...prev, item];
+      if (next.length > 0) {
+        setErrosCampo((er) => ({ ...er, faltou: undefined }));
       }
       return next;
     });
@@ -310,6 +368,12 @@ export default function NovaOcorrenciaClient({
       }
       fd.append('descricao', descricao.trim());
       fd.append('categorias', JSON.stringify(categorias));
+      if (categorias.includes('FALTOU_NA_LOJA')) {
+        fd.append(
+          'faltouInsumos',
+          JSON.stringify(faltouInsumos.map((i) => ({ id: i.id, nome: i.nome }))),
+        );
+      }
       if (motoboyId) fd.append('motoboyId', motoboyId);
       fd.append('idempotencyKey', idempotencyKeyRef.current);
 
@@ -359,6 +423,7 @@ export default function NovaOcorrenciaClient({
     setCanalExterno('');
     setDescricao('');
     setCategorias([]);
+    setFaltouInsumos([]);
     limparFotos();
     setMotoboyId('');
     setErro(null);
@@ -381,7 +446,8 @@ export default function NovaOcorrenciaClient({
         descricao ||
         fotos.length > 0 ||
         motoboyId ||
-        categorias.length > 0,
+        categorias.length > 0 ||
+        faltouInsumos.length > 0,
     );
 
   useEffect(() => {
@@ -633,9 +699,112 @@ export default function NovaOcorrenciaClient({
             </div>
           </div>
 
+          {precisaInsumos && (
+            <div className="space-y-1.5">
+              <label className="text-xs text-muted-foreground">
+                O que faltou <span className="text-destructive">*</span>
+              </label>
+              <Popover open={faltouOpen} onOpenChange={setFaltouOpen}>
+                <PopoverTrigger asChild>
+                  <Button
+                    type="button"
+                    variant="outline"
+                    role="combobox"
+                    aria-expanded={faltouOpen}
+                    className="w-full h-11 justify-between font-normal text-sm"
+                  >
+                    <span
+                      className={cn(
+                        'truncate',
+                        faltouInsumos.length === 0 && 'text-muted-foreground',
+                      )}
+                    >
+                      {faltouInsumos.length === 0
+                        ? 'Selecione os itens do estoque'
+                        : faltouInsumos.length === 1
+                          ? faltouInsumos[0]!.nome
+                          : `${faltouInsumos.length} itens selecionados`}
+                    </span>
+                    <ChevronsUpDown className="h-4 w-4 shrink-0 text-muted-foreground" />
+                  </Button>
+                </PopoverTrigger>
+                <PopoverContent
+                  className="w-[var(--radix-popover-trigger-width)] p-0"
+                  align="start"
+                >
+                  <Command>
+                    <CommandInput placeholder="Buscar item do estoque…" />
+                    <CommandList>
+                      <CommandEmpty>
+                        {carregandoInsumos
+                          ? 'Carregando…'
+                          : 'Nenhum item encontrado'}
+                      </CommandEmpty>
+                      <CommandGroup>
+                        {insumos.map((item) => {
+                          const marcado = faltouInsumos.some((f) => f.id === item.id);
+                          return (
+                            <CommandItem
+                              key={item.id}
+                              value={item.nome}
+                              onSelect={() => toggleFaltouInsumo(item)}
+                              className="min-h-11"
+                            >
+                              <Check
+                                className={cn(
+                                  'h-4 w-4',
+                                  marcado ? 'opacity-100' : 'opacity-0',
+                                )}
+                              />
+                              <span className="truncate">{item.nome}</span>
+                            </CommandItem>
+                          );
+                        })}
+                      </CommandGroup>
+                    </CommandList>
+                  </Command>
+                </PopoverContent>
+              </Popover>
+              {faltouInsumos.length > 0 && (
+                <div className="flex flex-wrap gap-2 pt-1">
+                  {faltouInsumos.map((item) => (
+                    <button
+                      key={item.id}
+                      type="button"
+                      onClick={() => toggleFaltouInsumo(item)}
+                      className="inline-flex items-center gap-1 rounded-md border border-border bg-muted px-2 py-1 text-xs text-foreground"
+                    >
+                      {item.nome}
+                      <X className="h-3 w-3 text-muted-foreground" />
+                    </button>
+                  ))}
+                </div>
+              )}
+              {errosCampo.faltou && (
+                <p className="text-xs text-destructive">{errosCampo.faltou}</p>
+              )}
+              {erroInsumos ? (
+                <div className="flex items-center gap-2">
+                  <p className="text-xs text-destructive">
+                    Não foi possível carregar o estoque.
+                  </p>
+                  <Button
+                    type="button"
+                    variant="ghost"
+                    size="sm"
+                    className="h-7 px-2 text-xs"
+                    onClick={carregarInsumos}
+                  >
+                    Tentar de novo
+                  </Button>
+                </div>
+              ) : null}
+            </div>
+          )}
+
           <div className="space-y-1.5">
             <label className="text-xs text-muted-foreground">
-              {categorias.length === 0 ? (
+              {descricaoObrigatoria ? (
                 <>
                   Descrição <span className="text-destructive">*</span>
                 </>
@@ -644,7 +813,11 @@ export default function NovaOcorrenciaClient({
               )}
             </label>
             <Textarea
-              placeholder="Descreva o que aconteceu"
+              placeholder={
+                precisaDescricaoQualidade
+                  ? 'Descreva o problema de qualidade'
+                  : 'Descreva o que aconteceu'
+              }
               value={descricao}
               onChange={(e) => {
                 setDescricao(e.target.value);
@@ -659,13 +832,18 @@ export default function NovaOcorrenciaClient({
                 Nenhum item selecionado — será registrada como Outros. Descreva o que aconteceu.
               </p>
             )}
+            {precisaDescricaoQualidade && !errosCampo.descricao && (
+              <p className="text-xs text-muted-foreground">
+                A descrição entra na ata para a reunião.
+              </p>
+            )}
             <div className="flex items-center justify-between gap-2">
               {errosCampo.descricao ? (
                 <p className="text-xs text-destructive">{errosCampo.descricao}</p>
               ) : (
                 <span />
               )}
-              {categorias.length === 0 && (
+              {descricaoObrigatoria && (
                 <p className="text-xs text-muted-foreground tabular-nums">
                   {descricao.trim().length}/10 mín.
                 </p>
