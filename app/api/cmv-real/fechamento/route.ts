@@ -155,6 +155,8 @@ export async function PATCH(req: NextRequest) {
     vendaMes?: number | null;
     vendaMesSaipos?: number;
     motivo?: string;
+    /** Alias de motivo no set_custo_saldo / set_saldo_produto (MANUAL_TRAVADO). */
+    custoOrigemDetalhe?: string;
     secao?: AjusteFechamento['secao'];
     descricao?: string;
     valor?: number;
