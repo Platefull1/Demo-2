@@ -5,32 +5,11 @@
 
 import type { CompraParaCusto } from './resolve-custo-medio';
 
+/** Client Prisma (ou mock) — assinatura frouxa para aceitar PrismaClient no build. */
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
 type PrismaLike = {
-  cmvRealInsumoConfig: {
-    findMany: (args: unknown) => Promise<
-      Array<{ estoqueInsumoId: string; secao: string }>
-    >;
-  };
-  cmvLancamento: {
-    findMany: (args: unknown) => Promise<
-      Array<{
-        estoqueInsumoId: string;
-        quantidade: unknown;
-        valorTotal: unknown;
-        tipo: string;
-        nfeItem: {
-          cfop: string | null;
-          alertas: unknown;
-          descricao: string | null;
-          fatorConversao: unknown;
-          quantidade: unknown;
-          quantidadeConvertida: unknown;
-          unidadeComercial: string | null;
-          unidadeConvertida: string | null;
-        } | null;
-      }>
-    >;
-  };
+  cmvRealInsumoConfig: { findMany: (args: any) => Promise<any[]> };
+  cmvLancamento: { findMany: (args: any) => Promise<any[]> };
 };
 
 export async function carregarComprasLojaParaCusto(

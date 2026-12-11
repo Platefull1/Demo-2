@@ -148,6 +148,11 @@ export async function montarFechamento(params: {
     temManualCmv?: boolean;
     /** true quando não há saldo da competência (CMV = inicial + compras) */
     semEstoqueFinal: boolean;
+    /** Itens com qtd>0 e custo PENDENTE (não valorizados no estoque). */
+    semCustoPendentes: {
+      count: number;
+      valorNaoValorizado: number;
+    };
     /** compras ÷ venda — ritmo do período, sem estoque inicial */
     ritmo: {
       materiaPrima: ResumoCmvSecao;
