@@ -487,6 +487,13 @@ export async function PATCH(req: NextRequest) {
     if (custo <= 0) {
       return NextResponse.json({ error: 'custoMedio deve ser > 0' }, { status: 400 });
     }
+    const motivo = String(body.motivo ?? body.custoOrigemDetalhe ?? '').trim();
+    if (!motivo) {
+      return NextResponse.json(
+        { error: 'motivo obrigatório para travar custo manual (MANUAL_TRAVADO)' },
+        { status: 400 },
+      );
+    }
     const alvo = body.alvoCusto === 'final' ? 'final' : 'inicial';
     const competenciaSaldo =
       alvo === 'final'
@@ -513,8 +520,8 @@ export async function PATCH(req: NextRequest) {
       where: { id: existing.id },
       data: {
         custoMedio: decimal(custo),
-        custoOrigem: 'MANUAL',
-        custoOrigemDetalhe: 'Informado manualmente no fechamento',
+        custoOrigem: 'MANUAL_TRAVADO',
+        custoOrigemDetalhe: motivo.slice(0, 240),
       },
     });
     return NextResponse.json({
@@ -590,6 +597,11 @@ export async function PATCH(req: NextRequest) {
       });
     }
 
+    const motivoManual = String(
+      body.motivo ?? body.custoOrigemDetalhe ?? 'Informado manualmente no fechamento',
+    )
+      .trim()
+      .slice(0, 240);
     const updated = await prisma.cmvSaldoEstoque.upsert({
       where: key,
       create: {
@@ -599,11 +611,9 @@ export async function PATCH(req: NextRequest) {
         estoqueInsumoId: body.estoqueInsumoId,
         qtdFinal: decimal(qtd),
         custoMedio: custo != null ? decimal(custo) : null,
-        custoOrigem: custo != null && custo > 0 ? 'MANUAL' : 'PENDENTE',
+        custoOrigem: custo != null && custo > 0 ? 'MANUAL_TRAVADO' : 'PENDENTE',
         custoOrigemDetalhe:
-          custo != null && custo > 0
-            ? 'Informado manualmente no fechamento'
-            : null,
+          custo != null && custo > 0 ? motivoManual : null,
         origem: 'MANUAL',
       },
       update: {
@@ -611,9 +621,9 @@ export async function PATCH(req: NextRequest) {
         ...(custo != null
           ? {
               custoMedio: decimal(custo),
-              custoOrigem: custo > 0 ? ('MANUAL' as const) : ('PENDENTE' as const),
-              custoOrigemDetalhe:
-                custo > 0 ? 'Informado manualmente no fechamento' : null,
+              custoOrigem:
+                custo > 0 ? ('MANUAL_TRAVADO' as const) : ('PENDENTE' as const),
+              custoOrigemDetalhe: custo > 0 ? motivoManual : null,
             }
           : {}),
         origem: 'MANUAL',

@@ -2200,20 +2200,27 @@ enum CmvSaldoOrigem {
   IMPORTACAO
 }
 
-/// Origem do custo médio gravado no saldo (planilha, fallback ou pendente).
+/// Origem do custo médio gravado no saldo.
+/// Regra atual grava só: COMPRA_LOJA | MANUAL_TRAVADO | PENDENTE.
+/// Demais valores são legados (meses anteriores a nov/2026).
 enum CmvCustoOrigem {
   PLANILHA
   PLANILHA_RECALCULADO
   ULTIMA_COMPRA_LOJA
   ULTIMA_COMPRA_GRUPO
-  /// Média ponderada (valor÷qtd) das compras do mês na própria loja.
+  /// @deprecated Preferir COMPRA_LOJA
   MEDIA_MES_LOJA
-  /// Média ponderada das compras do mês em qualquer loja do grupo.
+  /// @deprecated Não usar (mistura lojas)
   MEDIA_MES_GRUPO
   OUTRA_LOJA
   PLANILHA_MES_ANTERIOR
   CMV_TEORICO
+  /// @deprecated Preferir MANUAL_TRAVADO com motivo
   MANUAL
+  /// Média ponderada das compras da própria loja no mês (regra atual).
+  COMPRA_LOJA
+  /// Custo informado e travado com motivo explícito.
+  MANUAL_TRAVADO
   PENDENTE
 }
 

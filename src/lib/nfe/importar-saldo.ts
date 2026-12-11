@@ -18,12 +18,16 @@ import {
   custoSaldoEntraNoRecalculo,
   mediaPonderadaCompras,
   resolverUmCusto,
-  variacaoCustoBloqueada,
   type MediaMesHit,
   type CustoResolvido,
 } from './importar-saldo-custo-resolve';
 import { competenciaAnterior } from './lojas';
 import { normalizarDescricao } from './normalize';
+import { carregarComprasLojaParaCusto as carregarComprasLojaParaCustoDb } from './carregar-compras-custo';
+import {
+  origemManualTravada,
+  resolveCustoMedio,
+} from './resolve-custo-medio';
 import {
   buscarCustoAgAbasAnteriores,
   fimCompetenciaUtc,
@@ -46,6 +50,7 @@ export {
   buscarCustoAgAbasAnteriores,
   resolverUmCusto,
 };
+export { resolveCustoMedio } from './resolve-custo-medio';
 
 const OBS_IMPORT = 'IMPORTACAO_PLANILHA';
 
@@ -330,7 +335,7 @@ async function buscarCustoCmvTeorico(params: {
 }
 
 /**
- * Resolve custo quando a planilha não traz AG válido e qtd > 0.
+ * Preview de custo na importação — mesma regra COMPRA_LOJA (sem planilha/outra loja).
  */
 export async function resolverCustosSaldo(params: {
   tenantUserId: string;
@@ -339,22 +344,21 @@ export async function resolverCustosSaldo(params: {
   itens: PreviewSaldoItem[];
   planilhaBuffer?: ArrayBuffer | null;
 }): Promise<PreviewSaldoItem[]> {
-  const precisa = params.itens.filter(
-    (i) => i.qtdFinal > 0 && !isCustoPlanilhaValido(i.custoPlanilha),
-  );
+  const ids = [
+    ...new Set(
+      params.itens
+        .filter((i) => i.qtdFinal > 0 && i.estoqueInsumoId)
+        .map((i) => i.estoqueInsumoId!),
+    ),
+  ];
+  const comprasPorProduto = await carregarComprasLojaParaCustoDb(prisma, {
+    tenantUserId: params.tenantUserId,
+    storeSlug: params.storeSlug,
+    competencia: params.competencia,
+    estoqueInsumoIds: ids,
+  });
 
-  const base = params.itens.map((i) => {
-    if (isCustoPlanilhaValido(i.custoPlanilha)) {
-      const next: PreviewSaldoItem = {
-        ...i,
-        custoMedio: i.custoPlanilha,
-        custoOrigem: 'PLANILHA',
-        custoOrigemDetalhe: null,
-        custoAntigo: false,
-      };
-      next.statusExibicao = statusExibicaoDe(next);
-      return next;
-    }
+  return params.itens.map((i) => {
     if (!(i.qtdFinal > 0)) {
       const next: PreviewSaldoItem = {
         ...i,
@@ -366,63 +370,28 @@ export async function resolverCustosSaldo(params: {
       next.statusExibicao = statusExibicaoDe(next);
       return next;
     }
-    return { ...i };
-  });
-
-  const comId = precisa.filter((i) => i.estoqueInsumoId);
-  const ids = [...new Set(comId.map((i) => i.estoqueInsumoId!))];
-
-  const nomesSemCusto = precisa.map((i) => i.nome);
-  const agAnterior = params.planilhaBuffer
-    ? buscarCustoAgAbasAnteriores(
-        params.planilhaBuffer,
-        params.competencia,
-        nomesSemCusto,
-      )
-    : new Map<string, AgAnteriorHit>();
-
-  const [compras, outraLoja, cmvTeorico] = await Promise.all([
-    buscarMediaComprasCompetencia({
-      tenantUserId: params.tenantUserId,
-      storeSlug: params.storeSlug,
-      competencia: params.competencia,
-      estoqueInsumoIds: ids,
-    }),
-    buscarCustoOutraLoja({
-      tenantUserId: params.tenantUserId,
-      storeSlug: params.storeSlug,
-      competencia: params.competencia,
-      estoqueInsumoIds: ids,
-    }),
-    buscarCustoCmvTeorico({
-      tenantUserId: params.tenantUserId,
-      storeSlug: params.storeSlug,
-      nomesPorInsumoId: new Map(
-        comId.map((i) => [i.estoqueInsumoId!, i.estoqueNome || i.nome]),
-      ),
-    }),
-  ]);
-
-  return base.map((i) => {
-    if (isCustoPlanilhaValido(i.custoPlanilha) || !(i.qtdFinal > 0)) {
-      return i;
+    if (!i.estoqueInsumoId) {
+      const next: PreviewSaldoItem = {
+        ...i,
+        custoMedio: null,
+        custoOrigem: 'PENDENTE',
+        custoOrigemDetalhe: null,
+        custoAntigo: false,
+      };
+      next.statusExibicao = statusExibicaoDe(next);
+      return next;
     }
-
-    const resolved = resolverUmCusto({
-      nomeProduto: i.nome,
-      custoRecalculado: i.custoRecalculado,
-      estoqueInsumoId: i.estoqueInsumoId,
+    const resolved = resolveCustoMedio({
+      storeSlug: params.storeSlug,
       competencia: params.competencia,
-      agAnterior,
-      mediaLoja: compras.mesmaLoja,
-      mediaGrupo: compras.qualquerLoja,
-      outraLoja,
-      cmvTeorico,
+      comprasLoja: comprasPorProduto.get(i.estoqueInsumoId) ?? [],
     });
-
     const next: PreviewSaldoItem = {
       ...i,
-      ...resolved,
+      custoMedio: resolved.custoMedio,
+      custoOrigem: resolved.custoOrigem,
+      custoOrigemDetalhe: resolved.custoOrigemDetalhe,
+      custoAntigo: false,
     };
     next.statusExibicao = statusExibicaoDe(next);
     return next;
@@ -448,14 +417,14 @@ export async function preencherCustosPendentesFechamento(params: {
   competenciaSaldo: string;
   /**
    * true no fechamento aberto, na aprovação/edição de nota e na contagem:
-   * refaz também custo positivo (PLANILHA inclusive; MANUAL continua protegido).
+   * refaz custo pela regra COMPRA_LOJA (MANUAL_TRAVADO permanece protegido).
    */
   recalcularExistentes?: boolean;
   /** Backfill: ignora status FECHADO do mês. */
   ignorarFechamento?: boolean;
-  /** Backfill: também sobrescreve MANUAL. */
+  /** Backfill: também sobrescreve MANUAL_TRAVADO. */
   sobrescreverProtegidos?: boolean;
-  /** Backfill: não bloqueia variação >50% (média do mês é a fonte da verdade). */
+  /** @deprecated Ignorado — a média da loja é a fonte da verdade. */
   ignorarBloqueioVariacao?: boolean;
   itens: Array<{
     estoqueInsumoId: string;
@@ -463,6 +432,7 @@ export async function preencherCustosPendentesFechamento(params: {
     qtd: number;
     custoMedio: number | null;
     custoOrigem: string | null;
+    custoOrigemDetalhe?: string | null;
   }>;
 }): Promise<{ atualizados: number; bloqueados: CustoForaDoPadrao[] }> {
   const fechamento = await prisma.cmvFechamento.findUnique({
@@ -482,6 +452,7 @@ export async function preencherCustosPendentesFechamento(params: {
       qtd: i.qtd,
       custoOrigem: i.custoOrigem,
       custoMedio: i.custoMedio,
+      custoOrigemDetalhe: i.custoOrigemDetalhe,
       recalcularExistentes: params.recalcularExistentes === true,
       ignorarFechamento: params.ignorarFechamento === true,
       sobrescreverProtegidos: params.sobrescreverProtegidos === true,
@@ -490,81 +461,54 @@ export async function preencherCustosPendentesFechamento(params: {
   if (!precisa.length) return { atualizados: 0, bloqueados: [] as CustoForaDoPadrao[] };
 
   const ids = precisa.map((i) => i.estoqueInsumoId);
-
-  const [compras, outraLoja, cmvTeorico] = await Promise.all([
-    buscarMediaComprasCompetencia({
-      tenantUserId: params.tenantUserId,
-      storeSlug: params.storeSlug,
-      competencia: params.competenciaSaldo,
-      estoqueInsumoIds: ids,
-    }),
-    buscarCustoOutraLoja({
-      tenantUserId: params.tenantUserId,
-      storeSlug: params.storeSlug,
-      competencia: params.competenciaSaldo,
-      estoqueInsumoIds: ids,
-    }),
-    buscarCustoCmvTeorico({
-      tenantUserId: params.tenantUserId,
-      storeSlug: params.storeSlug,
-      nomesPorInsumoId: new Map(precisa.map((i) => [i.estoqueInsumoId, i.nome])),
-    }),
-  ]);
+  const comprasPorProduto = await carregarComprasLojaParaCustoDb(prisma, {
+    tenantUserId: params.tenantUserId,
+    storeSlug: params.storeSlug,
+    competencia: params.competenciaSaldo,
+    estoqueInsumoIds: ids,
+  });
 
   let updated = 0;
   const bloqueados: CustoForaDoPadrao[] = [];
+
   for (const it of precisa) {
-    const hasMediaLoja = compras.mesmaLoja.has(it.estoqueInsumoId);
-    const temCustoAtual = it.custoMedio != null && it.custoMedio > 0;
-
-    // Sem compra na própria loja: não sobrescreve custo já preenchido com média/grupo
-    // de outra unidade (evita preço de fardo etc.). Só preenche se estiver pendente.
-    if (!hasMediaLoja && temCustoAtual && params.recalcularExistentes) {
-      continue;
-    }
-
-    const resolved = resolverUmCusto({
-      nomeProduto: it.nome,
-      estoqueInsumoId: it.estoqueInsumoId,
+    const travado = origemManualTravada(it.custoOrigem, it.custoOrigemDetalhe);
+    const resolved = resolveCustoMedio({
+      storeSlug: params.storeSlug,
       competencia: params.competenciaSaldo,
-      mediaLoja: compras.mesmaLoja,
-      // Grupo só como fallback de pendente (sem custo atual)
-      mediaGrupo: temCustoAtual && hasMediaLoja ? undefined : compras.qualquerLoja,
-      outraLoja: temCustoAtual && hasMediaLoja ? undefined : outraLoja,
-      cmvTeorico: temCustoAtual && hasMediaLoja ? undefined : cmvTeorico,
+      manualTravado: travado,
+      motivoManual: it.custoOrigemDetalhe,
+      custoManual: it.custoMedio,
+      comprasLoja: comprasPorProduto.get(it.estoqueInsumoId) ?? [],
     });
-    const isMediaLoja = resolved.custoOrigem === 'MEDIA_MES_LOJA';
+
+    let detalhe = resolved.custoOrigemDetalhe;
     if (
-      resolved.custoMedio != null &&
-      !params.ignorarBloqueioVariacao &&
-      !isMediaLoja &&
-      variacaoCustoBloqueada(it.custoMedio, resolved.custoMedio)
+      resolved.custoOrigem === 'PENDENTE' &&
+      it.custoMedio != null &&
+      it.custoMedio > 0 &&
+      !detalhe
     ) {
-      bloqueados.push({
-        estoqueInsumoId: it.estoqueInsumoId,
-        nome: it.nome,
-        custoAtual: it.custoMedio ?? 0,
-        custoNovo: resolved.custoMedio,
-        detalhe: resolved.custoOrigemDetalhe,
-      });
-      continue;
+      detalhe = `Custo anterior R$ ${Number(it.custoMedio).toFixed(4)}`;
+    } else if (
+      resolved.custoOrigem === 'PENDENTE' &&
+      it.custoMedio != null &&
+      it.custoMedio > 0 &&
+      detalhe &&
+      !/custo anterior/i.test(detalhe)
+    ) {
+      detalhe = `${detalhe} · Custo anterior R$ ${Number(it.custoMedio).toFixed(4)}`;
     }
-    if (resolved.custoMedio == null || resolved.custoOrigem === 'PENDENTE') {
-      // marca pendente se ainda sem custo
-      await prisma.cmvSaldoEstoque.updateMany({
-        where: {
-          userId: params.tenantUserId,
-          storeSlug: params.storeSlug,
-          competencia: params.competenciaSaldo,
-          estoqueInsumoId: it.estoqueInsumoId,
-        },
-        data: {
-          custoOrigem: 'PENDENTE',
-          custoOrigemDetalhe: null,
-        },
-      });
-      continue;
-    }
+
+    const sameCusto =
+      (resolved.custoMedio == null && it.custoMedio == null) ||
+      (resolved.custoMedio != null &&
+        it.custoMedio != null &&
+        Math.abs(resolved.custoMedio - Number(it.custoMedio)) < 0.00005);
+    const sameOrigem = it.custoOrigem === resolved.custoOrigem;
+    const sameDetalhe = String(it.custoOrigemDetalhe ?? '') === String(detalhe ?? '');
+    if (sameCusto && sameOrigem && sameDetalhe) continue;
+
     const r = await prisma.cmvSaldoEstoque.updateMany({
       where: {
         userId: params.tenantUserId,
@@ -575,12 +519,21 @@ export async function preencherCustosPendentesFechamento(params: {
       data: {
         custoMedio: resolved.custoMedio,
         custoOrigem: resolved.custoOrigem as CmvCustoOrigem,
-        custoOrigemDetalhe: resolved.custoOrigemDetalhe,
+        custoOrigemDetalhe: detalhe,
       },
     });
     updated += r.count;
   }
   return { atualizados: updated, bloqueados };
+}
+
+export async function carregarComprasLojaParaCusto(params: {
+  tenantUserId: string;
+  storeSlug: string;
+  competencia: string;
+  estoqueInsumoIds: string[];
+}) {
+  return carregarComprasLojaParaCustoDb(prisma, params);
 }
 
 export function contadoresPreviewSaldo(itens: PreviewSaldoItem[]) {
@@ -803,11 +756,8 @@ export async function confirmarSaldo(params: {
     });
     if (created) configsCriadas += 1;
 
-    const custoOrigem: CmvCustoOrigem =
-      (it.custoOrigem as CmvCustoOrigem | null | undefined) ??
-      (isCustoPlanilhaValido(it.custoMedio) ? 'PLANILHA' : 'PENDENTE');
-
-    // --- Estoque final (competência selecionada) ---
+    // Regra única: import NÃO grava custo de planilha — só quantidade.
+    // Custo vem depois via resolveCustoMedio (compras da loja/mês).
     await prisma.cmvSaldoEstoque.upsert({
       where: {
         userId_storeSlug_competencia_estoqueInsumoId: {
@@ -823,24 +773,21 @@ export async function confirmarSaldo(params: {
         competencia: params.competencia,
         estoqueInsumoId: it.estoqueInsumoId,
         qtdFinal: it.qtdFinal,
-        custoMedio: it.custoMedio,
-        custoOrigem,
-        custoOrigemDetalhe: it.custoOrigemDetalhe ?? null,
+        custoMedio: null,
+        custoOrigem: 'PENDENTE',
+        custoOrigemDetalhe: null,
         origem: 'IMPORTACAO',
       },
       update: {
         qtdFinal: it.qtdFinal,
-        custoMedio: it.custoMedio,
-        custoOrigem,
-        custoOrigemDetalhe: it.custoOrigemDetalhe ?? null,
         origem: 'IMPORTACAO',
       },
     });
     upserted++;
 
     const qtdIni = it.qtdInicial ?? 0;
-    const custoIni = it.custoInicial ?? null;
-    if (qtdIni > 0 || (custoIni != null && custoIni > 0)) {
+    if (qtdIni > 0) {
+      // Mês anterior: só quantidade. Não sobrescreve custo legado com PLANILHA.
       await prisma.cmvSaldoEstoque.upsert({
         where: {
           userId_storeSlug_competencia_estoqueInsumoId: {
@@ -856,25 +803,18 @@ export async function confirmarSaldo(params: {
           competencia: compAnt,
           estoqueInsumoId: it.estoqueInsumoId,
           qtdFinal: qtdIni,
-          custoMedio: custoIni,
-          custoOrigem: isCustoPlanilhaValido(custoIni) ? 'PLANILHA' : 'PENDENTE',
+          custoMedio: null,
+          custoOrigem: 'PENDENTE',
           custoOrigemDetalhe: `Estoque inicial importado de ${params.competencia}`,
           origem: 'IMPORTACAO',
         },
         update: {
           qtdFinal: qtdIni,
-          custoMedio: custoIni,
-          custoOrigem: isCustoPlanilhaValido(custoIni) ? 'PLANILHA' : 'PENDENTE',
-          custoOrigemDetalhe: `Estoque inicial importado de ${params.competencia}`,
           origem: 'IMPORTACAO',
         },
       });
       saldosIniciais++;
-      estoqueInicialTotal += qtdIni * (custoIni ?? 0);
     }
-
-    estoqueFinalTotal +=
-      Number(it.qtdFinal || 0) * (it.custoMedio != null ? Number(it.custoMedio) : 0);
 
     const comprasQtd = it.comprasQtd ?? 0;
     const comprasValor = it.comprasValor ?? 0;
@@ -958,6 +898,49 @@ export async function confirmarSaldo(params: {
     else if (secao === 'BEBIDA') cmvBebidas += consumo;
   }
 
+  // Aplica regra COMPRA_LOJA na competência importada (não no mês anterior).
+  const saldosFim = await prisma.cmvSaldoEstoque.findMany({
+    where: {
+      userId: params.tenantUserId,
+      storeSlug: params.storeSlug,
+      competencia: params.competencia,
+    },
+  });
+  const nomesFim = await prisma.estoqueInsumo.findMany({
+    where: { id: { in: saldosFim.map((s) => s.estoqueInsumoId) } },
+    select: { id: true, nome: true },
+  });
+  const nomeFimById = new Map(nomesFim.map((n) => [n.id, n.nome]));
+  await preencherCustosPendentesFechamento({
+    tenantUserId: params.tenantUserId,
+    storeSlug: params.storeSlug,
+    competenciaSaldo: params.competencia,
+    recalcularExistentes: true,
+    itens: saldosFim.map((s) => ({
+      estoqueInsumoId: s.estoqueInsumoId,
+      nome: nomeFimById.get(s.estoqueInsumoId) || s.estoqueInsumoId,
+      qtd: Number(s.qtdFinal),
+      custoMedio: s.custoMedio != null ? Number(s.custoMedio) : null,
+      custoOrigem: s.custoOrigem,
+      custoOrigemDetalhe: s.custoOrigemDetalhe,
+    })),
+  });
+
+  const saldosFimPos = await prisma.cmvSaldoEstoque.findMany({
+    where: {
+      userId: params.tenantUserId,
+      storeSlug: params.storeSlug,
+      competencia: params.competencia,
+    },
+    select: { qtdFinal: true, custoMedio: true },
+  });
+  let estoqueFinalResolvido = 0;
+  for (const s of saldosFimPos) {
+    estoqueFinalResolvido +=
+      Number(s.qtdFinal || 0) *
+      (s.custoMedio != null ? Number(s.custoMedio) : 0);
+  }
+
   const round2 = (n: number) => Math.round(n * 100) / 100;
   const valoresManuais = params.totaisPlanilha
     ? {
@@ -972,7 +955,7 @@ export async function confirmarSaldo(params: {
         cmvEmbalagens: round2(cmvEmbalagens),
         cmvBebidas: round2(cmvBebidas),
         estoqueInicial: round2(estoqueInicialTotal),
-        estoqueFinal: round2(estoqueFinalTotal),
+        estoqueFinal: round2(estoqueFinalResolvido),
       };
 
   await prisma.cmvFechamento.upsert({

@@ -48,16 +48,31 @@ describe('custo do saldo final', () => {
     );
   });
 
-  it('custo manual não é sobrescrito', () => {
+  it('MANUAL_TRAVADO com motivo não é sobrescrito', () => {
+    assert.equal(
+      custoSaldoEntraNoRecalculo({
+        fechamentoFechado: false,
+        qtd: 10,
+        custoOrigem: 'MANUAL_TRAVADO',
+        custoMedio: 12,
+        custoOrigemDetalhe: 'Acordo fornecedor',
+        recalcularExistentes: true,
+      }),
+      false,
+    );
+  });
+
+  it('MANUAL legado é sobrescrito pela regra', () => {
     assert.equal(
       custoSaldoEntraNoRecalculo({
         fechamentoFechado: false,
         qtd: 10,
         custoOrigem: 'MANUAL',
         custoMedio: 12,
+        custoOrigemDetalhe: 'Informado manualmente no fechamento',
         recalcularExistentes: true,
       }),
-      false,
+      true,
     );
   });
 

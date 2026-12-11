@@ -304,6 +304,10 @@ export default function CmvRealFechamentoPage() {
     cmvTotal?: ResumoSecao;
     temManualCmv?: boolean;
     semEstoqueFinal?: boolean;
+    semCustoPendentes?: {
+      count: number;
+      valorNaoValorizado: number;
+    };
     ritmo?: {
       materiaPrima: ResumoSecao;
       embalagens: ResumoSecao;
@@ -828,6 +832,27 @@ export default function CmvRealFechamentoPage() {
             )}
           </div>
         </div>
+
+        {totais?.semCustoPendentes &&
+        totais.semCustoPendentes.count > 0 ? (
+          <div
+            className="rounded-md border border-border bg-card px-4 py-3 text-sm text-foreground"
+            role="status"
+          >
+            <p className="font-medium">
+              {totais.semCustoPendentes.count}{' '}
+              {totais.semCustoPendentes.count === 1
+                ? 'item com saldo sem custo'
+                : 'itens com saldo sem custo'}{' '}
+              ({fmtMoney(totais.semCustoPendentes.valorNaoValorizado)} não
+              valorizado)
+            </p>
+            <p className="mt-1 text-xs text-muted-foreground">
+              Sem compra na loja neste mês (ou fator de unidade pendente). O
+              custo fica em revisão — não é erro de cálculo.
+            </p>
+          </div>
+        ) : null}
 
         {pendenciasNotice.open && (
           <DismissibleNoticeBox
@@ -1697,6 +1722,7 @@ export default function CmvRealFechamentoPage() {
                                           alvoCusto: 'inicial',
                                           estoqueInsumoId: l.estoqueInsumoId,
                                           custoMedio: n,
+                                          motivo: 'Informado manualmente no fechamento',
                                         });
                                         await load();
                                       } catch (err) {
@@ -1816,6 +1842,7 @@ export default function CmvRealFechamentoPage() {
                                           alvoCusto: 'final',
                                           estoqueInsumoId: l.estoqueInsumoId,
                                           custoMedio: n,
+                                          motivo: 'Informado manualmente no fechamento',
                                         });
                                         await load();
                                       } catch (err) {

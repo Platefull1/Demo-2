@@ -118,8 +118,8 @@ function detalheMedia(hit: MediaMesHit, escopo: 'loja' | 'grupo'): string {
  */
 /**
  * O saldo entra no recálculo quando a quantidade é positiva.
- * MANUAL nunca é sobrescrito (exceto `sobrescreverProtegidos`).
- * PLANILHA só é sobrescrito com `recalcularExistentes` (NF/contagem/backfill).
+ * Só MANUAL_TRAVADO (com motivo) é protegido — MANUAL legado e PLANILHA
+ * são sobrescritos pela regra COMPRA_LOJA quando `recalcularExistentes`.
  * Fechamento fechado bloqueia, salvo `ignorarFechamento`.
  */
 /** Variação acima de 50% para cima ou para baixo não grava sozinha. */
@@ -136,17 +136,22 @@ export function custoSaldoEntraNoRecalculo(params: {
   qtd: number;
   custoOrigem: string | null;
   custoMedio: number | null;
+  /** Detalhe — necessário para validar MANUAL_TRAVADO. */
+  custoOrigemDetalhe?: string | null;
   recalcularExistentes: boolean;
   /** Backfill histórico: recalcula mesmo com mês FECHADO. */
   ignorarFechamento?: boolean;
-  /** Backfill: também sobrescreve MANUAL (e PLANILHA sem gatilho). */
+  /** Backfill: também sobrescreve MANUAL_TRAVADO. */
   sobrescreverProtegidos?: boolean;
 }): boolean {
   if (params.fechamentoFechado && !params.ignorarFechamento) return false;
   if (!(params.qtd > 0)) return false;
   if (!params.sobrescreverProtegidos) {
-    if (params.custoOrigem === 'MANUAL') return false;
-    if (params.custoOrigem === 'PLANILHA' && !params.recalcularExistentes) {
+    // Só trava explícita com motivo sobrevive à regra.
+    if (
+      params.custoOrigem === 'MANUAL_TRAVADO' &&
+      Boolean(String(params.custoOrigemDetalhe || '').trim())
+    ) {
       return false;
     }
   }

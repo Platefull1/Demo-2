@@ -226,6 +226,7 @@ export async function montarFechamento(params: {
         qtd: n(s.qtdFinal),
         custoMedio: s.custoMedio != null ? n(s.custoMedio) : null,
         custoOrigem: s.custoOrigem,
+        custoOrigemDetalhe: s.custoOrigemDetalhe,
       })),
     }),
     preencherCustosPendentesFechamento({
@@ -239,6 +240,7 @@ export async function montarFechamento(params: {
         qtd: n(s.qtdFinal),
         custoMedio: s.custoMedio != null ? n(s.custoMedio) : null,
         custoOrigem: s.custoOrigem,
+        custoOrigemDetalhe: s.custoOrigemDetalhe,
       })),
     }),
   ]);
@@ -604,6 +606,31 @@ export async function montarFechamento(params: {
     valoresManuais,
   );
 
+  // Saldo com qtd>0 e custo PENDENTE — aviso de itens não valorizados
+  let semCustoCount = 0;
+  let semCustoValorNaoValorizado = 0;
+  for (const l of linhas) {
+    if (!(l.estoqueFinal > 0)) continue;
+    if (l.custoOrigemFinal !== 'PENDENTE' && l.custoMedioFinal != null) continue;
+    if (l.custoOrigemFinal === 'PENDENTE' || l.custoMedioFinal == null) {
+      semCustoCount += 1;
+      const m = String(l.custoOrigemDetalheFinal || '').match(
+        /custo anterior\s*R\$\s*([\d.,]+)/i,
+      );
+      let ant: number | null = null;
+      if (m?.[1]) {
+        const raw = m[1].includes(',')
+          ? m[1].replace(/\./g, '').replace(',', '.')
+          : m[1];
+        const nAnt = Number(raw);
+        if (Number.isFinite(nAnt) && nAnt > 0) ant = nAnt;
+      }
+      if (ant != null) semCustoValorNaoValorizado += l.estoqueFinal * ant;
+    }
+  }
+  semCustoValorNaoValorizado =
+    Math.round(semCustoValorNaoValorizado * 100) / 100;
+
   return {
     fechamento,
     linhas,
@@ -640,6 +667,10 @@ export async function montarFechamento(params: {
       cmvTotal: cmvComManual.cmvTotal,
       temManualCmv: cmvComManual.temManualCmv,
       semEstoqueFinal: !fimMap.size,
+      semCustoPendentes: {
+        count: semCustoCount,
+        valorNaoValorizado: semCustoValorNaoValorizado,
+      },
       ritmo: {
         materiaPrima: { valor: comprasMp, pct: pctOf(comprasMp) },
         embalagens: { valor: comprasEmb, pct: pctOf(comprasEmb) },

@@ -51,6 +51,8 @@ export type CustoOrigemSaldo =
   | 'PLANILHA_MES_ANTERIOR'
   | 'CMV_TEORICO'
   | 'MANUAL'
+  | 'COMPRA_LOJA'
+  | 'MANUAL_TRAVADO'
   | 'PENDENTE';
 
 export type LinhaSaldoPlanilha = {

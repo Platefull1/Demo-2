@@ -304,6 +304,7 @@ export async function aplicarContagemComoSaldo(params: {
       qtd: Number(s.qtdFinal),
       custoMedio: s.custoMedio != null ? Number(s.custoMedio) : null,
       custoOrigem: s.custoOrigem,
+      custoOrigemDetalhe: s.custoOrigemDetalhe,
     })),
   });
 
