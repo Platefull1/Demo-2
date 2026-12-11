@@ -1,0 +1,2768 @@
+{
+  "meta": {
+    "loja": "uberaba",
+    "competencia": "2026-10",
+    "csv": "C:\\Users\\liarc\\Demo-2\\docs\\custo_inicial_planilha_out2026.csv",
+    "modo": "EXECUTE",
+    "geradoEm": "2026-12-11T10:05:04.717Z",
+    "totalPlanilha": 142,
+    "casados": 142,
+    "aAlterar": 133,
+    "semMatch": 0
+  },
+  "semMatch": [],
+  "alteracoes": [
+    {
+      "nomePlanilha": "ABACAXI",
+      "nomePlatefull": "ABACAXI",
+      "estoqueInsumoId": "cmqnxgpp70000js04254ga5ye",
+      "match": "casado",
+      "custoAtual": 33.9545,
+      "custoNovo": 33.881702,
+      "delta": -0.0728,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "AÇÚCAR",
+      "nomePlatefull": "AÇÚCAR",
+      "estoqueInsumoId": "cmqnxgpp70001js04tcphvpq0",
+      "match": "casado",
+      "custoAtual": 3.2267,
+      "custoNovo": 3.153197,
+      "delta": -0.0735,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "ALHO MOÍDO",
+      "nomePlatefull": "ALHO MOÍDO",
+      "estoqueInsumoId": "cmqnxgpp70002js04ipo911wd",
+      "match": "casado",
+      "custoAtual": 25,
+      "custoNovo": 24.856742,
+      "delta": -0.1433,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "ALHO CROCANTE",
+      "nomePlatefull": "ALHO CROCANTE",
+      "estoqueInsumoId": "cmqnxgpp70003js04a9w9nkiu",
+      "match": "casado",
+      "custoAtual": 24.8208,
+      "custoNovo": 25.105748,
+      "delta": 0.2849,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "AMACIANTE DE CARNE",
+      "nomePlatefull": "AMACIANTE DE CARNE",
+      "estoqueInsumoId": "cmqnxgpp70004js04lcz83qfh",
+      "match": "casado",
+      "custoAtual": null,
+      "custoNovo": 0,
+      "delta": null,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "ANÉIS DE CEBOLA",
+      "nomePlatefull": "ANÉIS DE CEBOLA",
+      "estoqueInsumoId": "cmqnxgpp70005js04bq482fxr",
+      "match": "casado",
+      "custoAtual": 18.8326,
+      "custoNovo": 18.832606,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "AMENDOIM GRANULADO",
+      "nomePlatefull": "AMENDOIM GRANULADO",
+      "estoqueInsumoId": "cmqnxgpp70006js04dss6s8z0",
+      "match": "casado",
+      "custoAtual": 18.4219,
+      "custoNovo": 18.421875,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "AMEIXA",
+      "nomePlatefull": "AMEIXA",
+      "estoqueInsumoId": "cmqnxgpp70007js04e0grruj0",
+      "match": "casado",
+      "custoAtual": 33.6275,
+      "custoNovo": 33.972002,
+      "delta": 0.3445,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "ATUM LATA",
+      "nomePlatefull": "ATUM LATA",
+      "estoqueInsumoId": "cmqnxgpp70008js049i29rjw1",
+      "match": "casado",
+      "custoAtual": 52.6964,
+      "custoNovo": 51.326441,
+      "delta": -1.37,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "AZEITE DE OLIVA",
+      "nomePlatefull": "AZEITE DE OLIVA",
+      "estoqueInsumoId": "cmqnxgpp70009js04z2dkpgtk",
+      "match": "casado",
+      "custoAtual": 25.1476,
+      "custoNovo": 25.147606,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "AZEITONA PRETA",
+      "nomePlatefull": "AZEITONA PRETA",
+      "estoqueInsumoId": "cmqnxgpp7000ajs046anjpika",
+      "match": "casado",
+      "custoAtual": 27,
+      "custoNovo": 26.963829,
+      "delta": -0.0362,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "AZEITONA VERDE",
+      "nomePlatefull": "AZEITONA VERDE",
+      "estoqueInsumoId": "cmqnxgpp7000bjs04cs36co9q",
+      "match": "casado",
+      "custoAtual": 26.7009,
+      "custoNovo": 26.700874,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "BACON (CRU)",
+      "nomePlatefull": "BACON (CRU)",
+      "estoqueInsumoId": "cmqnxgpp7000cjs041xugx0sn",
+      "match": "casado",
+      "custoAtual": 17.9,
+      "custoNovo": 18.079634,
+      "delta": 0.1796,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "BANANA",
+      "nomePlatefull": "BANANA",
+      "estoqueInsumoId": "cmqnxgpp7000djs043lyw8znu",
+      "match": "casado",
+      "custoAtual": 2.1934,
+      "custoNovo": 2.193386,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "BARBECUE",
+      "nomePlatefull": "BARBECUE",
+      "estoqueInsumoId": "cmqnxgpp7000ejs04yhmx2ic6",
+      "match": "casado",
+      "custoAtual": 8.5429,
+      "custoNovo": 8.545072,
+      "delta": 0.0022,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "BATATA PALHA",
+      "nomePlatefull": "BATATA PALHA",
+      "estoqueInsumoId": "cmqnxgpp7000fjs04pv4unvgl",
+      "match": "casado",
+      "custoAtual": 18.5,
+      "custoNovo": 18.491903,
+      "delta": -0.0081,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "BATATA SORRISO",
+      "nomePlatefull": "BATATA SORRISO",
+      "estoqueInsumoId": "cmqnxgpp8000gjs04xh0ys7p8",
+      "match": "casado",
+      "custoAtual": 11.5527,
+      "custoNovo": 11.552686,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "BOLACHA NEGRESCO",
+      "nomePlatefull": "BOLACHA NEGRESCO",
+      "estoqueInsumoId": "cmqnxgpp8000ijs04uagp9b94",
+      "match": "casado",
+      "custoAtual": 40.95,
+      "custoNovo": 44.336284,
+      "delta": 3.3863,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "BRÓCOLIS",
+      "nomePlatefull": "BRÓCOLIS",
+      "estoqueInsumoId": "cmqnxgpp8000kjs04uqp2bxxk",
+      "match": "casado",
+      "custoAtual": 18.7938,
+      "custoNovo": 17.889854,
+      "delta": -0.9039,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "CARNE EM ISCA (STROGONOFF)",
+      "nomePlatefull": "CARNE EM ISCA (STROGONOFF)",
+      "estoqueInsumoId": "cmqnxgpp8000njs04lnp3r3fz",
+      "match": "casado",
+      "custoAtual": 42.78,
+      "custoNovo": 42.319559,
+      "delta": -0.4604,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "CARNE MOÍDA (BOLONHESA)",
+      "nomePlatefull": "CARNE MOÍDA (BOLONHESA)",
+      "estoqueInsumoId": "cmqnxgpp8000ojs04r84hl76k",
+      "match": "casado",
+      "custoAtual": 29.98,
+      "custoNovo": 29.908964,
+      "delta": -0.071,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "CATCHUP GALÃO",
+      "nomePlatefull": "CATCHUP GALÃO",
+      "estoqueInsumoId": "cmqnxgpp8000pjs04m7luxu8o",
+      "match": "casado",
+      "custoAtual": 9.8557,
+      "custoNovo": 9.85572,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "CATCHUP SACHE",
+      "nomePlatefull": "CATCHUP SACHE",
+      "estoqueInsumoId": "cmqnxgpp8000qjs04pa3pynuq",
+      "match": "casado",
+      "custoAtual": 11.1533,
+      "custoNovo": 11.153274,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "CEBOLA",
+      "nomePlatefull": "CEBOLA",
+      "estoqueInsumoId": "cmqnxgpp8000rjs04osmtq7ml",
+      "match": "casado",
+      "custoAtual": 7.5412,
+      "custoNovo": 7.430463,
+      "delta": -0.1107,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "CEREJA",
+      "nomePlatefull": "CEREJA",
+      "estoqueInsumoId": "cmqnxgpp8000tjs0413e7me4r",
+      "match": "casado",
+      "custoAtual": 48.6801,
+      "custoNovo": 48.680133,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "CHAMPIGNON",
+      "nomePlatefull": "CHAMPIGNON",
+      "estoqueInsumoId": "cmqnxgpp8000ujs04evqgj7tk",
+      "match": "casado",
+      "custoAtual": 22.5,
+      "custoNovo": 22.456547,
+      "delta": -0.0435,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "CHOCOLATE BRANCO",
+      "nomePlatefull": "CHOCOLATE BRANCO",
+      "estoqueInsumoId": "cmqnxgpp8000vjs049ffzombg",
+      "match": "casado",
+      "custoAtual": 20.7725,
+      "custoNovo": 20.708605,
+      "delta": -0.0639,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "CHOCOLATE PRETO",
+      "nomePlatefull": "CHOCOLATE PRETO",
+      "estoqueInsumoId": "cmqnxgpp8000wjs044f7766a7",
+      "match": "casado",
+      "custoAtual": 20.6308,
+      "custoNovo": 20.670795,
+      "delta": 0.04,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "CREME  MORANGO",
+      "nomePlatefull": "RECHEIO DE MORANGO",
+      "estoqueInsumoId": "cmw4bvkmp0005w6vwty0ikqm7",
+      "match": "casado",
+      "custoAtual": 23.818,
+      "custoNovo": 23.834811,
+      "delta": 0.0168,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "CHOCOLATE KIT KAT BARRA",
+      "nomePlatefull": "CHOCOLATE KIT KAT BARRA",
+      "estoqueInsumoId": "cmwyhhe2b0007tjwc8h9t0hwa",
+      "match": "casado",
+      "custoAtual": 80.1205,
+      "custoNovo": 80.120482,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "COCO RALADO",
+      "nomePlatefull": "COCO RALADO",
+      "estoqueInsumoId": "cmqnxgpp8000xjs04ejr596px",
+      "match": "casado",
+      "custoAtual": 37.4015,
+      "custoNovo": 37.401496,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "CONFETE",
+      "nomePlatefull": "CONFETE",
+      "estoqueInsumoId": "cmqnxgpp8000yjs04b8zv84km",
+      "match": "casado",
+      "custoAtual": 39.6,
+      "custoNovo": 39.408252,
+      "delta": -0.1917,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "CREME DE LEITE",
+      "nomePlatefull": "CREME DE LEITE",
+      "estoqueInsumoId": "cmqnxgpp8000zjs04go9vbmjb",
+      "match": "casado",
+      "custoAtual": 12.1259,
+      "custoNovo": 10.736285,
+      "delta": -1.3896,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "CREME BEIJINHO",
+      "nomePlatefull": "CREME BEIJINHO",
+      "estoqueInsumoId": "cmqnxgpp80010js04u564imtx",
+      "match": "casado",
+      "custoAtual": 49.6958,
+      "custoNovo": 49.695833,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "CREME CULINÁRIO",
+      "nomePlatefull": "CREME CULINÁRIO",
+      "estoqueInsumoId": "cmqnxgpp80012js04x7ttai12",
+      "match": "casado",
+      "custoAtual": 8.865,
+      "custoNovo": 8.601458,
+      "delta": -0.2635,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "CREME GALAK",
+      "nomePlatefull": "CREME GALAK",
+      "estoqueInsumoId": "cmqnxgpp80013js049blkbrdu",
+      "match": "casado",
+      "custoAtual": 73.8792,
+      "custoNovo": 73.879208,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "CREME KIT KAT",
+      "nomePlatefull": "CREME KIT KAT",
+      "estoqueInsumoId": "cmqnxgpp80014js04dd3qrxp1",
+      "match": "casado",
+      "custoAtual": 71.1089,
+      "custoNovo": 71.108911,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "ERVILHA",
+      "nomePlatefull": "ERVILHA",
+      "estoqueInsumoId": "cmqnxgpp80017js049yuia7fw",
+      "match": "casado",
+      "custoAtual": 8.6364,
+      "custoNovo": 8.636449,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "ESCAROLA (CRUA)",
+      "nomePlatefull": "ESCAROLA (CRUA)",
+      "estoqueInsumoId": "cmqnxgpp80018js04xkyp9ssk",
+      "match": "casado",
+      "custoAtual": 7.4483,
+      "custoNovo": 7.389428,
+      "delta": -0.0589,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "DORITOS",
+      "nomePlatefull": "DORITOS",
+      "estoqueInsumoId": "cmqnxgpp80019js043jocqfea",
+      "match": "casado",
+      "custoAtual": 49.6777,
+      "custoNovo": 49.677744,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "FARINHA DE TRIGO",
+      "nomePlatefull": "FARINHA DE TRIGO",
+      "estoqueInsumoId": "cmqnxgpp8001ajs043app9ukn",
+      "match": "casado",
+      "custoAtual": 2.6257,
+      "custoNovo": 2.620236,
+      "delta": -0.0055,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "FERMENTO BIOLÓGICO",
+      "nomePlatefull": "FERMENTO BIOLÓGICO",
+      "estoqueInsumoId": "cmqnxgpp8001bjs04an4l692k",
+      "match": "casado",
+      "custoAtual": 39.42,
+      "custoNovo": 39.420247,
+      "delta": 0.0002,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "FIGO EM CALDA",
+      "nomePlatefull": "FIGO EM CALDA",
+      "estoqueInsumoId": "cmqnxgpp8001cjs04drikhrow",
+      "match": "casado",
+      "custoAtual": 29.975,
+      "custoNovo": 29.562545,
+      "delta": -0.4125,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "FILÉ DE PEITO SEM OSSO",
+      "nomePlatefull": "FILÉ DE PEITO SEM OSSO",
+      "estoqueInsumoId": "cmqnxgpp8001djs040g8zi8uu",
+      "match": "casado",
+      "custoAtual": 15.3988,
+      "custoNovo": 14.833977,
+      "delta": -0.5648,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "LINGUIÇA CALABRESA",
+      "nomePlatefull": "LINGUIÇA CALABRESA",
+      "estoqueInsumoId": "cmqnxgpp8001fjs047emx7hd7",
+      "match": "casado",
+      "custoAtual": 18.8192,
+      "custoNovo": 18.887588,
+      "delta": 0.0684,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "LINGUIÇA BLUMENAU",
+      "nomePlatefull": "LINGUIÇA BLUMENAU",
+      "estoqueInsumoId": "cmusvnk95002tju04i0bftwpp",
+      "match": "casado",
+      "custoAtual": 33.9002,
+      "custoNovo": 33.900158,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "LOMBO",
+      "nomePlatefull": "LOMBO",
+      "estoqueInsumoId": "cmqnxgpp8001gjs04otae0zly",
+      "match": "casado",
+      "custoAtual": 22.1,
+      "custoNovo": 22.100245,
+      "delta": 0.0002,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "MAIONESE SACHE",
+      "nomePlatefull": "MAIONESE SACHE",
+      "estoqueInsumoId": "cmqnxgpp8001hjs046qoagwe2",
+      "match": "casado",
+      "custoAtual": 1.0982,
+      "custoNovo": 1.098168,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "MANJERICÃO ITALIANO",
+      "nomePlatefull": "MANJERICÃO ITALIANO",
+      "estoqueInsumoId": "cmqnxgpp8001ijs04hq75z11g",
+      "match": "casado",
+      "custoAtual": 83.2832,
+      "custoNovo": 83.283174,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "MARGARINA",
+      "nomePlatefull": "MARGARINA",
+      "estoqueInsumoId": "cmqnxgpp8001jjs04pff4uct3",
+      "match": "casado",
+      "custoAtual": 7.3103,
+      "custoNovo": 7.311364,
+      "delta": 0.0011,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "MILHO",
+      "nomePlatefull": "MILHO",
+      "estoqueInsumoId": "cmqnxgpp8001kjs04b1t8xppq",
+      "match": "casado",
+      "custoAtual": 11.3688,
+      "custoNovo": 11.293191,
+      "delta": -0.0756,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "MOLHO PIZZA",
+      "nomePlatefull": "MOLHO PIZZA",
+      "estoqueInsumoId": "cmqnxgpp8001ljs04scux8t5u",
+      "match": "casado",
+      "custoAtual": 4.2042,
+      "custoNovo": 4.280748,
+      "delta": 0.0765,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "MOLHO TOMODORO",
+      "nomePlatefull": "MOLHO TOMODORO",
+      "estoqueInsumoId": "cmqnxgpp8001mjs04pllu4091",
+      "match": "casado",
+      "custoAtual": 10.2399,
+      "custoNovo": 10.234828,
+      "delta": -0.0051,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "MORANGO",
+      "nomePlatefull": "MORANGO",
+      "estoqueInsumoId": "cmqnxgpp8001njs04g2frvou6",
+      "match": "casado",
+      "custoAtual": 48.9507,
+      "custoNovo": 48.950658,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "MOSTARDA GALÃO",
+      "nomePlatefull": "MOSTARDA GALÃO",
+      "estoqueInsumoId": "cmqnxgpp8001ojs04lpgvo90g",
+      "match": "casado",
+      "custoAtual": 11.8494,
+      "custoNovo": 11.849354,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "ÓLEO",
+      "nomePlatefull": "ÓLEO",
+      "estoqueInsumoId": "cmqnxgpp8001rjs047nym6y3h",
+      "match": "casado",
+      "custoAtual": 7.7667,
+      "custoNovo": 7.667206,
+      "delta": -0.0995,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "ORÉGANO",
+      "nomePlatefull": "ORÉGANO",
+      "estoqueInsumoId": "cmqnxgpp8001sjs043qn50eh4",
+      "match": "casado",
+      "custoAtual": 23.8608,
+      "custoNovo": 23.880631,
+      "delta": 0.0198,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "OVOS",
+      "nomePlatefull": "OVOS",
+      "estoqueInsumoId": "cmqnxgpp8001tjs04f2ik6qdi",
+      "match": "casado",
+      "custoAtual": 9.3154,
+      "custoNovo": 9.297135,
+      "delta": -0.0183,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "PALMITO",
+      "nomePlatefull": "PALMITO",
+      "estoqueInsumoId": "cmqnxgpp8001ujs04xcojkhco",
+      "match": "casado",
+      "custoAtual": 20.6481,
+      "custoNovo": 15.258828,
+      "delta": -5.3893,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "PEPPERONI",
+      "nomePlatefull": "PEPPERONI",
+      "estoqueInsumoId": "cmqnxgpp8001vjs04z9dt4f7w",
+      "match": "casado",
+      "custoAtual": 53.98,
+      "custoNovo": 50.929667,
+      "delta": -3.0503,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "PÊSSEGO EM CALDA",
+      "nomePlatefull": "PÊSSEGO EM CALDA",
+      "estoqueInsumoId": "cmqnxgpp8001wjs04r2vrb68s",
+      "match": "casado",
+      "custoAtual": 19.094,
+      "custoNovo": 19.093998,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "PIMENTÃO VERDE",
+      "nomePlatefull": "PIMENTÃO VERDE",
+      "estoqueInsumoId": "cmqnxgpp8001yjs04i8yiro08",
+      "match": "casado",
+      "custoAtual": 12.2129,
+      "custoNovo": 12.378647,
+      "delta": 0.1657,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "PRESUNTO",
+      "nomePlatefull": "PRESUNTO",
+      "estoqueInsumoId": "cmqnxgpp80020js047u6xtyl8",
+      "match": "casado",
+      "custoAtual": 16.4994,
+      "custoNovo": 16.499327,
+      "delta": -0.0001,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "QUEIJO CATUPIRY",
+      "nomePlatefull": "QUEIJO CATUPIRY",
+      "estoqueInsumoId": "cmqnxgpp80021js04s907xi89",
+      "match": "casado",
+      "custoAtual": 24.7889,
+      "custoNovo": 24.769416,
+      "delta": -0.0195,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "QUEIJO CHEDDAR",
+      "nomePlatefull": "QUEIJO CHEDDAR",
+      "estoqueInsumoId": "cmqnxgpp80022js04z9svmsnn",
+      "match": "casado",
+      "custoAtual": 41.3692,
+      "custoNovo": 41.369165,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "QUEIJO GORGONZOLA",
+      "nomePlatefull": "QUEIJO GORGONZOLA",
+      "estoqueInsumoId": "cmqnxgpp80023js04tsbn700c",
+      "match": "casado",
+      "custoAtual": 48.9439,
+      "custoNovo": 48.978696,
+      "delta": 0.0348,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "QUEIJO MUSSARELA",
+      "nomePlatefull": "QUEIJO MUSSARELA",
+      "estoqueInsumoId": "cmqnxgpp80024js0406bdtau2",
+      "match": "casado",
+      "custoAtual": 28.0936,
+      "custoNovo": 28.870016,
+      "delta": 0.7764,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "QUEIJO CREAM CHEESE",
+      "nomePlatefull": "QUEIJO CREAM CHEESE",
+      "estoqueInsumoId": "cmqnxgpp80025js04s1jvqhnt",
+      "match": "casado",
+      "custoAtual": 39.6361,
+      "custoNovo": 40.079131,
+      "delta": 0.443,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "QUEIJO PARMESÃO",
+      "nomePlatefull": "QUEIJO PARMESÃO",
+      "estoqueInsumoId": "cmqnxgpp80026js04lwp45aqd",
+      "match": "casado",
+      "custoAtual": 33.2569,
+      "custoNovo": 33.036163,
+      "delta": -0.2207,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "QUEIJO PROVOLONE",
+      "nomePlatefull": "QUEIJO PROVOLONE",
+      "estoqueInsumoId": "cmqnxgpp80027js04bbvireyp",
+      "match": "casado",
+      "custoAtual": 34,
+      "custoNovo": 34.539136,
+      "delta": 0.5391,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "QUEIJO RICOTA",
+      "nomePlatefull": "QUEIJO RICOTA",
+      "estoqueInsumoId": "cmqnxgpp80028js04pzmgupbn",
+      "match": "casado",
+      "custoAtual": 10.2137,
+      "custoNovo": 9.954636,
+      "delta": -0.2591,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "RÚCULA",
+      "nomePlatefull": "RÚCULA",
+      "estoqueInsumoId": "cmqnxgpp80029js04idxjz1tt",
+      "match": "casado",
+      "custoAtual": 20.3077,
+      "custoNovo": 20.307692,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "SAL",
+      "nomePlatefull": "SAL",
+      "estoqueInsumoId": "cmqnxgpp8002ajs049shxi5tv",
+      "match": "casado",
+      "custoAtual": 1.59,
+      "custoNovo": 1.584382,
+      "delta": -0.0056,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "SALAME ITALIANO",
+      "nomePlatefull": "SALAME ITALIANO",
+      "estoqueInsumoId": "cmqnxgpp8002bjs04t7w2xwn0",
+      "match": "casado",
+      "custoAtual": 73.6612,
+      "custoNovo": 73.66121,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "TEMPERO COMPLETO",
+      "nomePlatefull": "TEMPERO COMPLETO",
+      "estoqueInsumoId": "cmqnxgpp8002djs04a96olmbq",
+      "match": "casado",
+      "custoAtual": 14.5,
+      "custoNovo": 15.654623,
+      "delta": 1.1546,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "TOMATE",
+      "nomePlatefull": "TOMATE",
+      "estoqueInsumoId": "cmqnxgpp8002ejs04k7t0mmv8",
+      "match": "casado",
+      "custoAtual": 14.1914,
+      "custoNovo": 13.29195,
+      "delta": -0.8994,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "TOMATE SECO",
+      "nomePlatefull": "TOMATE SECO",
+      "estoqueInsumoId": "cmqnxgpp8002fjs04vwzl3qov",
+      "match": "casado",
+      "custoAtual": 13.6073,
+      "custoNovo": 13.607331,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "TOMATE CEREJA",
+      "nomePlatefull": "TOMATE CEREJA",
+      "estoqueInsumoId": "cmqnxgpp8002gjs04gd7nopf5",
+      "match": "casado",
+      "custoAtual": 20.9174,
+      "custoNovo": 20.917431,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "UVA PASSAS",
+      "nomePlatefull": "UVA PASSAS",
+      "estoqueInsumoId": "cmqnxgpp8002hjs04zwx69rrg",
+      "match": "casado",
+      "custoAtual": null,
+      "custoNovo": 0,
+      "delta": null,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "VINAGRE",
+      "nomePlatefull": "VINAGRE",
+      "estoqueInsumoId": "cmqnxgpp8002ijs04ap7ho5ak",
+      "match": "casado",
+      "custoAtual": 2.077,
+      "custoNovo": 2.077048,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "CARNE BOV DESFIADA",
+      "nomePlatefull": "COSTELA",
+      "estoqueInsumoId": "cmqnxgpp80015js045uup8k8r",
+      "match": "casado",
+      "custoAtual": 56.1303,
+      "custoNovo": 56.130252,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "PASTA DE ALHO",
+      "nomePlatefull": "PASTA DE ALHO",
+      "estoqueInsumoId": "cmqnxgpp8001zjs04bmh6dz04",
+      "match": "casado",
+      "custoAtual": 21.6348,
+      "custoNovo": 21.634781,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "EMBALAGEM 20",
+      "nomePlatefull": "EMBALAGEM 20",
+      "estoqueInsumoId": "cmqnxgpp9002jjs047goosubn",
+      "match": "casado",
+      "custoAtual": 1.32,
+      "custoNovo": 1.309337,
+      "delta": -0.0107,
+      "secaoPlanilha": "EMBALAGEM"
+    },
+    {
+      "nomePlanilha": "EMBALAGEM 25",
+      "nomePlatefull": "EMBALAGEM 25",
+      "estoqueInsumoId": "cmqnxgpp9002kjs04dx56nrbf",
+      "match": "casado",
+      "custoAtual": 1.53,
+      "custoNovo": 1.524725,
+      "delta": -0.0053,
+      "secaoPlanilha": "EMBALAGEM"
+    },
+    {
+      "nomePlanilha": "EMBALAGEM 30",
+      "nomePlatefull": "EMBALAGEM 30",
+      "estoqueInsumoId": "cmqnxgpp9002ljs04h3pnfc64",
+      "match": "casado",
+      "custoAtual": 1.58,
+      "custoNovo": 1.620315,
+      "delta": 0.0403,
+      "secaoPlanilha": "EMBALAGEM"
+    },
+    {
+      "nomePlanilha": "EMBALAGEM 35",
+      "nomePlatefull": "EMBALAGEM 35",
+      "estoqueInsumoId": "cmqnxgpp9002mjs0461hzoll5",
+      "match": "casado",
+      "custoAtual": 2.16,
+      "custoNovo": 2.160436,
+      "delta": 0.0004,
+      "secaoPlanilha": "EMBALAGEM"
+    },
+    {
+      "nomePlanilha": "EMBALAGEM 40",
+      "nomePlatefull": "EMBALAGEM 40",
+      "estoqueInsumoId": "cmqnxgpp9002njs042ghfz4ac",
+      "match": "casado",
+      "custoAtual": 2.85,
+      "custoNovo": 2.853441,
+      "delta": 0.0034,
+      "secaoPlanilha": "EMBALAGEM"
+    },
+    {
+      "nomePlanilha": "EMBALAGEM CALZONE",
+      "nomePlatefull": "EMBALAGEM CALZONE",
+      "estoqueInsumoId": "cmqnxgpp9002ojs04p8b9a37l",
+      "match": "casado",
+      "custoAtual": 3.044,
+      "custoNovo": 3.032205,
+      "delta": -0.0118,
+      "secaoPlanilha": "EMBALAGEM"
+    },
+    {
+      "nomePlanilha": "MESINHA",
+      "nomePlatefull": "MESINHA",
+      "estoqueInsumoId": "cmqnxgpp9002qjs049vu7g9d8",
+      "match": "casado",
+      "custoAtual": 0.1078,
+      "custoNovo": 0.107816,
+      "delta": 0,
+      "secaoPlanilha": "EMBALAGEM"
+    },
+    {
+      "nomePlanilha": "SEPARADOR",
+      "nomePlatefull": "SEPARADOR",
+      "estoqueInsumoId": "cmqnxgpp9002rjs0422xerdty",
+      "match": "casado",
+      "custoAtual": 0.1561,
+      "custoNovo": 0.156096,
+      "delta": 0,
+      "secaoPlanilha": "EMBALAGEM"
+    },
+    {
+      "nomePlanilha": "ÁGUA COM GÁS",
+      "nomePlatefull": "ÁGUA COM GÁS",
+      "estoqueInsumoId": "cmqnxgpp9002sjs04kadm6c56",
+      "match": "casado",
+      "custoAtual": 1.7035,
+      "custoNovo": 1.70347,
+      "delta": 0,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "ÁGUA SEM GÁS",
+      "nomePlatefull": "ÁGUA SEM GÁS",
+      "estoqueInsumoId": "cmqnxgpp9002tjs04ezwka8dj",
+      "match": "casado",
+      "custoAtual": 1.5379,
+      "custoNovo": 1.50766,
+      "delta": -0.0302,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "CHÁ LIMÃO 1,5",
+      "nomePlatefull": "CHÁ LIMÃO 1,5",
+      "estoqueInsumoId": "cmqnxgpp9002xjs04s96jkfmw",
+      "match": "casado",
+      "custoAtual": 5.9883,
+      "custoNovo": 6.025166,
+      "delta": 0.0369,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "CHÁ PÊSSEGO 1,5",
+      "nomePlatefull": "CHÁ PÊSSEGO 1,5",
+      "estoqueInsumoId": "cmqnxgpp9002yjs047fl2hsa6",
+      "match": "casado",
+      "custoAtual": 5.9889,
+      "custoNovo": 5.986213,
+      "delta": -0.0027,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "COCA LATA",
+      "nomePlatefull": "COCA LATA",
+      "estoqueInsumoId": "cmqnxgpp9002zjs04jujtykil",
+      "match": "casado",
+      "custoAtual": 3.44,
+      "custoNovo": 3.423543,
+      "delta": -0.0165,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "COCA LATA ZERO",
+      "nomePlatefull": "COCA LATA ZERO",
+      "estoqueInsumoId": "cmqnxgpp90030js04bgmmmchi",
+      "match": "casado",
+      "custoAtual": 3.4396,
+      "custoNovo": 3.413079,
+      "delta": -0.0265,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "COCA 600",
+      "nomePlatefull": "COCA 600",
+      "estoqueInsumoId": "cmqnxgpp90031js046tlp53jw",
+      "match": "casado",
+      "custoAtual": 4.2489,
+      "custoNovo": 4.228226,
+      "delta": -0.0207,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "COCA 600 ZERO",
+      "nomePlatefull": "COCA 600 ZERO",
+      "estoqueInsumoId": "cmqnxgpp90032js047nfzmn1m",
+      "match": "casado",
+      "custoAtual": 4.2489,
+      "custoNovo": 4.274167,
+      "delta": 0.0253,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "COCA 1 LITRO",
+      "nomePlatefull": "COCA 1 LITRO",
+      "estoqueInsumoId": "cmqnxgpp90033js04xzxq8j4n",
+      "match": "casado",
+      "custoAtual": 6.6178,
+      "custoNovo": 6.476236,
+      "delta": -0.1416,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "COCA 1 LITRO ZERO",
+      "nomePlatefull": "COCA 1 LITRO ZERO",
+      "estoqueInsumoId": "cmqnxgpp90034js04zapdv54n",
+      "match": "casado",
+      "custoAtual": 6.6174,
+      "custoNovo": 6.558095,
+      "delta": -0.0593,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "COCA 2 LITROS",
+      "nomePlatefull": "COCA 2 LITROS",
+      "estoqueInsumoId": "cmqnxgpp90035js04gtz7i4sc",
+      "match": "casado",
+      "custoAtual": 10.3269,
+      "custoNovo": 10.287637,
+      "delta": -0.0393,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "COCA 2 LITROS ZERO",
+      "nomePlatefull": "COCA 2 LITROS ZERO",
+      "estoqueInsumoId": "cmqnxgpp90036js04y9nnm51y",
+      "match": "casado",
+      "custoAtual": 10.5314,
+      "custoNovo": 10.439658,
+      "delta": -0.0917,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "FANTA GUARANA LATA",
+      "nomePlatefull": "FANTA GUARANÁ LATA",
+      "estoqueInsumoId": "cmqnxgpp90037js0479wny58n",
+      "match": "casado",
+      "custoAtual": 2.2909,
+      "custoNovo": 2.290923,
+      "delta": 0,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "FANTA LARANJA LATA",
+      "nomePlatefull": "FANTA LARANJA LATA",
+      "estoqueInsumoId": "cmqnxgpp9003ajs04m0kozgfj",
+      "match": "casado",
+      "custoAtual": 3.045,
+      "custoNovo": 2.979692,
+      "delta": -0.0653,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "FANTA LARANJA 2 LITROS",
+      "nomePlatefull": "FANTA LARANJA 2 LITROS",
+      "estoqueInsumoId": "cmqnxgpp9003bjs04gux6fe19",
+      "match": "casado",
+      "custoAtual": 8.559,
+      "custoNovo": 8.476196,
+      "delta": -0.0828,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "KUAT LATA",
+      "nomePlatefull": "KUAT LATA",
+      "estoqueInsumoId": "cmwyhhe3m000dtjwcgxps46a7",
+      "match": "casado",
+      "custoAtual": 2.5746,
+      "custoNovo": 2.574615,
+      "delta": 0,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "SPRITE 2 LITROS",
+      "nomePlatefull": "SPRITE 2 LITROS",
+      "estoqueInsumoId": "cmqnxgpp9003fjs04gzy957wj",
+      "match": "casado",
+      "custoAtual": 8.559,
+      "custoNovo": 8.466235,
+      "delta": -0.0928,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "SPRITE 2 LITROS ZERO",
+      "nomePlatefull": "SPRITE 2 LITROS ZERO",
+      "estoqueInsumoId": "cmunahtwp0001l8043gaq5x4q",
+      "match": "casado",
+      "custoAtual": 8.4194,
+      "custoNovo": 8.419402,
+      "delta": 0,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "SUCO MARACUJÁ",
+      "nomePlatefull": "SUCO MARACUJÁ",
+      "estoqueInsumoId": "cmqnxgpp9003gjs04n1hyv21f",
+      "match": "casado",
+      "custoAtual": 3.371,
+      "custoNovo": 3.371022,
+      "delta": 0,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "SUCO PÊSSEGO",
+      "nomePlatefull": "SUCO PÊSSEGO",
+      "estoqueInsumoId": "cmqnxgpp9003ijs04opyinh9s",
+      "match": "casado",
+      "custoAtual": 3.0296,
+      "custoNovo": 3.029602,
+      "delta": 0,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "SUCO UVA",
+      "nomePlatefull": "SUCO UVA",
+      "estoqueInsumoId": "cmqnxgpp9003jjs041xdd9o5z",
+      "match": "casado",
+      "custoAtual": 3.2067,
+      "custoNovo": 3.18888,
+      "delta": -0.0178,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "SUCO INTEGRAL UVA 1,5",
+      "nomePlatefull": "SUCO INTEGRAL UVA 1,5",
+      "estoqueInsumoId": "cmqnxgpp9003kjs04edpqu7ev",
+      "match": "casado",
+      "custoAtual": null,
+      "custoNovo": 0,
+      "delta": null,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "CERVEJA BECKS LATA",
+      "nomePlatefull": "CERVEJA BECKS LATA",
+      "estoqueInsumoId": "cmqnxgpp9003ojs04rwnwembu",
+      "match": "casado",
+      "custoAtual": null,
+      "custoNovo": 0,
+      "delta": null,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "CERVEJA BECKS LONG NECK",
+      "nomePlatefull": "CERVEJA BECKS LONG NECK",
+      "estoqueInsumoId": "cmqnxgpp9003pjs042aiv1acx",
+      "match": "casado",
+      "custoAtual": null,
+      "custoNovo": 0,
+      "delta": null,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "CERVEJA BUDWEISER LATA",
+      "nomePlatefull": "CERVEJA BUDWEISER LATA",
+      "estoqueInsumoId": "cmqnxgpp9003qjs04kmwnmfhr",
+      "match": "casado",
+      "custoAtual": 3.7192,
+      "custoNovo": 3.687335,
+      "delta": -0.0319,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "CERVEJA ORIGINAL LATA",
+      "nomePlatefull": "CERVEJA ORIGINAL LATA",
+      "estoqueInsumoId": "cmqnxgpp9003ujs04gb765w63",
+      "match": "casado",
+      "custoAtual": 3.9919,
+      "custoNovo": 4.097713,
+      "delta": 0.1058,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "CERVEJA ORIGINAL LONG NECK",
+      "nomePlatefull": "CERVEJA ORIGINAL LONG NECK",
+      "estoqueInsumoId": "cmqnxgpp9003vjs04q14c8csy",
+      "match": "casado",
+      "custoAtual": null,
+      "custoNovo": 0,
+      "delta": null,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "CERVEJA STELLA ARTOIS LATA",
+      "nomePlatefull": "CERVEJA STELLA ARTOIS LATA",
+      "estoqueInsumoId": "cmqnxgpp9003wjs04ndna50jm",
+      "match": "casado",
+      "custoAtual": 3.685,
+      "custoNovo": 3.76,
+      "delta": 0.075,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "CERVEJA STELLA ARTOIS LONG NECK",
+      "nomePlatefull": "CERVEJA STELLA ARTOIS LONG NECK",
+      "estoqueInsumoId": "cmqnxgpp9003xjs04h1jhikst",
+      "match": "casado",
+      "custoAtual": 4.7482,
+      "custoNovo": 4.748214,
+      "delta": 0,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "CERVEJA SPATEN LONG NECK",
+      "nomePlatefull": "CERVEJA SPATEN LONG NECK",
+      "estoqueInsumoId": "cmqnxgpp9003rjs04r2m1dvhx",
+      "match": "casado",
+      "custoAtual": 4.1017,
+      "custoNovo": 4.070139,
+      "delta": -0.0316,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "CERVEJA SPATEN LATA",
+      "nomePlatefull": "CERVEJA SPATEN LATA",
+      "estoqueInsumoId": "cmqnxgpp9003sjs048snkbis8",
+      "match": "casado",
+      "custoAtual": 3.4421,
+      "custoNovo": 3.442077,
+      "delta": 0,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "GUARANÁ ANTÁRCTICA LATA",
+      "nomePlatefull": "GUARANÁ ANTÁRCTICA LATA",
+      "estoqueInsumoId": "cmqnxgpp9003yjs04a9mcqf0y",
+      "match": "casado",
+      "custoAtual": 3.5512,
+      "custoNovo": 3.551197,
+      "delta": 0,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "GUARANÁ ANTÁRCTICA LATA ZERO",
+      "nomePlatefull": "GUARANÁ ANTÁRCTICA LATA ZERO",
+      "estoqueInsumoId": "cmqnxgpp9003zjs04i6l1svkt",
+      "match": "casado",
+      "custoAtual": 3.1025,
+      "custoNovo": 3.069563,
+      "delta": -0.0329,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "GUARANÁ ANTÁRCTICA 600",
+      "nomePlatefull": "GUARANÁ ANTÁRCTICA 600",
+      "estoqueInsumoId": "cmqnxgpp90040js04gs5eo56k",
+      "match": "casado",
+      "custoAtual": 3.7131,
+      "custoNovo": 3.715692,
+      "delta": 0.0026,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "GUARANÁ ANTÁRCTICA 600 ZERO",
+      "nomePlatefull": "GUARANÁ ANTÁRCTICA 600 ZERO",
+      "estoqueInsumoId": "cmqnxgpp90047js04hkmhs360",
+      "match": "casado",
+      "custoAtual": 3.6621,
+      "custoNovo": 3.645134,
+      "delta": -0.017,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "GUARANÁ ANTÁRCTICA 2L",
+      "nomePlatefull": "GUARANÁ ANTÁRCTICA 2L",
+      "estoqueInsumoId": "cmqnxgpp90042js04p5huzywe",
+      "match": "casado",
+      "custoAtual": 8.7161,
+      "custoNovo": 8.703456,
+      "delta": -0.0126,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "GUARANÁ ANTÁRCTICA 2L ZERO",
+      "nomePlatefull": "GUARANÁ ANTÁRCTICA 2L ZERO",
+      "estoqueInsumoId": "cmqnxgpp90043js04qxixe6te",
+      "match": "casado",
+      "custoAtual": 8.729,
+      "custoNovo": 8.665581,
+      "delta": -0.0634,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "PEPSI LATA",
+      "nomePlatefull": "PEPSI LATA",
+      "estoqueInsumoId": "cmqnxgpp90044js041wlwfnbq",
+      "match": "casado",
+      "custoAtual": 3.0469,
+      "custoNovo": 3.046905,
+      "delta": 0,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "PEPSI LATA ZERO",
+      "nomePlatefull": "PEPSI LATA ZERO",
+      "estoqueInsumoId": "cmqnxgpp90045js04tcyhsvz9",
+      "match": "casado",
+      "custoAtual": 2.2822,
+      "custoNovo": 2.640188,
+      "delta": 0.358,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "PEPSI 600",
+      "nomePlatefull": "PEPSI 600",
+      "estoqueInsumoId": "cmqnxgpp90046js04ebi5top9",
+      "match": "casado",
+      "custoAtual": 3.8058,
+      "custoNovo": 3.807703,
+      "delta": 0.0019,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "PEPSI 2L",
+      "nomePlatefull": "PEPSI 2L",
+      "estoqueInsumoId": "cmqnxgpp90048js04wgcxoaim",
+      "match": "casado",
+      "custoAtual": 7.4689,
+      "custoNovo": 7.465303,
+      "delta": -0.0036,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "PEPSI 2L ZERO",
+      "nomePlatefull": "PEPSI 2L ZERO",
+      "estoqueInsumoId": "cmqnxgpp90049js045i2g3dqw",
+      "match": "casado",
+      "custoAtual": 7.4258,
+      "custoNovo": 7.420522,
+      "delta": -0.0053,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "SODA",
+      "nomePlatefull": "SODA",
+      "estoqueInsumoId": "cmqnxgpp9004ajs04bzcvv7kb",
+      "match": "casado",
+      "custoAtual": 6.1696,
+      "custoNovo": 6.169617,
+      "delta": 0,
+      "secaoPlanilha": "BEBIDA"
+    }
+  ],
+  "todos": [
+    {
+      "nomePlanilha": "ABACAXI",
+      "nomePlatefull": "ABACAXI",
+      "estoqueInsumoId": "cmqnxgpp70000js04254ga5ye",
+      "match": "casado",
+      "custoAtual": 33.9545,
+      "custoNovo": 33.881702,
+      "delta": -0.0728,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "AÇÚCAR",
+      "nomePlatefull": "AÇÚCAR",
+      "estoqueInsumoId": "cmqnxgpp70001js04tcphvpq0",
+      "match": "casado",
+      "custoAtual": 3.2267,
+      "custoNovo": 3.153197,
+      "delta": -0.0735,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "ALHO MOÍDO",
+      "nomePlatefull": "ALHO MOÍDO",
+      "estoqueInsumoId": "cmqnxgpp70002js04ipo911wd",
+      "match": "casado",
+      "custoAtual": 25,
+      "custoNovo": 24.856742,
+      "delta": -0.1433,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "ALHO CROCANTE",
+      "nomePlatefull": "ALHO CROCANTE",
+      "estoqueInsumoId": "cmqnxgpp70003js04a9w9nkiu",
+      "match": "casado",
+      "custoAtual": 24.8208,
+      "custoNovo": 25.105748,
+      "delta": 0.2849,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "AMACIANTE DE CARNE",
+      "nomePlatefull": "AMACIANTE DE CARNE",
+      "estoqueInsumoId": "cmqnxgpp70004js04lcz83qfh",
+      "match": "casado",
+      "custoAtual": null,
+      "custoNovo": 0,
+      "delta": null,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "ANÉIS DE CEBOLA",
+      "nomePlatefull": "ANÉIS DE CEBOLA",
+      "estoqueInsumoId": "cmqnxgpp70005js04bq482fxr",
+      "match": "casado",
+      "custoAtual": 18.8326,
+      "custoNovo": 18.832606,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "AMENDOIM GRANULADO",
+      "nomePlatefull": "AMENDOIM GRANULADO",
+      "estoqueInsumoId": "cmqnxgpp70006js04dss6s8z0",
+      "match": "casado",
+      "custoAtual": 18.4219,
+      "custoNovo": 18.421875,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "AMEIXA",
+      "nomePlatefull": "AMEIXA",
+      "estoqueInsumoId": "cmqnxgpp70007js04e0grruj0",
+      "match": "casado",
+      "custoAtual": 33.6275,
+      "custoNovo": 33.972002,
+      "delta": 0.3445,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "ATUM LATA",
+      "nomePlatefull": "ATUM LATA",
+      "estoqueInsumoId": "cmqnxgpp70008js049i29rjw1",
+      "match": "casado",
+      "custoAtual": 52.6964,
+      "custoNovo": 51.326441,
+      "delta": -1.37,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "AZEITE DE OLIVA",
+      "nomePlatefull": "AZEITE DE OLIVA",
+      "estoqueInsumoId": "cmqnxgpp70009js04z2dkpgtk",
+      "match": "casado",
+      "custoAtual": 25.1476,
+      "custoNovo": 25.147606,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "AZEITONA PRETA",
+      "nomePlatefull": "AZEITONA PRETA",
+      "estoqueInsumoId": "cmqnxgpp7000ajs046anjpika",
+      "match": "casado",
+      "custoAtual": 27,
+      "custoNovo": 26.963829,
+      "delta": -0.0362,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "AZEITONA VERDE",
+      "nomePlatefull": "AZEITONA VERDE",
+      "estoqueInsumoId": "cmqnxgpp7000bjs04cs36co9q",
+      "match": "casado",
+      "custoAtual": 26.7009,
+      "custoNovo": 26.700874,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "BACON (CRU)",
+      "nomePlatefull": "BACON (CRU)",
+      "estoqueInsumoId": "cmqnxgpp7000cjs041xugx0sn",
+      "match": "casado",
+      "custoAtual": 17.9,
+      "custoNovo": 18.079634,
+      "delta": 0.1796,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "BANANA",
+      "nomePlatefull": "BANANA",
+      "estoqueInsumoId": "cmqnxgpp7000djs043lyw8znu",
+      "match": "casado",
+      "custoAtual": 2.1934,
+      "custoNovo": 2.193386,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "BARBECUE",
+      "nomePlatefull": "BARBECUE",
+      "estoqueInsumoId": "cmqnxgpp7000ejs04yhmx2ic6",
+      "match": "casado",
+      "custoAtual": 8.5429,
+      "custoNovo": 8.545072,
+      "delta": 0.0022,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "BATATA PALHA",
+      "nomePlatefull": "BATATA PALHA",
+      "estoqueInsumoId": "cmqnxgpp7000fjs04pv4unvgl",
+      "match": "casado",
+      "custoAtual": 18.5,
+      "custoNovo": 18.491903,
+      "delta": -0.0081,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "BATATA SORRISO",
+      "nomePlatefull": "BATATA SORRISO",
+      "estoqueInsumoId": "cmqnxgpp8000gjs04xh0ys7p8",
+      "match": "casado",
+      "custoAtual": 11.5527,
+      "custoNovo": 11.552686,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "BOLACHA NEGRESCO",
+      "nomePlatefull": "BOLACHA NEGRESCO",
+      "estoqueInsumoId": "cmqnxgpp8000ijs04uagp9b94",
+      "match": "casado",
+      "custoAtual": 40.95,
+      "custoNovo": 44.336284,
+      "delta": 3.3863,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "BRÓCOLIS",
+      "nomePlatefull": "BRÓCOLIS",
+      "estoqueInsumoId": "cmqnxgpp8000kjs04uqp2bxxk",
+      "match": "casado",
+      "custoAtual": 18.7938,
+      "custoNovo": 17.889854,
+      "delta": -0.9039,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "CANELA",
+      "nomePlatefull": "CANELA",
+      "estoqueInsumoId": "cmqnxgpp8000mjs044l29m5cq",
+      "match": "casado",
+      "custoAtual": 34.5,
+      "custoNovo": 34.5,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "CARNE EM ISCA (STROGONOFF)",
+      "nomePlatefull": "CARNE EM ISCA (STROGONOFF)",
+      "estoqueInsumoId": "cmqnxgpp8000njs04lnp3r3fz",
+      "match": "casado",
+      "custoAtual": 42.78,
+      "custoNovo": 42.319559,
+      "delta": -0.4604,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "CARNE MOÍDA (BOLONHESA)",
+      "nomePlatefull": "CARNE MOÍDA (BOLONHESA)",
+      "estoqueInsumoId": "cmqnxgpp8000ojs04r84hl76k",
+      "match": "casado",
+      "custoAtual": 29.98,
+      "custoNovo": 29.908964,
+      "delta": -0.071,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "CATCHUP GALÃO",
+      "nomePlatefull": "CATCHUP GALÃO",
+      "estoqueInsumoId": "cmqnxgpp8000pjs04m7luxu8o",
+      "match": "casado",
+      "custoAtual": 9.8557,
+      "custoNovo": 9.85572,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "CATCHUP SACHE",
+      "nomePlatefull": "CATCHUP SACHE",
+      "estoqueInsumoId": "cmqnxgpp8000qjs04pa3pynuq",
+      "match": "casado",
+      "custoAtual": 11.1533,
+      "custoNovo": 11.153274,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "CEBOLA",
+      "nomePlatefull": "CEBOLA",
+      "estoqueInsumoId": "cmqnxgpp8000rjs04osmtq7ml",
+      "match": "casado",
+      "custoAtual": 7.5412,
+      "custoNovo": 7.430463,
+      "delta": -0.1107,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "CEBOLA CROCANTE",
+      "nomePlatefull": "CEBOLA CROCANTE",
+      "estoqueInsumoId": "cmqnxgpp8000sjs04l1wdid9o",
+      "match": "casado",
+      "custoAtual": 39.8,
+      "custoNovo": 39.8,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "CEREJA",
+      "nomePlatefull": "CEREJA",
+      "estoqueInsumoId": "cmqnxgpp8000tjs0413e7me4r",
+      "match": "casado",
+      "custoAtual": 48.6801,
+      "custoNovo": 48.680133,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "CHAMPIGNON",
+      "nomePlatefull": "CHAMPIGNON",
+      "estoqueInsumoId": "cmqnxgpp8000ujs04evqgj7tk",
+      "match": "casado",
+      "custoAtual": 22.5,
+      "custoNovo": 22.456547,
+      "delta": -0.0435,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "CHOCOLATE BRANCO",
+      "nomePlatefull": "CHOCOLATE BRANCO",
+      "estoqueInsumoId": "cmqnxgpp8000vjs049ffzombg",
+      "match": "casado",
+      "custoAtual": 20.7725,
+      "custoNovo": 20.708605,
+      "delta": -0.0639,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "CHOCOLATE PRETO",
+      "nomePlatefull": "CHOCOLATE PRETO",
+      "estoqueInsumoId": "cmqnxgpp8000wjs044f7766a7",
+      "match": "casado",
+      "custoAtual": 20.6308,
+      "custoNovo": 20.670795,
+      "delta": 0.04,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "CREME  MORANGO",
+      "nomePlatefull": "RECHEIO DE MORANGO",
+      "estoqueInsumoId": "cmw4bvkmp0005w6vwty0ikqm7",
+      "match": "casado",
+      "custoAtual": 23.818,
+      "custoNovo": 23.834811,
+      "delta": 0.0168,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "CHOCOLATE KIT KAT BARRA",
+      "nomePlatefull": "CHOCOLATE KIT KAT BARRA",
+      "estoqueInsumoId": "cmwyhhe2b0007tjwc8h9t0hwa",
+      "match": "casado",
+      "custoAtual": 80.1205,
+      "custoNovo": 80.120482,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "COCO RALADO",
+      "nomePlatefull": "COCO RALADO",
+      "estoqueInsumoId": "cmqnxgpp8000xjs04ejr596px",
+      "match": "casado",
+      "custoAtual": 37.4015,
+      "custoNovo": 37.401496,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "CONFETE",
+      "nomePlatefull": "CONFETE",
+      "estoqueInsumoId": "cmqnxgpp8000yjs04b8zv84km",
+      "match": "casado",
+      "custoAtual": 39.6,
+      "custoNovo": 39.408252,
+      "delta": -0.1917,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "CREME DE LEITE",
+      "nomePlatefull": "CREME DE LEITE",
+      "estoqueInsumoId": "cmqnxgpp8000zjs04go9vbmjb",
+      "match": "casado",
+      "custoAtual": 12.1259,
+      "custoNovo": 10.736285,
+      "delta": -1.3896,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "CREME BEIJINHO",
+      "nomePlatefull": "CREME BEIJINHO",
+      "estoqueInsumoId": "cmqnxgpp80010js04u564imtx",
+      "match": "casado",
+      "custoAtual": 49.6958,
+      "custoNovo": 49.695833,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "CREME CULINÁRIO",
+      "nomePlatefull": "CREME CULINÁRIO",
+      "estoqueInsumoId": "cmqnxgpp80012js04x7ttai12",
+      "match": "casado",
+      "custoAtual": 8.865,
+      "custoNovo": 8.601458,
+      "delta": -0.2635,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "CREME GALAK",
+      "nomePlatefull": "CREME GALAK",
+      "estoqueInsumoId": "cmqnxgpp80013js049blkbrdu",
+      "match": "casado",
+      "custoAtual": 73.8792,
+      "custoNovo": 73.879208,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "CREME KIT KAT",
+      "nomePlatefull": "CREME KIT KAT",
+      "estoqueInsumoId": "cmqnxgpp80014js04dd3qrxp1",
+      "match": "casado",
+      "custoAtual": 71.1089,
+      "custoNovo": 71.108911,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "DOCE DE LEITE",
+      "nomePlatefull": "DOCE DE LEITE",
+      "estoqueInsumoId": "cmqnxgpp80016js046uy74mpj",
+      "match": "casado",
+      "custoAtual": 18.9,
+      "custoNovo": 18.9,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "ERVILHA",
+      "nomePlatefull": "ERVILHA",
+      "estoqueInsumoId": "cmqnxgpp80017js049yuia7fw",
+      "match": "casado",
+      "custoAtual": 8.6364,
+      "custoNovo": 8.636449,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "ESCAROLA (CRUA)",
+      "nomePlatefull": "ESCAROLA (CRUA)",
+      "estoqueInsumoId": "cmqnxgpp80018js04xkyp9ssk",
+      "match": "casado",
+      "custoAtual": 7.4483,
+      "custoNovo": 7.389428,
+      "delta": -0.0589,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "DORITOS",
+      "nomePlatefull": "DORITOS",
+      "estoqueInsumoId": "cmqnxgpp80019js043jocqfea",
+      "match": "casado",
+      "custoAtual": 49.6777,
+      "custoNovo": 49.677744,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "FARINHA DE TRIGO",
+      "nomePlatefull": "FARINHA DE TRIGO",
+      "estoqueInsumoId": "cmqnxgpp8001ajs043app9ukn",
+      "match": "casado",
+      "custoAtual": 2.6257,
+      "custoNovo": 2.620236,
+      "delta": -0.0055,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "FERMENTO BIOLÓGICO",
+      "nomePlatefull": "FERMENTO BIOLÓGICO",
+      "estoqueInsumoId": "cmqnxgpp8001bjs04an4l692k",
+      "match": "casado",
+      "custoAtual": 39.42,
+      "custoNovo": 39.420247,
+      "delta": 0.0002,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "FIGO EM CALDA",
+      "nomePlatefull": "FIGO EM CALDA",
+      "estoqueInsumoId": "cmqnxgpp8001cjs04drikhrow",
+      "match": "casado",
+      "custoAtual": 29.975,
+      "custoNovo": 29.562545,
+      "delta": -0.4125,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "FILÉ DE PEITO SEM OSSO",
+      "nomePlatefull": "FILÉ DE PEITO SEM OSSO",
+      "estoqueInsumoId": "cmqnxgpp8001djs040g8zi8uu",
+      "match": "casado",
+      "custoAtual": 15.3988,
+      "custoNovo": 14.833977,
+      "delta": -0.5648,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "LEMON PEPPER",
+      "nomePlatefull": "LEMON PEPPER",
+      "estoqueInsumoId": "cmqnxgpp8001ejs04ci25ekef",
+      "match": "casado",
+      "custoAtual": 25,
+      "custoNovo": 25,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "LINGUIÇA CALABRESA",
+      "nomePlatefull": "LINGUIÇA CALABRESA",
+      "estoqueInsumoId": "cmqnxgpp8001fjs047emx7hd7",
+      "match": "casado",
+      "custoAtual": 18.8192,
+      "custoNovo": 18.887588,
+      "delta": 0.0684,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "LINGUIÇA BLUMENAU",
+      "nomePlatefull": "LINGUIÇA BLUMENAU",
+      "estoqueInsumoId": "cmusvnk95002tju04i0bftwpp",
+      "match": "casado",
+      "custoAtual": 33.9002,
+      "custoNovo": 33.900158,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "LOMBO",
+      "nomePlatefull": "LOMBO",
+      "estoqueInsumoId": "cmqnxgpp8001gjs04otae0zly",
+      "match": "casado",
+      "custoAtual": 22.1,
+      "custoNovo": 22.100245,
+      "delta": 0.0002,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "MAIONESE SACHE",
+      "nomePlatefull": "MAIONESE SACHE",
+      "estoqueInsumoId": "cmqnxgpp8001hjs046qoagwe2",
+      "match": "casado",
+      "custoAtual": 1.0982,
+      "custoNovo": 1.098168,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "MANJERICÃO ITALIANO",
+      "nomePlatefull": "MANJERICÃO ITALIANO",
+      "estoqueInsumoId": "cmqnxgpp8001ijs04hq75z11g",
+      "match": "casado",
+      "custoAtual": 83.2832,
+      "custoNovo": 83.283174,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "MARGARINA",
+      "nomePlatefull": "MARGARINA",
+      "estoqueInsumoId": "cmqnxgpp8001jjs04pff4uct3",
+      "match": "casado",
+      "custoAtual": 7.3103,
+      "custoNovo": 7.311364,
+      "delta": 0.0011,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "MILHO",
+      "nomePlatefull": "MILHO",
+      "estoqueInsumoId": "cmqnxgpp8001kjs04b1t8xppq",
+      "match": "casado",
+      "custoAtual": 11.3688,
+      "custoNovo": 11.293191,
+      "delta": -0.0756,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "MOLHO PIZZA",
+      "nomePlatefull": "MOLHO PIZZA",
+      "estoqueInsumoId": "cmqnxgpp8001ljs04scux8t5u",
+      "match": "casado",
+      "custoAtual": 4.2042,
+      "custoNovo": 4.280748,
+      "delta": 0.0765,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "MOLHO TOMODORO",
+      "nomePlatefull": "MOLHO TOMODORO",
+      "estoqueInsumoId": "cmqnxgpp8001mjs04pllu4091",
+      "match": "casado",
+      "custoAtual": 10.2399,
+      "custoNovo": 10.234828,
+      "delta": -0.0051,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "MORANGO",
+      "nomePlatefull": "MORANGO",
+      "estoqueInsumoId": "cmqnxgpp8001njs04g2frvou6",
+      "match": "casado",
+      "custoAtual": 48.9507,
+      "custoNovo": 48.950658,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "MOSTARDA GALÃO",
+      "nomePlatefull": "MOSTARDA GALÃO",
+      "estoqueInsumoId": "cmqnxgpp8001ojs04lpgvo90g",
+      "match": "casado",
+      "custoAtual": 11.8494,
+      "custoNovo": 11.849354,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "MOSTARDA SACHE",
+      "nomePlatefull": "MOSTARDA SACHE",
+      "estoqueInsumoId": "cmqnxgpp8001pjs04xnrkgfiz",
+      "match": "casado",
+      "custoAtual": 1.2,
+      "custoNovo": 1.2,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "ÓLEO",
+      "nomePlatefull": "ÓLEO",
+      "estoqueInsumoId": "cmqnxgpp8001rjs047nym6y3h",
+      "match": "casado",
+      "custoAtual": 7.7667,
+      "custoNovo": 7.667206,
+      "delta": -0.0995,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "ORÉGANO",
+      "nomePlatefull": "ORÉGANO",
+      "estoqueInsumoId": "cmqnxgpp8001sjs043qn50eh4",
+      "match": "casado",
+      "custoAtual": 23.8608,
+      "custoNovo": 23.880631,
+      "delta": 0.0198,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "OVOS",
+      "nomePlatefull": "OVOS",
+      "estoqueInsumoId": "cmqnxgpp8001tjs04f2ik6qdi",
+      "match": "casado",
+      "custoAtual": 9.3154,
+      "custoNovo": 9.297135,
+      "delta": -0.0183,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "PALMITO",
+      "nomePlatefull": "PALMITO",
+      "estoqueInsumoId": "cmqnxgpp8001ujs04xcojkhco",
+      "match": "casado",
+      "custoAtual": 20.6481,
+      "custoNovo": 15.258828,
+      "delta": -5.3893,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "PEPPERONI",
+      "nomePlatefull": "PEPPERONI",
+      "estoqueInsumoId": "cmqnxgpp8001vjs04z9dt4f7w",
+      "match": "casado",
+      "custoAtual": 53.98,
+      "custoNovo": 50.929667,
+      "delta": -3.0503,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "PÊSSEGO EM CALDA",
+      "nomePlatefull": "PÊSSEGO EM CALDA",
+      "estoqueInsumoId": "cmqnxgpp8001wjs04r2vrb68s",
+      "match": "casado",
+      "custoAtual": 19.094,
+      "custoNovo": 19.093998,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "PIMENTA CALABRESA",
+      "nomePlatefull": "PIMENTA CALABRESA",
+      "estoqueInsumoId": "cmqnxgpp8001xjs04y6dsuovm",
+      "match": "casado",
+      "custoAtual": 27,
+      "custoNovo": 27,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "PIMENTÃO VERDE",
+      "nomePlatefull": "PIMENTÃO VERDE",
+      "estoqueInsumoId": "cmqnxgpp8001yjs04i8yiro08",
+      "match": "casado",
+      "custoAtual": 12.2129,
+      "custoNovo": 12.378647,
+      "delta": 0.1657,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "PRESUNTO",
+      "nomePlatefull": "PRESUNTO",
+      "estoqueInsumoId": "cmqnxgpp80020js047u6xtyl8",
+      "match": "casado",
+      "custoAtual": 16.4994,
+      "custoNovo": 16.499327,
+      "delta": -0.0001,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "QUEIJO CATUPIRY",
+      "nomePlatefull": "QUEIJO CATUPIRY",
+      "estoqueInsumoId": "cmqnxgpp80021js04s907xi89",
+      "match": "casado",
+      "custoAtual": 24.7889,
+      "custoNovo": 24.769416,
+      "delta": -0.0195,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "QUEIJO CHEDDAR",
+      "nomePlatefull": "QUEIJO CHEDDAR",
+      "estoqueInsumoId": "cmqnxgpp80022js04z9svmsnn",
+      "match": "casado",
+      "custoAtual": 41.3692,
+      "custoNovo": 41.369165,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "QUEIJO GORGONZOLA",
+      "nomePlatefull": "QUEIJO GORGONZOLA",
+      "estoqueInsumoId": "cmqnxgpp80023js04tsbn700c",
+      "match": "casado",
+      "custoAtual": 48.9439,
+      "custoNovo": 48.978696,
+      "delta": 0.0348,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "QUEIJO MUSSARELA",
+      "nomePlatefull": "QUEIJO MUSSARELA",
+      "estoqueInsumoId": "cmqnxgpp80024js0406bdtau2",
+      "match": "casado",
+      "custoAtual": 28.0936,
+      "custoNovo": 28.870016,
+      "delta": 0.7764,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "QUEIJO CREAM CHEESE",
+      "nomePlatefull": "QUEIJO CREAM CHEESE",
+      "estoqueInsumoId": "cmqnxgpp80025js04s1jvqhnt",
+      "match": "casado",
+      "custoAtual": 39.6361,
+      "custoNovo": 40.079131,
+      "delta": 0.443,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "QUEIJO PARMESÃO",
+      "nomePlatefull": "QUEIJO PARMESÃO",
+      "estoqueInsumoId": "cmqnxgpp80026js04lwp45aqd",
+      "match": "casado",
+      "custoAtual": 33.2569,
+      "custoNovo": 33.036163,
+      "delta": -0.2207,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "QUEIJO PROVOLONE",
+      "nomePlatefull": "QUEIJO PROVOLONE",
+      "estoqueInsumoId": "cmqnxgpp80027js04bbvireyp",
+      "match": "casado",
+      "custoAtual": 34,
+      "custoNovo": 34.539136,
+      "delta": 0.5391,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "QUEIJO RICOTA",
+      "nomePlatefull": "QUEIJO RICOTA",
+      "estoqueInsumoId": "cmqnxgpp80028js04pzmgupbn",
+      "match": "casado",
+      "custoAtual": 10.2137,
+      "custoNovo": 9.954636,
+      "delta": -0.2591,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "RÚCULA",
+      "nomePlatefull": "RÚCULA",
+      "estoqueInsumoId": "cmqnxgpp80029js04idxjz1tt",
+      "match": "casado",
+      "custoAtual": 20.3077,
+      "custoNovo": 20.307692,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "SAL",
+      "nomePlatefull": "SAL",
+      "estoqueInsumoId": "cmqnxgpp8002ajs049shxi5tv",
+      "match": "casado",
+      "custoAtual": 1.59,
+      "custoNovo": 1.584382,
+      "delta": -0.0056,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "SALAME ITALIANO",
+      "nomePlatefull": "SALAME ITALIANO",
+      "estoqueInsumoId": "cmqnxgpp8002bjs04t7w2xwn0",
+      "match": "casado",
+      "custoAtual": 73.6612,
+      "custoNovo": 73.66121,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "SÊMOLA",
+      "nomePlatefull": "SÊMOLA",
+      "estoqueInsumoId": "cmqnxgpp8002cjs04scypb3tv",
+      "match": "casado",
+      "custoAtual": 12.732,
+      "custoNovo": 12.732,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "TEMPERO COMPLETO",
+      "nomePlatefull": "TEMPERO COMPLETO",
+      "estoqueInsumoId": "cmqnxgpp8002djs04a96olmbq",
+      "match": "casado",
+      "custoAtual": 14.5,
+      "custoNovo": 15.654623,
+      "delta": 1.1546,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "TOMATE",
+      "nomePlatefull": "TOMATE",
+      "estoqueInsumoId": "cmqnxgpp8002ejs04k7t0mmv8",
+      "match": "casado",
+      "custoAtual": 14.1914,
+      "custoNovo": 13.29195,
+      "delta": -0.8994,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "TOMATE SECO",
+      "nomePlatefull": "TOMATE SECO",
+      "estoqueInsumoId": "cmqnxgpp8002fjs04vwzl3qov",
+      "match": "casado",
+      "custoAtual": 13.6073,
+      "custoNovo": 13.607331,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "TOMATE CEREJA",
+      "nomePlatefull": "TOMATE CEREJA",
+      "estoqueInsumoId": "cmqnxgpp8002gjs04gd7nopf5",
+      "match": "casado",
+      "custoAtual": 20.9174,
+      "custoNovo": 20.917431,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "UVA PASSAS",
+      "nomePlatefull": "UVA PASSAS",
+      "estoqueInsumoId": "cmqnxgpp8002hjs04zwx69rrg",
+      "match": "casado",
+      "custoAtual": null,
+      "custoNovo": 0,
+      "delta": null,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "VINAGRE",
+      "nomePlatefull": "VINAGRE",
+      "estoqueInsumoId": "cmqnxgpp8002ijs04ap7ho5ak",
+      "match": "casado",
+      "custoAtual": 2.077,
+      "custoNovo": 2.077048,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "CARNE BOV DESFIADA",
+      "nomePlatefull": "COSTELA",
+      "estoqueInsumoId": "cmqnxgpp80015js045uup8k8r",
+      "match": "casado",
+      "custoAtual": 56.1303,
+      "custoNovo": 56.130252,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "PASTA DE ALHO",
+      "nomePlatefull": "PASTA DE ALHO",
+      "estoqueInsumoId": "cmqnxgpp8001zjs04bmh6dz04",
+      "match": "casado",
+      "custoAtual": 21.6348,
+      "custoNovo": 21.634781,
+      "delta": 0,
+      "secaoPlanilha": "MATERIA_PRIMA"
+    },
+    {
+      "nomePlanilha": "EMBALAGEM 20",
+      "nomePlatefull": "EMBALAGEM 20",
+      "estoqueInsumoId": "cmqnxgpp9002jjs047goosubn",
+      "match": "casado",
+      "custoAtual": 1.32,
+      "custoNovo": 1.309337,
+      "delta": -0.0107,
+      "secaoPlanilha": "EMBALAGEM"
+    },
+    {
+      "nomePlanilha": "EMBALAGEM 25",
+      "nomePlatefull": "EMBALAGEM 25",
+      "estoqueInsumoId": "cmqnxgpp9002kjs04dx56nrbf",
+      "match": "casado",
+      "custoAtual": 1.53,
+      "custoNovo": 1.524725,
+      "delta": -0.0053,
+      "secaoPlanilha": "EMBALAGEM"
+    },
+    {
+      "nomePlanilha": "EMBALAGEM 30",
+      "nomePlatefull": "EMBALAGEM 30",
+      "estoqueInsumoId": "cmqnxgpp9002ljs04h3pnfc64",
+      "match": "casado",
+      "custoAtual": 1.58,
+      "custoNovo": 1.620315,
+      "delta": 0.0403,
+      "secaoPlanilha": "EMBALAGEM"
+    },
+    {
+      "nomePlanilha": "EMBALAGEM 35",
+      "nomePlatefull": "EMBALAGEM 35",
+      "estoqueInsumoId": "cmqnxgpp9002mjs0461hzoll5",
+      "match": "casado",
+      "custoAtual": 2.16,
+      "custoNovo": 2.160436,
+      "delta": 0.0004,
+      "secaoPlanilha": "EMBALAGEM"
+    },
+    {
+      "nomePlanilha": "EMBALAGEM 40",
+      "nomePlatefull": "EMBALAGEM 40",
+      "estoqueInsumoId": "cmqnxgpp9002njs042ghfz4ac",
+      "match": "casado",
+      "custoAtual": 2.85,
+      "custoNovo": 2.853441,
+      "delta": 0.0034,
+      "secaoPlanilha": "EMBALAGEM"
+    },
+    {
+      "nomePlanilha": "EMBALAGEM CALZONE",
+      "nomePlatefull": "EMBALAGEM CALZONE",
+      "estoqueInsumoId": "cmqnxgpp9002ojs04p8b9a37l",
+      "match": "casado",
+      "custoAtual": 3.044,
+      "custoNovo": 3.032205,
+      "delta": -0.0118,
+      "secaoPlanilha": "EMBALAGEM"
+    },
+    {
+      "nomePlanilha": "EMBALAGEM ENTRADAS",
+      "nomePlatefull": "EMBALAGEM ENTRADAS",
+      "estoqueInsumoId": "cmqnxgpp9002pjs040gu5c4lu",
+      "match": "casado",
+      "custoAtual": 0.195,
+      "custoNovo": 0.195,
+      "delta": 0,
+      "secaoPlanilha": "EMBALAGEM"
+    },
+    {
+      "nomePlanilha": "MESINHA",
+      "nomePlatefull": "MESINHA",
+      "estoqueInsumoId": "cmqnxgpp9002qjs049vu7g9d8",
+      "match": "casado",
+      "custoAtual": 0.1078,
+      "custoNovo": 0.107816,
+      "delta": 0,
+      "secaoPlanilha": "EMBALAGEM"
+    },
+    {
+      "nomePlanilha": "SEPARADOR",
+      "nomePlatefull": "SEPARADOR",
+      "estoqueInsumoId": "cmqnxgpp9002rjs0422xerdty",
+      "match": "casado",
+      "custoAtual": 0.1561,
+      "custoNovo": 0.156096,
+      "delta": 0,
+      "secaoPlanilha": "EMBALAGEM"
+    },
+    {
+      "nomePlanilha": "ÁGUA COM GÁS",
+      "nomePlatefull": "ÁGUA COM GÁS",
+      "estoqueInsumoId": "cmqnxgpp9002sjs04kadm6c56",
+      "match": "casado",
+      "custoAtual": 1.7035,
+      "custoNovo": 1.70347,
+      "delta": 0,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "ÁGUA SEM GÁS",
+      "nomePlatefull": "ÁGUA SEM GÁS",
+      "estoqueInsumoId": "cmqnxgpp9002tjs04ezwka8dj",
+      "match": "casado",
+      "custoAtual": 1.5379,
+      "custoNovo": 1.50766,
+      "delta": -0.0302,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "CHÁ LIMÃO 1,5",
+      "nomePlatefull": "CHÁ LIMÃO 1,5",
+      "estoqueInsumoId": "cmqnxgpp9002xjs04s96jkfmw",
+      "match": "casado",
+      "custoAtual": 5.9883,
+      "custoNovo": 6.025166,
+      "delta": 0.0369,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "CHÁ PÊSSEGO 1,5",
+      "nomePlatefull": "CHÁ PÊSSEGO 1,5",
+      "estoqueInsumoId": "cmqnxgpp9002yjs047fl2hsa6",
+      "match": "casado",
+      "custoAtual": 5.9889,
+      "custoNovo": 5.986213,
+      "delta": -0.0027,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "COCA LATA",
+      "nomePlatefull": "COCA LATA",
+      "estoqueInsumoId": "cmqnxgpp9002zjs04jujtykil",
+      "match": "casado",
+      "custoAtual": 3.44,
+      "custoNovo": 3.423543,
+      "delta": -0.0165,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "COCA LATA ZERO",
+      "nomePlatefull": "COCA LATA ZERO",
+      "estoqueInsumoId": "cmqnxgpp90030js04bgmmmchi",
+      "match": "casado",
+      "custoAtual": 3.4396,
+      "custoNovo": 3.413079,
+      "delta": -0.0265,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "COCA 600",
+      "nomePlatefull": "COCA 600",
+      "estoqueInsumoId": "cmqnxgpp90031js046tlp53jw",
+      "match": "casado",
+      "custoAtual": 4.2489,
+      "custoNovo": 4.228226,
+      "delta": -0.0207,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "COCA 600 ZERO",
+      "nomePlatefull": "COCA 600 ZERO",
+      "estoqueInsumoId": "cmqnxgpp90032js047nfzmn1m",
+      "match": "casado",
+      "custoAtual": 4.2489,
+      "custoNovo": 4.274167,
+      "delta": 0.0253,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "COCA 1 LITRO",
+      "nomePlatefull": "COCA 1 LITRO",
+      "estoqueInsumoId": "cmqnxgpp90033js04xzxq8j4n",
+      "match": "casado",
+      "custoAtual": 6.6178,
+      "custoNovo": 6.476236,
+      "delta": -0.1416,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "COCA 1 LITRO ZERO",
+      "nomePlatefull": "COCA 1 LITRO ZERO",
+      "estoqueInsumoId": "cmqnxgpp90034js04zapdv54n",
+      "match": "casado",
+      "custoAtual": 6.6174,
+      "custoNovo": 6.558095,
+      "delta": -0.0593,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "COCA 2 LITROS",
+      "nomePlatefull": "COCA 2 LITROS",
+      "estoqueInsumoId": "cmqnxgpp90035js04gtz7i4sc",
+      "match": "casado",
+      "custoAtual": 10.3269,
+      "custoNovo": 10.287637,
+      "delta": -0.0393,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "COCA 2 LITROS ZERO",
+      "nomePlatefull": "COCA 2 LITROS ZERO",
+      "estoqueInsumoId": "cmqnxgpp90036js04y9nnm51y",
+      "match": "casado",
+      "custoAtual": 10.5314,
+      "custoNovo": 10.439658,
+      "delta": -0.0917,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "FANTA GUARANA LATA",
+      "nomePlatefull": "FANTA GUARANÁ LATA",
+      "estoqueInsumoId": "cmqnxgpp90037js0479wny58n",
+      "match": "casado",
+      "custoAtual": 2.2909,
+      "custoNovo": 2.290923,
+      "delta": 0,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "FANTA LARANJA LATA",
+      "nomePlatefull": "FANTA LARANJA LATA",
+      "estoqueInsumoId": "cmqnxgpp9003ajs04m0kozgfj",
+      "match": "casado",
+      "custoAtual": 3.045,
+      "custoNovo": 2.979692,
+      "delta": -0.0653,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "FANTA LARANJA 2 LITROS",
+      "nomePlatefull": "FANTA LARANJA 2 LITROS",
+      "estoqueInsumoId": "cmqnxgpp9003bjs04gux6fe19",
+      "match": "casado",
+      "custoAtual": 8.559,
+      "custoNovo": 8.476196,
+      "delta": -0.0828,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "KUAT LATA",
+      "nomePlatefull": "KUAT LATA",
+      "estoqueInsumoId": "cmwyhhe3m000dtjwcgxps46a7",
+      "match": "casado",
+      "custoAtual": 2.5746,
+      "custoNovo": 2.574615,
+      "delta": 0,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "SPRITE 2 LITROS",
+      "nomePlatefull": "SPRITE 2 LITROS",
+      "estoqueInsumoId": "cmqnxgpp9003fjs04gzy957wj",
+      "match": "casado",
+      "custoAtual": 8.559,
+      "custoNovo": 8.466235,
+      "delta": -0.0928,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "SPRITE 2 LITROS ZERO",
+      "nomePlatefull": "SPRITE 2 LITROS ZERO",
+      "estoqueInsumoId": "cmunahtwp0001l8043gaq5x4q",
+      "match": "casado",
+      "custoAtual": 8.4194,
+      "custoNovo": 8.419402,
+      "delta": 0,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "SUCO MARACUJÁ",
+      "nomePlatefull": "SUCO MARACUJÁ",
+      "estoqueInsumoId": "cmqnxgpp9003gjs04n1hyv21f",
+      "match": "casado",
+      "custoAtual": 3.371,
+      "custoNovo": 3.371022,
+      "delta": 0,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "SUCO PÊSSEGO",
+      "nomePlatefull": "SUCO PÊSSEGO",
+      "estoqueInsumoId": "cmqnxgpp9003ijs04opyinh9s",
+      "match": "casado",
+      "custoAtual": 3.0296,
+      "custoNovo": 3.029602,
+      "delta": 0,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "SUCO UVA",
+      "nomePlatefull": "SUCO UVA",
+      "estoqueInsumoId": "cmqnxgpp9003jjs041xdd9o5z",
+      "match": "casado",
+      "custoAtual": 3.2067,
+      "custoNovo": 3.18888,
+      "delta": -0.0178,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "SUCO INTEGRAL UVA 1,5",
+      "nomePlatefull": "SUCO INTEGRAL UVA 1,5",
+      "estoqueInsumoId": "cmqnxgpp9003kjs04edpqu7ev",
+      "match": "casado",
+      "custoAtual": null,
+      "custoNovo": 0,
+      "delta": null,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "CERVEJA BECKS LATA",
+      "nomePlatefull": "CERVEJA BECKS LATA",
+      "estoqueInsumoId": "cmqnxgpp9003ojs04rwnwembu",
+      "match": "casado",
+      "custoAtual": null,
+      "custoNovo": 0,
+      "delta": null,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "CERVEJA BECKS LONG NECK",
+      "nomePlatefull": "CERVEJA BECKS LONG NECK",
+      "estoqueInsumoId": "cmqnxgpp9003pjs042aiv1acx",
+      "match": "casado",
+      "custoAtual": null,
+      "custoNovo": 0,
+      "delta": null,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "CERVEJA BUDWEISER LATA",
+      "nomePlatefull": "CERVEJA BUDWEISER LATA",
+      "estoqueInsumoId": "cmqnxgpp9003qjs04kmwnmfhr",
+      "match": "casado",
+      "custoAtual": 3.7192,
+      "custoNovo": 3.687335,
+      "delta": -0.0319,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "CERVEJA BUDWEISER LONG NECK",
+      "nomePlatefull": "CERVEJA BUDWEISER LONG NECK",
+      "estoqueInsumoId": "cmqnxgpp9003tjs046rbgmun6",
+      "match": "casado",
+      "custoAtual": 4.3845,
+      "custoNovo": 4.3845,
+      "delta": 0,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "CERVEJA ORIGINAL LATA",
+      "nomePlatefull": "CERVEJA ORIGINAL LATA",
+      "estoqueInsumoId": "cmqnxgpp9003ujs04gb765w63",
+      "match": "casado",
+      "custoAtual": 3.9919,
+      "custoNovo": 4.097713,
+      "delta": 0.1058,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "CERVEJA ORIGINAL LONG NECK",
+      "nomePlatefull": "CERVEJA ORIGINAL LONG NECK",
+      "estoqueInsumoId": "cmqnxgpp9003vjs04q14c8csy",
+      "match": "casado",
+      "custoAtual": null,
+      "custoNovo": 0,
+      "delta": null,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "CERVEJA STELLA ARTOIS LATA",
+      "nomePlatefull": "CERVEJA STELLA ARTOIS LATA",
+      "estoqueInsumoId": "cmqnxgpp9003wjs04ndna50jm",
+      "match": "casado",
+      "custoAtual": 3.685,
+      "custoNovo": 3.76,
+      "delta": 0.075,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "CERVEJA STELLA ARTOIS LONG NECK",
+      "nomePlatefull": "CERVEJA STELLA ARTOIS LONG NECK",
+      "estoqueInsumoId": "cmqnxgpp9003xjs04h1jhikst",
+      "match": "casado",
+      "custoAtual": 4.7482,
+      "custoNovo": 4.748214,
+      "delta": 0,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "CERVEJA SPATEN LONG NECK",
+      "nomePlatefull": "CERVEJA SPATEN LONG NECK",
+      "estoqueInsumoId": "cmqnxgpp9003rjs04r2m1dvhx",
+      "match": "casado",
+      "custoAtual": 4.1017,
+      "custoNovo": 4.070139,
+      "delta": -0.0316,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "CERVEJA SPATEN LATA",
+      "nomePlatefull": "CERVEJA SPATEN LATA",
+      "estoqueInsumoId": "cmqnxgpp9003sjs048snkbis8",
+      "match": "casado",
+      "custoAtual": 3.4421,
+      "custoNovo": 3.442077,
+      "delta": 0,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "GUARANÁ ANTÁRCTICA LATA",
+      "nomePlatefull": "GUARANÁ ANTÁRCTICA LATA",
+      "estoqueInsumoId": "cmqnxgpp9003yjs04a9mcqf0y",
+      "match": "casado",
+      "custoAtual": 3.5512,
+      "custoNovo": 3.551197,
+      "delta": 0,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "GUARANÁ ANTÁRCTICA LATA ZERO",
+      "nomePlatefull": "GUARANÁ ANTÁRCTICA LATA ZERO",
+      "estoqueInsumoId": "cmqnxgpp9003zjs04i6l1svkt",
+      "match": "casado",
+      "custoAtual": 3.1025,
+      "custoNovo": 3.069563,
+      "delta": -0.0329,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "GUARANÁ ANTÁRCTICA 600",
+      "nomePlatefull": "GUARANÁ ANTÁRCTICA 600",
+      "estoqueInsumoId": "cmqnxgpp90040js04gs5eo56k",
+      "match": "casado",
+      "custoAtual": 3.7131,
+      "custoNovo": 3.715692,
+      "delta": 0.0026,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "GUARANÁ ANTÁRCTICA 600 ZERO",
+      "nomePlatefull": "GUARANÁ ANTÁRCTICA 600 ZERO",
+      "estoqueInsumoId": "cmqnxgpp90047js04hkmhs360",
+      "match": "casado",
+      "custoAtual": 3.6621,
+      "custoNovo": 3.645134,
+      "delta": -0.017,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "GUARANÁ ANTÁRCTICA 2L",
+      "nomePlatefull": "GUARANÁ ANTÁRCTICA 2L",
+      "estoqueInsumoId": "cmqnxgpp90042js04p5huzywe",
+      "match": "casado",
+      "custoAtual": 8.7161,
+      "custoNovo": 8.703456,
+      "delta": -0.0126,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "GUARANÁ ANTÁRCTICA 2L ZERO",
+      "nomePlatefull": "GUARANÁ ANTÁRCTICA 2L ZERO",
+      "estoqueInsumoId": "cmqnxgpp90043js04qxixe6te",
+      "match": "casado",
+      "custoAtual": 8.729,
+      "custoNovo": 8.665581,
+      "delta": -0.0634,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "PEPSI LATA",
+      "nomePlatefull": "PEPSI LATA",
+      "estoqueInsumoId": "cmqnxgpp90044js041wlwfnbq",
+      "match": "casado",
+      "custoAtual": 3.0469,
+      "custoNovo": 3.046905,
+      "delta": 0,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "PEPSI LATA ZERO",
+      "nomePlatefull": "PEPSI LATA ZERO",
+      "estoqueInsumoId": "cmqnxgpp90045js04tcyhsvz9",
+      "match": "casado",
+      "custoAtual": 2.2822,
+      "custoNovo": 2.640188,
+      "delta": 0.358,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "PEPSI 600",
+      "nomePlatefull": "PEPSI 600",
+      "estoqueInsumoId": "cmqnxgpp90046js04ebi5top9",
+      "match": "casado",
+      "custoAtual": 3.8058,
+      "custoNovo": 3.807703,
+      "delta": 0.0019,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "PEPSI 2L",
+      "nomePlatefull": "PEPSI 2L",
+      "estoqueInsumoId": "cmqnxgpp90048js04wgcxoaim",
+      "match": "casado",
+      "custoAtual": 7.4689,
+      "custoNovo": 7.465303,
+      "delta": -0.0036,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "PEPSI 2L ZERO",
+      "nomePlatefull": "PEPSI 2L ZERO",
+      "estoqueInsumoId": "cmqnxgpp90049js045i2g3dqw",
+      "match": "casado",
+      "custoAtual": 7.4258,
+      "custoNovo": 7.420522,
+      "delta": -0.0053,
+      "secaoPlanilha": "BEBIDA"
+    },
+    {
+      "nomePlanilha": "SODA",
+      "nomePlatefull": "SODA",
+      "estoqueInsumoId": "cmqnxgpp9004ajs04bzcvv7kb",
+      "match": "casado",
+      "custoAtual": 6.1696,
+      "custoNovo": 6.169617,
+      "delta": 0,
+      "secaoPlanilha": "BEBIDA"
+    }
+  ]
+}

@@ -3,6 +3,7 @@
  * Itens do catálogo + compras + estoque inicial/final + custo médio.
  *
  * npx tsx --env-file=.env.prod-backup scripts/export-cmv-uberaba-nov-xml.ts
+ * npx tsx --env-file=.env.prod-backup scripts/export-cmv-uberaba-nov-xml.ts --out=v2
  */
 import { config } from 'dotenv';
 config({ path: '.env' });
@@ -10,12 +11,17 @@ config({ path: '.env' });
 import * as fs from 'fs';
 import * as path from 'path';
 import { PrismaClient } from '@prisma/client';
-import { quantidadeEValorDeCompra } from '../src/lib/nfe/bonificacao';
+import {
+  quantidadeEValorDeCompra,
+  naturezaPorCfop,
+} from '../src/lib/nfe/bonificacao';
 
 const OWNER = 'cmk5ykusf0001jz04iwmf8xa8';
 const STORE = 'uberaba';
 const COMP = '2026-11';
 const COMP_ANT = '2026-10';
+const outSuffix =
+  process.argv.find((a) => a.startsWith('--out='))?.split('=')[1] || '';
 
 const prisma = new PrismaClient();
 
@@ -171,6 +177,8 @@ async function main() {
         (nota?.dataEntrada ?? l.data)?.toISOString?.() ??
         String(nota?.dataEntrada ?? l.data);
 
+      const cfop = l.nfeItem?.cfop ?? null;
+      const bonificacao = naturezaPorCfop(cfop) === 'BONIFICACAO';
       compraXml.push(
         [
           `      <compra`,
@@ -180,7 +188,8 @@ async function main() {
           ` quantidade="${numAttr(round4(compra.quantidade))}"`,
           ` valor="${numAttr(round2(compra.valor))}"`,
           ` custoUnitario="${numAttr(unit)}"`,
-          ` cfop="${esc(l.nfeItem?.cfop)}"`,
+          ` cfop="${esc(cfop)}"`,
+          ` bonificacao="${bonificacao}"`,
           ` nfeNumero="${esc(nota?.numero != null ? String(nota.numero) : '')}"`,
           ` nfeChave="${esc(nota?.chaveAcesso)}"`,
           ` emitente="${esc(nota?.fornecedor?.nomeFantasia || nota?.fornecedor?.razaoSocial)}"`,
@@ -226,8 +235,10 @@ async function main() {
         ` ordem="${cfg.ordem}"`,
         ` estoqueInicial="${numAttr(estoqueInicial)}"`,
         ` custoMedioInicial="${numAttr(custoMedioInicial)}"`,
+        ` custoOrigemInicial="${esc(ini?.custoOrigem ?? '')}"`,
         ` estoqueFinal="${numAttr(estoqueFinal)}"`,
         ` custoMedioFinal="${numAttr(custoMedioFinal)}"`,
+        ` custoOrigemFinal="${esc(fim?.custoOrigem ?? '')}"`,
         ` valorMedio="${numAttr(valorMedio)}"`,
         ` comprasQtd="${numAttr(comprasQtd)}"`,
         ` comprasValor="${numAttr(comprasValor)}"`,
@@ -252,7 +263,10 @@ async function main() {
 
   const outDir = path.join(process.cwd(), 'docs');
   if (!fs.existsSync(outDir)) fs.mkdirSync(outDir, { recursive: true });
-  const outPath = path.join(outDir, `cmv-real-uberaba-${COMP}.xml`);
+  const baseName = outSuffix
+    ? `cmv-real-uberaba-${COMP}-${outSuffix}`
+    : `cmv-real-uberaba-${COMP}`;
+  const outPath = path.join(outDir, `${baseName}.xml`);
   fs.writeFileSync(outPath, lines.join('\n'), 'utf8');
 
   console.log(`XML gerado: ${outPath}`);

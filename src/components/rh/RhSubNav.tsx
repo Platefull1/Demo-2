@@ -14,39 +14,52 @@ import { cn } from '@/lib/utils';
 import { useToolPermissions } from '@/hooks/useToolPermissions';
 import { SystemTool } from '@/types/admin';
 
-const MAIN_TABS = [
-  { href: '/rh', label: 'Visão geral', match: (p: string) => p === '/rh' },
+type RhTab = {
+  href: string;
+  label: string;
+  match: (p: string) => boolean;
+  tool?: SystemTool;
+};
+
+const MAIN_TABS: RhTab[] = [
+  { href: '/rh', label: 'Visão geral', match: (p) => p === '/rh' },
   {
     href: '/rh/funcionarios',
     label: 'Funcionários',
-    match: (p: string) => p.startsWith('/rh/funcionarios'),
+    match: (p) => p.startsWith('/rh/funcionarios'),
   },
   {
     href: '/rh/escala',
     label: 'Escala',
-    match: (p: string) => p.startsWith('/rh/escala'),
+    match: (p) => p.startsWith('/rh/escala'),
   },
   {
     href: '/rh/custos',
     label: 'Custos',
-    match: (p: string) => p.startsWith('/rh/custos'),
+    match: (p) => p.startsWith('/rh/custos'),
   },
   {
     href: '/rh/alertas',
     label: 'Alertas',
-    match: (p: string) => p.startsWith('/rh/alertas'),
+    match: (p) => p.startsWith('/rh/alertas'),
   },
   {
     href: '/rh/motoboys',
     label: 'Motoboys',
-    match: (p: string) => p.startsWith('/rh/motoboys'),
+    match: (p) => p.startsWith('/rh/motoboys'),
   },
   {
     href: '/bonificacao',
     label: 'Bonificação',
-    match: (p: string) => p.startsWith('/bonificacao'),
+    match: (p) => p.startsWith('/bonificacao'),
   },
-] as const;
+  {
+    href: '/rh/holerites',
+    label: 'Holerites',
+    match: (p) => p.startsWith('/rh/holerites'),
+    tool: SystemTool.HOLERITES,
+  },
+];
 
 const MORE_ITEMS = [
   { href: '/rh/lojas', label: 'Lojas', match: (p: string) => p.startsWith('/rh/lojas') },
@@ -71,12 +84,15 @@ const MORE_ITEMS = [
 export function RhSubNav() {
   const pathname = usePathname() || '';
   const { permissions } = useToolPermissions();
-  const showHolerites = permissions[SystemTool.HOLERITES] === true;
   const moreActive = MORE_ITEMS.some((item) => item.match(pathname));
+
+  const visibleTabs = MAIN_TABS.filter(
+    (t) => !t.tool || permissions[t.tool] === true,
+  );
 
   return (
     <ModuleTabs>
-      {MAIN_TABS.map((t) => {
+      {visibleTabs.map((t) => {
         const active = t.match(pathname);
         return (
           <Link key={t.href} href={t.href} className={moduleTabClass(active)}>
@@ -84,15 +100,6 @@ export function RhSubNav() {
           </Link>
         );
       })}
-
-      {showHolerites ? (
-        <Link
-          href="/rh/holerites"
-          className={moduleTabClass(pathname.startsWith('/rh/holerites'))}
-        >
-          Holerites
-        </Link>
-      ) : null}
 
       <DropdownMenu>
         <DropdownMenuTrigger className={moduleTabClass(moreActive)}>

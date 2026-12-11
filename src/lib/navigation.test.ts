@@ -147,9 +147,9 @@ describe('buildNavSections', () => {
     }
     const rh = nav.flatMap((s) => s.items).find((i) => i.id === 'rh');
     assert.equal(
-      rh?.children?.some((c) => c.id === 'holerites'),
-      true,
-      'RH deve ter filho Holerites quando a tool está ligada',
+      rh?.children?.some((c) => c.id === 'holerites') ?? false,
+      false,
+      'Holerites não deve aparecer como filho na sidebar (fica no sub-nav do RH)',
     );
   });
 });

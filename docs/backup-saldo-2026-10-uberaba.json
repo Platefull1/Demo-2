@@ -1,0 +1,2792 @@
+[
+  {
+    "id": "cmwvylw3g0001tjow4mw9wcje",
+    "estoqueInsumoId": "cmqft3afq0000l5041zzqwvlm",
+    "qtdFinal": 0,
+    "custoMedio": null,
+    "custoOrigem": "PENDENTE",
+    "custoOrigemDetalhe": null,
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-25T10:07:09.026Z"
+  },
+  {
+    "id": "cmwvylw6y000dtjowvstdl7ds",
+    "estoqueInsumoId": "cmqft3afq0002l504an5ok38e",
+    "qtdFinal": 4,
+    "custoMedio": 24.8136,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:27.724Z"
+  },
+  {
+    "id": "cmwvylw89000jtjow1u4lwtmd",
+    "estoqueInsumoId": "cmqft3afq0003l504jp244hw6",
+    "qtdFinal": 1.41,
+    "custoMedio": 25.3973,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:27.747Z"
+  },
+  {
+    "id": "cmwvylw9h000ptjowe8g8v73y",
+    "estoqueInsumoId": "cmqft3afq0004l504gzk0lqzn",
+    "qtdFinal": 0,
+    "custoMedio": null,
+    "custoOrigem": "PENDENTE",
+    "custoOrigemDetalhe": null,
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-25T10:07:04.853Z"
+  },
+  {
+    "id": "cmwvylw9w000rtjow6jgx0lqf",
+    "estoqueInsumoId": "cmqft3afq0005l50438s9zwuw",
+    "qtdFinal": 11.5,
+    "custoMedio": 18.8326,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:27.759Z"
+  },
+  {
+    "id": "cmwvylwam000vtjowgh88ygk1",
+    "estoqueInsumoId": "cmqft3afq0006l504fmjm8kw8",
+    "qtdFinal": 2.8,
+    "custoMedio": 18.4219,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:27.772Z"
+  },
+  {
+    "id": "cmwvylwck0015tjow07jc8ovq",
+    "estoqueInsumoId": "cmqft3afq0008l5048bhb2mxm",
+    "qtdFinal": 4.9,
+    "custoMedio": 50.4668,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:27.784Z"
+  },
+  {
+    "id": "cmwvylwdp001btjow01yh08ss",
+    "estoqueInsumoId": "cmqft3afq0009l50416l3orjd",
+    "qtdFinal": 5.01,
+    "custoMedio": 25.1476,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:27.796Z"
+  },
+  {
+    "id": "cmwvylwek001ftjow4h6qwt3c",
+    "estoqueInsumoId": "cmqft3afq000al504xf22tf3h",
+    "qtdFinal": 4,
+    "custoMedio": 26.9132,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:27.807Z"
+  },
+  {
+    "id": "cmwvylwfp001ltjowx79xb96n",
+    "estoqueInsumoId": "cmqft3afq000bl504o02pwwhd",
+    "qtdFinal": 1,
+    "custoMedio": 26.7009,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:27.820Z"
+  },
+  {
+    "id": "cmwvylwgh001ptjowk7arqjg1",
+    "estoqueInsumoId": "cmqft3afq000cl504i1j3y0vf",
+    "qtdFinal": 65.02,
+    "custoMedio": 18.3068,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:27.833Z"
+  },
+  {
+    "id": "cmwvylwhm001vtjowwf0hti6d",
+    "estoqueInsumoId": "cmqft3afq000dl5044yxbpp1f",
+    "qtdFinal": 2.8,
+    "custoMedio": null,
+    "custoOrigem": "PENDENTE",
+    "custoOrigemDetalhe": null,
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T08:46:14.478Z"
+  },
+  {
+    "id": "cmwvylwie001ztjow6lzndq4j",
+    "estoqueInsumoId": "cmqft3afq000el504eqv0a739",
+    "qtdFinal": 7,
+    "custoMedio": 8.5471,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:27.859Z"
+  },
+  {
+    "id": "cmwvylwjj0025tjow2iciafjo",
+    "estoqueInsumoId": "cmqft3afq000fl50457fo37up",
+    "qtdFinal": 12.65,
+    "custoMedio": 18.4771,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:27.873Z"
+  },
+  {
+    "id": "cmwvylwko002btjowma0tatq3",
+    "estoqueInsumoId": "cmqft3afq000gl504ds58t0x7",
+    "qtdFinal": 8.9,
+    "custoMedio": 11.5527,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:27.886Z"
+  },
+  {
+    "id": "cmwvylwli002ftjowwi81sf35",
+    "estoqueInsumoId": "cmqft3afq000il504g04chtam",
+    "qtdFinal": 1.29,
+    "custoMedio": 51.1089,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:27.899Z"
+  },
+  {
+    "id": "cmwvylwmn002ltjowluwi0t5k",
+    "estoqueInsumoId": "cmqft3afq000kl5041yft0fen",
+    "qtdFinal": 3.46,
+    "custoMedio": 14.0652,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:27.913Z"
+  },
+  {
+    "id": "cmwvylwok002vtjow4xox3j22",
+    "estoqueInsumoId": "cmqft3afq000nl50447wn66yi",
+    "qtdFinal": 14.11,
+    "custoMedio": 41.98,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:27.928Z"
+  },
+  {
+    "id": "cmwvylwqu0037tjow2a8i8n85",
+    "estoqueInsumoId": "cmqft3afq000pl5045o6njtmu",
+    "qtdFinal": 7.2,
+    "custoMedio": 9.8557,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:27.951Z"
+  },
+  {
+    "id": "cmwvylwrm003btjow518pa568",
+    "estoqueInsumoId": "cmqft3afq000ql5042b3oror9",
+    "qtdFinal": 2.68,
+    "custoMedio": null,
+    "custoOrigem": "PENDENTE",
+    "custoOrigemDetalhe": null,
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T08:46:14.487Z"
+  },
+  {
+    "id": "cmwvylwsd003ftjow1ycz6w82",
+    "estoqueInsumoId": "cmqft3afq000rl504u3grfvcj",
+    "qtdFinal": 43.69,
+    "custoMedio": 6.8198,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:27.974Z"
+  },
+  {
+    "id": "cmwvylwtw003ntjow6z71kkc8",
+    "estoqueInsumoId": "cmqft3afq000sl504rgldizs0",
+    "qtdFinal": 0,
+    "custoMedio": 39.8,
+    "custoOrigem": "PLANILHA",
+    "custoOrigemDetalhe": null,
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-25T10:07:05.589Z"
+  },
+  {
+    "id": "cmwvylwun003rtjowdyfmfo9g",
+    "estoqueInsumoId": "cmqft3afq000tl5045s1djrym",
+    "qtdFinal": 2.2,
+    "custoMedio": 48.6801,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:27.986Z"
+  },
+  {
+    "id": "cmwvylwvj003vtjowt7c7y2l0",
+    "estoqueInsumoId": "cmqft3afq000ul504qzprdmef",
+    "qtdFinal": 6.195,
+    "custoMedio": 22.4084,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:27.997Z"
+  },
+  {
+    "id": "cmwvylwx30043tjowgkiuzjqz",
+    "estoqueInsumoId": "cmqft3afq000vl504fdcdwlbh",
+    "qtdFinal": 57.17,
+    "custoMedio": 19.9929,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.008Z"
+  },
+  {
+    "id": "cmwvylwy70049tjowd5jhdmq8",
+    "estoqueInsumoId": "cmqft3afq000wl504gyezrcrg",
+    "qtdFinal": 151.02,
+    "custoMedio": 20.7218,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.020Z"
+  },
+  {
+    "id": "cmwvylx0i004ltjowmfwlb5r6",
+    "estoqueInsumoId": "cmqft3afq000xl504yc9pegr1",
+    "qtdFinal": 0.99,
+    "custoMedio": null,
+    "custoOrigem": "PENDENTE",
+    "custoOrigemDetalhe": null,
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T08:46:14.493Z"
+  },
+  {
+    "id": "cmwvylx19004ptjow9xe316g2",
+    "estoqueInsumoId": "cmqft3afq000yl504t0iecxz4",
+    "qtdFinal": 6.69,
+    "custoMedio": 39.3535,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.043Z"
+  },
+  {
+    "id": "cmwvylx2f004vtjowr4ha1k14",
+    "estoqueInsumoId": "cmqft3afq000zl504dihufxuo",
+    "qtdFinal": 5,
+    "custoMedio": 9.7742,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.055Z"
+  },
+  {
+    "id": "cmwvylx3k0051tjow1l9dtibk",
+    "estoqueInsumoId": "cmqft3afq0010l5043bgxelvn",
+    "qtdFinal": 0,
+    "custoMedio": 49.6958,
+    "custoOrigem": "PLANILHA",
+    "custoOrigemDetalhe": null,
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-25T10:07:05.936Z"
+  },
+  {
+    "id": "cmwvylx4b0055tjowvbpw2gqx",
+    "estoqueInsumoId": "cmqft3afq0012l504rrhp2wl0",
+    "qtdFinal": 1,
+    "custoMedio": 8.3379,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.066Z"
+  },
+  {
+    "id": "cmwvylx5h005btjowe8jtwwvd",
+    "estoqueInsumoId": "cmqft3afq0013l504o7qvkm6z",
+    "qtdFinal": 5.05,
+    "custoMedio": null,
+    "custoOrigem": "PENDENTE",
+    "custoOrigemDetalhe": null,
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T08:46:14.501Z"
+  },
+  {
+    "id": "cmwvylx68005ftjow9zsocev6",
+    "estoqueInsumoId": "cmqft3afq0014l5041k8m4nyj",
+    "qtdFinal": 6.06,
+    "custoMedio": null,
+    "custoOrigem": "PENDENTE",
+    "custoOrigemDetalhe": null,
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T08:46:14.509Z"
+  },
+  {
+    "id": "cmwvylx70005jtjowf8zazvze",
+    "estoqueInsumoId": "cmqft3afq0016l504f62j5c53",
+    "qtdFinal": 3.8,
+    "custoMedio": null,
+    "custoOrigem": "PENDENTE",
+    "custoOrigemDetalhe": null,
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T08:46:14.529Z"
+  },
+  {
+    "id": "cmwvylx7r005ntjowji4vrwsc",
+    "estoqueInsumoId": "cmqft3afq0017l504h47l3j2d",
+    "qtdFinal": 4.43,
+    "custoMedio": 8.6364,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.118Z"
+  },
+  {
+    "id": "cmwvylx8i005rtjowmq2d1pzc",
+    "estoqueInsumoId": "cmqft3afq0018l504sovrdwi5",
+    "qtdFinal": 4.95,
+    "custoMedio": 7.2601,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.132Z"
+  },
+  {
+    "id": "cmwvylx9o005xtjowqggq99gt",
+    "estoqueInsumoId": "cmqft3afq0019l5043b96y7ez",
+    "qtdFinal": 2.59,
+    "custoMedio": 49.6777,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.145Z"
+  },
+  {
+    "id": "cmwvylxae0061tjow3ojeg9xf",
+    "estoqueInsumoId": "cmqft3afq001al504tobbu39l",
+    "qtdFinal": 360,
+    "custoMedio": 2.5794,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.159Z"
+  },
+  {
+    "id": "cmwvylxf2006ptjow5vnp8vi6",
+    "estoqueInsumoId": "cmqft3afq001el504xu403pgs",
+    "qtdFinal": 0.26,
+    "custoMedio": 25,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.172Z"
+  },
+  {
+    "id": "cmwvylxfu006ttjow34vyaaz8",
+    "estoqueInsumoId": "cmqft3afq001fl504jp7ko57z",
+    "qtdFinal": 67.4,
+    "custoMedio": 19.0474,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.186Z"
+  },
+  {
+    "id": "cmwvylxi40075tjowr8h22pqu",
+    "estoqueInsumoId": "cmqft3afq001gl504zpb30vpf",
+    "qtdFinal": 6.72,
+    "custoMedio": 22.1005,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.199Z"
+  },
+  {
+    "id": "cmwvylxj9007btjowbrl5uu29",
+    "estoqueInsumoId": "cmqft3afq001hl504nkfmekgm",
+    "qtdFinal": 0.9408,
+    "custoMedio": 1.0982,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.213Z"
+  },
+  {
+    "id": "cmwvylxk1007ftjowg22vf8qr",
+    "estoqueInsumoId": "cmqft3afq001il504w6s3207g",
+    "qtdFinal": 0,
+    "custoMedio": 83.2832,
+    "custoOrigem": "PLANILHA",
+    "custoOrigemDetalhe": null,
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-25T10:07:06.529Z"
+  },
+  {
+    "id": "cmwvylxkw007jtjowk2bsk3gn",
+    "estoqueInsumoId": "cmqft3afq001jl504xgiu9b9i",
+    "qtdFinal": 37.75,
+    "custoMedio": 7.3144,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.226Z"
+  },
+  {
+    "id": "cmwvylxm0007ptjow7c0dyjvq",
+    "estoqueInsumoId": "cmqft3afq001kl504dcugwgdy",
+    "qtdFinal": 183.12,
+    "custoMedio": 11.0921,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.240Z"
+  },
+  {
+    "id": "cmwvylxn5007vtjowtto7f9ej",
+    "estoqueInsumoId": "cmqft3afq001ll5048rjfgier",
+    "qtdFinal": 87,
+    "custoMedio": 4.5104,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.253Z"
+  },
+  {
+    "id": "cmwvylwzd004ftjowmbzuny9c",
+    "estoqueInsumoId": "cmqft3afq001nl5043pccmrc1",
+    "qtdFinal": 0,
+    "custoMedio": 48.9507,
+    "custoOrigem": "PLANILHA",
+    "custoOrigemDetalhe": null,
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-25T10:07:06.737Z"
+  },
+  {
+    "id": "cmwvylxqz008ftjowok70s9dy",
+    "estoqueInsumoId": "cmqft3afr001ol504fgqks2p9",
+    "qtdFinal": 4.9,
+    "custoMedio": 11.8494,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.267Z"
+  },
+  {
+    "id": "cmwvylxrr008jtjowv6ic0rph",
+    "estoqueInsumoId": "cmqft3afr001pl5046dmn8vtp",
+    "qtdFinal": 0.402,
+    "custoMedio": 1.2,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.280Z"
+  },
+  {
+    "id": "cmwvylxsk008ntjowcg30yx6v",
+    "estoqueInsumoId": "cmqft3afr001rl504tkbfmpxs",
+    "qtdFinal": 12.6,
+    "custoMedio": 7.5471,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.294Z"
+  },
+  {
+    "id": "cmwvylxtp008ttjowjpjke6iv",
+    "estoqueInsumoId": "cmqft3afr001sl504k6feivlg",
+    "qtdFinal": 2.94,
+    "custoMedio": 24.0002,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.307Z"
+  },
+  {
+    "id": "cmwvylxuu008ztjow35xqv7sa",
+    "estoqueInsumoId": "cmqft3afr001tl504ez92yup5",
+    "qtdFinal": 32.2,
+    "custoMedio": 9.2239,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.321Z"
+  },
+  {
+    "id": "cmwvylxvz0095tjowvv1v3z4m",
+    "estoqueInsumoId": "cmqft3afr001ul504dg7cr6jm",
+    "qtdFinal": 53.795,
+    "custoMedio": 8.4956,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.335Z"
+  },
+  {
+    "id": "cmwvylxx4009btjowm5iej2iv",
+    "estoqueInsumoId": "cmqft3afr001vl5041x5iq2i5",
+    "qtdFinal": 2.46,
+    "custoMedio": 47.8381,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.348Z"
+  },
+  {
+    "id": "cmwvylxy9009htjowxvpqzk16",
+    "estoqueInsumoId": "cmqft3afr001wl5043i6yfl30",
+    "qtdFinal": 11.18,
+    "custoMedio": 19.094,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.362Z"
+  },
+  {
+    "id": "cmwvylxz2009ltjowa9m67oy9",
+    "estoqueInsumoId": "cmqft3afr001xl504r9aargw9",
+    "qtdFinal": 1.52,
+    "custoMedio": null,
+    "custoOrigem": "PENDENTE",
+    "custoOrigemDetalhe": null,
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T08:46:14.544Z"
+  },
+  {
+    "id": "cmwvylxzt009ptjowhx10ywms",
+    "estoqueInsumoId": "cmqft3afr001yl504qyrs0d7d",
+    "qtdFinal": 0.67,
+    "custoMedio": 13.239,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.389Z"
+  },
+  {
+    "id": "cmwvyly2500a1tjowgeo5l8fd",
+    "estoqueInsumoId": "cmqft3afr0021l504yvlkhwth",
+    "qtdFinal": 29.7,
+    "custoMedio": 24.7136,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.403Z"
+  },
+  {
+    "id": "cmwvyly3b00a7tjowglag3avk",
+    "estoqueInsumoId": "cmqft3afr0022l5040gmu4r84",
+    "qtdFinal": 18.595,
+    "custoMedio": null,
+    "custoOrigem": "PENDENTE",
+    "custoOrigemDetalhe": null,
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T08:46:14.559Z"
+  },
+  {
+    "id": "cmwvyly4200abtjowwqfxtron",
+    "estoqueInsumoId": "cmqft3afr0023l504ifna1unu",
+    "qtdFinal": 1.4,
+    "custoMedio": 49.0179,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.430Z"
+  },
+  {
+    "id": "cmwvyly5m00ajtjowbttbkt1w",
+    "estoqueInsumoId": "cmqft3afr0024l504bu9d7im8",
+    "qtdFinal": 90.1,
+    "custoMedio": 30.5814,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.443Z"
+  },
+  {
+    "id": "cmwvyly7w00avtjow6w6az62o",
+    "estoqueInsumoId": "cmqft3afr0026l504xkb4fdl8",
+    "qtdFinal": 24.22,
+    "custoMedio": 32.7177,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.470Z"
+  },
+  {
+    "id": "cmwvyly9100b1tjowx88bmpjz",
+    "estoqueInsumoId": "cmqft3afr0027l5042vrzfeub",
+    "qtdFinal": 24.13,
+    "custoMedio": 35.5399,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.484Z"
+  },
+  {
+    "id": "cmwvylya600b7tjowh0etw7iy",
+    "estoqueInsumoId": "cmqft3afr0028l504ndr6df4k",
+    "qtdFinal": 3.7,
+    "custoMedio": 9.3999,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.497Z"
+  },
+  {
+    "id": "cmwvylybb00bdtjow9943qxvr",
+    "estoqueInsumoId": "cmqft3afr0029l504sf7tk7f3",
+    "qtdFinal": 2.75,
+    "custoMedio": null,
+    "custoOrigem": "PENDENTE",
+    "custoOrigemDetalhe": null,
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T08:46:14.574Z"
+  },
+  {
+    "id": "cmwvylyc300bhtjow8ywp45y7",
+    "estoqueInsumoId": "cmqft3afr002al504ka2dj450",
+    "qtdFinal": 22.85,
+    "custoMedio": 1.557,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.524Z"
+  },
+  {
+    "id": "cmwvylydm00bptjowpujrmg3r",
+    "estoqueInsumoId": "cmqft3afr002bl50458a6bn9m",
+    "qtdFinal": 0.4,
+    "custoMedio": 73.6612,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.537Z"
+  },
+  {
+    "id": "cmwvylyf500bxtjow2pcjifxj",
+    "estoqueInsumoId": "cmqft3afr002dl504f6oi0s3h",
+    "qtdFinal": 1.14,
+    "custoMedio": 16.0615,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.551Z"
+  },
+  {
+    "id": "cmwvylyga00c3tjowoo12sqdj",
+    "estoqueInsumoId": "cmqft3afr002el5044bdhchsh",
+    "qtdFinal": 46.75,
+    "custoMedio": 10.2086,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.564Z"
+  },
+  {
+    "id": "cmwvylyhg00c9tjowlzsa3vkk",
+    "estoqueInsumoId": "cmqft3afr002fl504q3tbvoks",
+    "qtdFinal": 1.4,
+    "custoMedio": 13.6073,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.577Z"
+  },
+  {
+    "id": "cmwvylyi600cdtjowtmuxo3u4",
+    "estoqueInsumoId": "cmqft3afr002gl504klhksnhr",
+    "qtdFinal": 0,
+    "custoMedio": 20.9174,
+    "custoOrigem": "PLANILHA",
+    "custoOrigemDetalhe": null,
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-25T10:07:07.758Z"
+  },
+  {
+    "id": "cmwvylyiy00chtjowkw43h0vh",
+    "estoqueInsumoId": "cmqft3afr002hl504u0ophlj7",
+    "qtdFinal": 0,
+    "custoMedio": null,
+    "custoOrigem": "PENDENTE",
+    "custoOrigemDetalhe": null,
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-25T10:07:07.787Z"
+  },
+  {
+    "id": "cmwvylyjb00cjtjowv0p0s6p3",
+    "estoqueInsumoId": "cmqft3afr002il5044aazpcft",
+    "qtdFinal": 24.3,
+    "custoMedio": 2.077,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.590Z"
+  },
+  {
+    "id": "cmwvylyk500cntjow4t0lhhz6",
+    "estoqueInsumoId": "cmqft3afr001zl504qqtott49",
+    "qtdFinal": 0,
+    "custoMedio": 21.6348,
+    "custoOrigem": "PLANILHA",
+    "custoOrigemDetalhe": null,
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-25T10:07:07.829Z"
+  },
+  {
+    "id": "cmwvylykx00crtjowteazfwcy",
+    "estoqueInsumoId": "cmqft3afr002jl504yqlkhjlr",
+    "qtdFinal": 473,
+    "custoMedio": 1.3032,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.617Z"
+  },
+  {
+    "id": "cmwvylym600cxtjow5ssicu2w",
+    "estoqueInsumoId": "cmqft3afr002kl504wj6d1kjy",
+    "qtdFinal": 100,
+    "custoMedio": 1.523,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.630Z"
+  },
+  {
+    "id": "cmwvylynf00d3tjowo6b27ylk",
+    "estoqueInsumoId": "cmqft3afr002ll504dp4zd77a",
+    "qtdFinal": 50,
+    "custoMedio": 1.6606,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.644Z"
+  },
+  {
+    "id": "cmwvylyom00d9tjowzey82vg8",
+    "estoqueInsumoId": "cmqft3afr002ml504jhewe6bp",
+    "qtdFinal": 892,
+    "custoMedio": 2.162,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.658Z"
+  },
+  {
+    "id": "cmwvylyqi00dftjow7ix3yc66",
+    "estoqueInsumoId": "cmqft3afr002nl50434qx43nw",
+    "qtdFinal": 770,
+    "custoMedio": 2.8626,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.671Z"
+  },
+  {
+    "id": "cmwvylys300dltjowoq9dees1",
+    "estoqueInsumoId": "cmqft3afr002ol504zt6v6jxi",
+    "qtdFinal": 92,
+    "custoMedio": 3.0263,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.684Z"
+  },
+  {
+    "id": "cmwvylyt700drtjows6bx6vx4",
+    "estoqueInsumoId": "cmqft3afr002pl504v1io66kd",
+    "qtdFinal": 0,
+    "custoMedio": 0.195,
+    "custoOrigem": "PLANILHA",
+    "custoOrigemDetalhe": null,
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-25T10:07:08.155Z"
+  },
+  {
+    "id": "cmwvylyty00dvtjow21lh41mc",
+    "estoqueInsumoId": "cmqft3afr002ql504jzpgmpbq",
+    "qtdFinal": 1500,
+    "custoMedio": 0.1078,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.698Z"
+  },
+  {
+    "id": "cmwvylyup00dztjow989f31qb",
+    "estoqueInsumoId": "cmqft3afr002rl504qrre6qi0",
+    "qtdFinal": 2600,
+    "custoMedio": 0.1561,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.712Z"
+  },
+  {
+    "id": "cmwvylyvh00e3tjowvkkou9kd",
+    "estoqueInsumoId": "cmqft3afr002sl504uwsoggjc",
+    "qtdFinal": 22,
+    "custoMedio": 1.7035,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.725Z"
+  },
+  {
+    "id": "cmwvylyw700e7tjow44011h37",
+    "estoqueInsumoId": "cmqft3afr002tl504gzm8askm",
+    "qtdFinal": 18,
+    "custoMedio": 1.2656,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.739Z"
+  },
+  {
+    "id": "cmwvylyzm00eptjowni1tmn7q",
+    "estoqueInsumoId": "cmqft3afr002zl5040v66kyv8",
+    "qtdFinal": 57,
+    "custoMedio": 3.3306,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.766Z"
+  },
+  {
+    "id": "cmwvylz0q00evtjow2ztty86m",
+    "estoqueInsumoId": "cmqft3afr0030l504v7hoiqlz",
+    "qtdFinal": 56,
+    "custoMedio": 3.3334,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.780Z"
+  },
+  {
+    "id": "cmwvylz1w00f1tjoway7o48nj",
+    "estoqueInsumoId": "cmqft3afr0031l5042pufkk4r",
+    "qtdFinal": 43,
+    "custoMedio": 4.104,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.794Z"
+  },
+  {
+    "id": "cmwvylz4600fdtjowtircxle8",
+    "estoqueInsumoId": "cmqft3afr0033l5041lxarqpm",
+    "qtdFinal": 27,
+    "custoMedio": 6.2547,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.808Z"
+  },
+  {
+    "id": "cmwvylz5k00fjtjow349bu5yx",
+    "estoqueInsumoId": "cmqft3afr0034l504nxbppdhe",
+    "qtdFinal": 16,
+    "custoMedio": 6.2468,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.821Z"
+  },
+  {
+    "id": "cmwvylz6p00fptjowesj69s74",
+    "estoqueInsumoId": "cmqft3afr0035l504y1tgneih",
+    "qtdFinal": 138,
+    "custoMedio": 9.9722,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.834Z"
+  },
+  {
+    "id": "cmwvylz9000g1tjowlxzj5415",
+    "estoqueInsumoId": "cmqft3afr0037l504rfjd7u1u",
+    "qtdFinal": 8,
+    "custoMedio": 2.2909,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.861Z"
+  },
+  {
+    "id": "cmwvylzax00gbtjowqpp0j2x0",
+    "estoqueInsumoId": "cmqft3afr003bl50437a9r9mn",
+    "qtdFinal": 53,
+    "custoMedio": 8.1623,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.875Z"
+  },
+  {
+    "id": "cmwvylzc200ghtjow6pkzfdml",
+    "estoqueInsumoId": "cmqft3afr003fl50443hqf5xq",
+    "qtdFinal": 47,
+    "custoMedio": 8.0487,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.888Z"
+  },
+  {
+    "id": "cmwvylzd600gntjow4uyxhdnf",
+    "estoqueInsumoId": "cmunahtwp0001l8043gaq5x4q",
+    "qtdFinal": 21,
+    "custoMedio": 8.4194,
+    "custoOrigem": "PLANILHA",
+    "custoOrigemDetalhe": "OUTUBRO 2026 AG (restaurado)",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-27T04:30:58.262Z"
+  },
+  {
+    "id": "cmwvylzec00gttjowj16pvken",
+    "estoqueInsumoId": "cmqft3afr003gl5045jh83627",
+    "qtdFinal": 8,
+    "custoMedio": 3.371,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.902Z"
+  },
+  {
+    "id": "cmwvylzf300gxtjowxwdhz0n9",
+    "estoqueInsumoId": "cmqft3afr003il504ezu9ir9e",
+    "qtdFinal": 3,
+    "custoMedio": 3.0296,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.915Z"
+  },
+  {
+    "id": "cmwvylzfw00h1tjowqmc7kmju",
+    "estoqueInsumoId": "cmqft3afr003jl504m92m9mjw",
+    "qtdFinal": 6,
+    "custoMedio": 3.0288,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.929Z"
+  },
+  {
+    "id": "cmwvylzh000h7tjowgc8muao4",
+    "estoqueInsumoId": "cmqft3afr003kl504gb5fq4lf",
+    "qtdFinal": 0,
+    "custoMedio": null,
+    "custoOrigem": "PENDENTE",
+    "custoOrigemDetalhe": null,
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-25T10:07:09.012Z"
+  },
+  {
+    "id": "cmwvylzhr00hbtjow5p5q71fs",
+    "estoqueInsumoId": "cmqft3afs003ol504724t7iwr",
+    "qtdFinal": 0,
+    "custoMedio": null,
+    "custoOrigem": "PENDENTE",
+    "custoOrigemDetalhe": null,
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-25T10:07:09.039Z"
+  },
+  {
+    "id": "cmwvylzi500hdtjowyd5ohtoh",
+    "estoqueInsumoId": "cmqft3afs003pl504m6eiieod",
+    "qtdFinal": 0,
+    "custoMedio": null,
+    "custoOrigem": "PENDENTE",
+    "custoOrigemDetalhe": null,
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-25T10:07:09.053Z"
+  },
+  {
+    "id": "cmwvylzij00hftjow2vqembme",
+    "estoqueInsumoId": "cmqft3afs003ql504yxx264dh",
+    "qtdFinal": 18,
+    "custoMedio": 3.6649,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.942Z"
+  },
+  {
+    "id": "cmwvylzjo00hltjow5p985ktf",
+    "estoqueInsumoId": "cmqft3afs003tl504iuuwy3qo",
+    "qtdFinal": 15,
+    "custoMedio": 4.3845,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.955Z"
+  },
+  {
+    "id": "cmwvylzkf00hptjow8uxe6cdm",
+    "estoqueInsumoId": "cmqft3afs003ul5048jis2ijz",
+    "qtdFinal": 27,
+    "custoMedio": 4.2035,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.968Z"
+  },
+  {
+    "id": "cmwvylzlk00hvtjowwvju31qt",
+    "estoqueInsumoId": "cmqft3afs003vl504t7oitezu",
+    "qtdFinal": 0,
+    "custoMedio": null,
+    "custoOrigem": "PENDENTE",
+    "custoOrigemDetalhe": null,
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-25T10:07:09.177Z"
+  },
+  {
+    "id": "cmwvylzly00hxtjowznhmvc37",
+    "estoqueInsumoId": "cmqft3afs003wl504py4daaf0",
+    "qtdFinal": 16,
+    "custoMedio": 3.79,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.982Z"
+  },
+  {
+    "id": "cmwvylzn300i3tjowazjuflgu",
+    "estoqueInsumoId": "cmqft3afs003xl504z30fzvsw",
+    "qtdFinal": 26,
+    "custoMedio": 4.7482,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.995Z"
+  },
+  {
+    "id": "cmwvylzp100idtjowptrsd27n",
+    "estoqueInsumoId": "cmqft3afs003sl504u4fgmpfh",
+    "qtdFinal": 8,
+    "custoMedio": 3.4421,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:29.022Z"
+  },
+  {
+    "id": "cmwvylzps00ihtjow1cecfhbx",
+    "estoqueInsumoId": "cmqft3afs003yl504a4cy4udt",
+    "qtdFinal": 40,
+    "custoMedio": 3.5512,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:29.035Z"
+  },
+  {
+    "id": "cmwvylzqk00iltjow9ifbnxv9",
+    "estoqueInsumoId": "cmqft3afs003zl504p8h0m9q0",
+    "qtdFinal": 17,
+    "custoMedio": 3.0564,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:29.049Z"
+  },
+  {
+    "id": "cmwvylzrq00irtjowavfpbbx5",
+    "estoqueInsumoId": "cmqft3afs0040l5044hx0me6v",
+    "qtdFinal": 29,
+    "custoMedio": 3.7222,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:29.063Z"
+  },
+  {
+    "id": "cmwvylzsw00ixtjowycc2m1eg",
+    "estoqueInsumoId": "cmqft3afs0047l5042334p19s",
+    "qtdFinal": 35,
+    "custoMedio": 3.6338,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:29.076Z"
+  },
+  {
+    "id": "cmwvylzue00j5tjowwhwhsjeq",
+    "estoqueInsumoId": "cmqft3afs0042l50424yn8bi9",
+    "qtdFinal": 36,
+    "custoMedio": 8.619,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:29.090Z"
+  },
+  {
+    "id": "cmwvylzvm00jbtjowb2nyzk24",
+    "estoqueInsumoId": "cmqft3afs0043l5049smc5xo7",
+    "qtdFinal": 48,
+    "custoMedio": 8.5471,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:29.103Z"
+  },
+  {
+    "id": "cmwvylzws00jhtjowj44xuxfw",
+    "estoqueInsumoId": "cmqft3afs0044l50443h8xb7v",
+    "qtdFinal": 22,
+    "custoMedio": 3.0469,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:29.116Z"
+  },
+  {
+    "id": "cmwvylzxj00jltjowalxscqim",
+    "estoqueInsumoId": "cmqft3afs0045l504boykwyfx",
+    "qtdFinal": 52,
+    "custoMedio": 2.9203,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:29.129Z"
+  },
+  {
+    "id": "cmwvylzyp00jrtjowti58ar2i",
+    "estoqueInsumoId": "cmqft3afs0046l504tyxhr30k",
+    "qtdFinal": 0,
+    "custoMedio": null,
+    "custoOrigem": "PENDENTE",
+    "custoOrigemDetalhe": null,
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-25T10:07:09.691Z"
+  },
+  {
+    "id": "cmwvym00900jztjow4hk7ix3i",
+    "estoqueInsumoId": "cmqft3afs0048l504rxk9bo49",
+    "qtdFinal": 46,
+    "custoMedio": 7.4598,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:29.143Z"
+  },
+  {
+    "id": "cmwvym01d00k5tjowk5tiy238",
+    "estoqueInsumoId": "cmqft3afs0049l5049es1mqp1",
+    "qtdFinal": 38,
+    "custoMedio": 7.4109,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:29.157Z"
+  },
+  {
+    "id": "cmwvym02j00kbtjowy4yy0dby",
+    "estoqueInsumoId": "cmqft3afs004al504ng25wbnm",
+    "qtdFinal": 21,
+    "custoMedio": 6.1696,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:29.170Z"
+  },
+  {
+    "id": "cmwvym03a00kftjowga1uj5am",
+    "estoqueInsumoId": "cmqft3afs0041l504r096aei8",
+    "qtdFinal": 0,
+    "custoMedio": null,
+    "custoOrigem": "PENDENTE",
+    "custoOrigemDetalhe": null,
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-25T10:07:09.815Z"
+  },
+  {
+    "id": "cmwvyuy06000bjg08a11b6mrz",
+    "estoqueInsumoId": "cmqnxgpp70001js04tcphvpq0",
+    "qtdFinal": 111.6,
+    "custoMedio": 3.2267,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:05.825Z"
+  },
+  {
+    "id": "cmwvyuy0n000hjg08l29tzozp",
+    "estoqueInsumoId": "cmqnxgpp70002js04ipo911wd",
+    "qtdFinal": 4,
+    "custoMedio": 25,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:05.836Z"
+  },
+  {
+    "id": "cmwvyuy13000njg08m2z48ndw",
+    "estoqueInsumoId": "cmqnxgpp70003js04a9w9nkiu",
+    "qtdFinal": 1.41,
+    "custoMedio": 24.8208,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:05.848Z"
+  },
+  {
+    "id": "cmwvyuy1j000tjg0843o4idau",
+    "estoqueInsumoId": "cmqnxgpp70004js04lcz83qfh",
+    "qtdFinal": 0,
+    "custoMedio": null,
+    "custoOrigem": "PENDENTE",
+    "custoOrigemDetalhe": null,
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-25T10:14:07.063Z"
+  },
+  {
+    "id": "cmwvyuy1r000vjg08p9lvnzy4",
+    "estoqueInsumoId": "cmqnxgpp70005js04bq482fxr",
+    "qtdFinal": 11.5,
+    "custoMedio": 18.8326,
+    "custoOrigem": "PLANILHA",
+    "custoOrigemDetalhe": "OUTUBRO 2026 AG (restaurado)",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-27T04:30:56.958Z"
+  },
+  {
+    "id": "cmwvyuy24000zjg0874b1rl9r",
+    "estoqueInsumoId": "cmqnxgpp70006js04dss6s8z0",
+    "qtdFinal": 2.8,
+    "custoMedio": 18.4219,
+    "custoOrigem": "PLANILHA",
+    "custoOrigemDetalhe": "OUTUBRO 2026 AG (restaurado)",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-27T04:30:59.114Z"
+  },
+  {
+    "id": "cmwvyuy2g0013jg08o2envbww",
+    "estoqueInsumoId": "cmqnxgpp70007js04e0grruj0",
+    "qtdFinal": 2.9,
+    "custoMedio": 33.6275,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:05.860Z"
+  },
+  {
+    "id": "cmwvyuy2w0019jg08orpijvfg",
+    "estoqueInsumoId": "cmqnxgpp70008js049i29rjw1",
+    "qtdFinal": 4.9,
+    "custoMedio": 52.6964,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:05.870Z"
+  },
+  {
+    "id": "cmwvyuy3o001jjg08u8b9p9k5",
+    "estoqueInsumoId": "cmqnxgpp7000ajs046anjpika",
+    "qtdFinal": 4,
+    "custoMedio": 27,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:05.882Z"
+  },
+  {
+    "id": "cmwvyuy44001pjg08pcj01mdi",
+    "estoqueInsumoId": "cmqnxgpp7000bjs04cs36co9q",
+    "qtdFinal": 1,
+    "custoMedio": 26.7009,
+    "custoOrigem": "PLANILHA",
+    "custoOrigemDetalhe": "OUTUBRO 2026 AG (restaurado)",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-27T04:30:57.043Z"
+  },
+  {
+    "id": "cmwvyuy4i001tjg0847pg161r",
+    "estoqueInsumoId": "cmqnxgpp7000cjs041xugx0sn",
+    "qtdFinal": 65.02,
+    "custoMedio": 17.9,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:05.892Z"
+  },
+  {
+    "id": "cmwvyuy4y001zjg08uog2fkgq",
+    "estoqueInsumoId": "cmqnxgpp7000djs043lyw8znu",
+    "qtdFinal": 2.8,
+    "custoMedio": 2.1934,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:05.904Z"
+  },
+  {
+    "id": "cmwvyuy5g0025jg0879snpg4u",
+    "estoqueInsumoId": "cmqnxgpp7000ejs04yhmx2ic6",
+    "qtdFinal": 7,
+    "custoMedio": 8.5429,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:05.915Z"
+  },
+  {
+    "id": "cmwvyuy5w002bjg08woamtfq9",
+    "estoqueInsumoId": "cmqnxgpp7000fjs04pv4unvgl",
+    "qtdFinal": 12.65,
+    "custoMedio": 18.5,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:05.927Z"
+  },
+  {
+    "id": "cmwvyuy6q002ljg08mxkmjq4j",
+    "estoqueInsumoId": "cmqnxgpp8000ijs04uagp9b94",
+    "qtdFinal": 1.29,
+    "custoMedio": 40.95,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:05.937Z"
+  },
+  {
+    "id": "cmwvyuy7n002xjg08kv84v8aa",
+    "estoqueInsumoId": "cmqnxgpp8000mjs044l29m5cq",
+    "qtdFinal": 0.5,
+    "custoMedio": 34.5,
+    "custoOrigem": "PLANILHA",
+    "custoOrigemDetalhe": "OUTUBRO 2026 AG (restaurado)",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-27T04:30:58.150Z"
+  },
+  {
+    "id": "cmwvyuy7z0031jg08fvkyg1uw",
+    "estoqueInsumoId": "cmqnxgpp8000njs04lnp3r3fz",
+    "qtdFinal": 14.11,
+    "custoMedio": 42.78,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:05.947Z"
+  },
+  {
+    "id": "cmwvyuy8f0037jg08v3x2hwfd",
+    "estoqueInsumoId": "cmqnxgpp8000ojs04r84hl76k",
+    "qtdFinal": 6,
+    "custoMedio": 29.98,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:05.958Z"
+  },
+  {
+    "id": "cmwvyuy97003hjg08xh8ofvwy",
+    "estoqueInsumoId": "cmqnxgpp8000qjs04pa3pynuq",
+    "qtdFinal": 2.68,
+    "custoMedio": 11.1533,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:05.969Z"
+  },
+  {
+    "id": "cmwvyuy9n003njg08nuutria6",
+    "estoqueInsumoId": "cmqnxgpp8000rjs04osmtq7ml",
+    "qtdFinal": 43.69,
+    "custoMedio": 7.5412,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:05.979Z"
+  },
+  {
+    "id": "cmwvyuya7003vjg08faono7au",
+    "estoqueInsumoId": "cmqnxgpp8000sjs04l1wdid9o",
+    "qtdFinal": 0,
+    "custoMedio": 39.8,
+    "custoOrigem": "PLANILHA",
+    "custoOrigemDetalhe": null,
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-25T10:14:07.375Z"
+  },
+  {
+    "id": "cmwvyuyan0041jg08gio9860e",
+    "estoqueInsumoId": "cmqnxgpp8000tjs0413e7me4r",
+    "qtdFinal": 2.2,
+    "custoMedio": 48.6801,
+    "custoOrigem": "PLANILHA",
+    "custoOrigemDetalhe": "OUTUBRO 2026 AG (restaurado)",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-27T04:30:57.239Z"
+  },
+  {
+    "id": "cmwvyuyb00045jg08lk6ee02z",
+    "estoqueInsumoId": "cmqnxgpp8000ujs04evqgj7tk",
+    "qtdFinal": 6.195,
+    "custoMedio": 22.5,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:05.990Z"
+  },
+  {
+    "id": "cmwvyuybk004djg087rdulq0a",
+    "estoqueInsumoId": "cmqnxgpp8000vjs049ffzombg",
+    "qtdFinal": 57.17,
+    "custoMedio": 20.7725,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.001Z"
+  },
+  {
+    "id": "cmwvyuycx004vjg08jfhnlrug",
+    "estoqueInsumoId": "cmqnxgpp8000xjs04ejr596px",
+    "qtdFinal": 0.99,
+    "custoMedio": 37.4015,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.012Z"
+  },
+  {
+    "id": "cmwvyuyde0051jg08nbtvomqu",
+    "estoqueInsumoId": "cmqnxgpp8000yjs04b8zv84km",
+    "qtdFinal": 6.69,
+    "custoMedio": 39.6,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.022Z"
+  },
+  {
+    "id": "cmwvyuydu0057jg088q2pfvwy",
+    "estoqueInsumoId": "cmqnxgpp8000zjs04go9vbmjb",
+    "qtdFinal": 5,
+    "custoMedio": 12.1259,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.032Z"
+  },
+  {
+    "id": "cmwvyuyeb005djg08455b5cd3",
+    "estoqueInsumoId": "cmqnxgpp80010js04u564imtx",
+    "qtdFinal": 0,
+    "custoMedio": 49.6958,
+    "custoOrigem": "PLANILHA",
+    "custoOrigemDetalhe": null,
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-25T10:14:07.524Z"
+  },
+  {
+    "id": "cmwvyuyeo005hjg086eksfbja",
+    "estoqueInsumoId": "cmqnxgpp80012js04x7ttai12",
+    "qtdFinal": 1,
+    "custoMedio": 8.865,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.042Z"
+  },
+  {
+    "id": "cmwvyuyf5005njg08pwzmnr7t",
+    "estoqueInsumoId": "cmqnxgpp80013js049blkbrdu",
+    "qtdFinal": 5.05,
+    "custoMedio": 73.8792,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.053Z"
+  },
+  {
+    "id": "cmwvyuyfl005tjg08wrc5fjp1",
+    "estoqueInsumoId": "cmqnxgpp80014js04dd3qrxp1",
+    "qtdFinal": 6.06,
+    "custoMedio": 71.1089,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.063Z"
+  },
+  {
+    "id": "cmwvyuyg2005zjg08m76g91r8",
+    "estoqueInsumoId": "cmqnxgpp80016js046uy74mpj",
+    "qtdFinal": 3.8,
+    "custoMedio": 18.9,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.073Z"
+  },
+  {
+    "id": "cmwvyuygi0065jg087j7uf9h6",
+    "estoqueInsumoId": "cmqnxgpp80017js049yuia7fw",
+    "qtdFinal": 4.43,
+    "custoMedio": 8.6364,
+    "custoOrigem": "PLANILHA",
+    "custoOrigemDetalhe": "OUTUBRO 2026 AG (restaurado)",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-27T04:30:57.546Z"
+  },
+  {
+    "id": "cmwvyuygv0069jg08wedy9vyq",
+    "estoqueInsumoId": "cmqnxgpp80018js04xkyp9ssk",
+    "qtdFinal": 4.95,
+    "custoMedio": 7.4483,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.083Z"
+  },
+  {
+    "id": "cmwvyuyhn006jjg08h7cdkp3v",
+    "estoqueInsumoId": "cmqnxgpp8001ajs043app9ukn",
+    "qtdFinal": 360,
+    "custoMedio": 2.6257,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.093Z"
+  },
+  {
+    "id": "cmwvyuycf004pjg08g5xomxoq",
+    "estoqueInsumoId": "cmw4bvkmp0005w6vwty0ikqm7",
+    "qtdFinal": 13.13,
+    "custoMedio": 23.818,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.103Z"
+  },
+  {
+    "id": "cmwvyuyiy0071jg088ea1a1w4",
+    "estoqueInsumoId": "cmqnxgpp8001djs040g8zi8uu",
+    "qtdFinal": 278.74,
+    "custoMedio": 15.3988,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.114Z"
+  },
+  {
+    "id": "cmwvyuyje0077jg08fnc21g8g",
+    "estoqueInsumoId": "cmqnxgpp8001ejs04ci25ekef",
+    "qtdFinal": 0.26,
+    "custoMedio": 25,
+    "custoOrigem": "PLANILHA",
+    "custoOrigemDetalhe": "OUTUBRO 2026 AG (restaurado)",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-27T04:30:59.254Z"
+  },
+  {
+    "id": "cmwvyuyjq007bjg08etda9h8k",
+    "estoqueInsumoId": "cmqnxgpp8001fjs047emx7hd7",
+    "qtdFinal": 67.4,
+    "custoMedio": 18.8192,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.124Z"
+  },
+  {
+    "id": "cmwvylxgz006ztjows3rihlxn",
+    "estoqueInsumoId": "cmusvnk95002tju04i0bftwpp",
+    "qtdFinal": 10.29,
+    "custoMedio": 33.9002,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.134Z"
+  },
+  {
+    "id": "cmwvyuyl2007tjg08djhens5p",
+    "estoqueInsumoId": "cmqnxgpp8001hjs046qoagwe2",
+    "qtdFinal": 0.9408,
+    "custoMedio": 1.0982,
+    "custoOrigem": "PLANILHA",
+    "custoOrigemDetalhe": "OUTUBRO 2026 AG (restaurado)",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-27T04:30:59.340Z"
+  },
+  {
+    "id": "cmwvyuylf007xjg08w6jecusf",
+    "estoqueInsumoId": "cmqnxgpp8001ijs04hq75z11g",
+    "qtdFinal": 0,
+    "custoMedio": 83.2832,
+    "custoOrigem": "PLANILHA",
+    "custoOrigemDetalhe": null,
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-25T10:14:07.779Z"
+  },
+  {
+    "id": "cmwvyuymc0089jg08gcb1aqjn",
+    "estoqueInsumoId": "cmqnxgpp8001kjs04b1t8xppq",
+    "qtdFinal": 183.12,
+    "custoMedio": 11.3688,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.146Z"
+  },
+  {
+    "id": "cmwvyuymr008fjg08of3lgjqb",
+    "estoqueInsumoId": "cmqnxgpp8001ljs04scux8t5u",
+    "qtdFinal": 87,
+    "custoMedio": 4.2042,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.156Z"
+  },
+  {
+    "id": "cmwvyuynb008njg08l5wdn1g9",
+    "estoqueInsumoId": "cmqnxgpp8001mjs04pllu4091",
+    "qtdFinal": 37.4,
+    "custoMedio": 10.2399,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.169Z"
+  },
+  {
+    "id": "cmwvyuynr008tjg08asyit4h4",
+    "estoqueInsumoId": "cmqnxgpp8001njs04g2frvou6",
+    "qtdFinal": 0,
+    "custoMedio": 48.9507,
+    "custoOrigem": "PLANILHA",
+    "custoOrigemDetalhe": null,
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-25T10:14:07.863Z"
+  },
+  {
+    "id": "cmwvyuyoh008zjg085k6kkdm3",
+    "estoqueInsumoId": "cmqnxgpp8001ojs04lpgvo90g",
+    "qtdFinal": 4.9,
+    "custoMedio": 11.8494,
+    "custoOrigem": "PLANILHA",
+    "custoOrigemDetalhe": "OUTUBRO 2026 AG (restaurado)",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-27T04:30:57.575Z"
+  },
+  {
+    "id": "cmwvyuyow0093jg085un6nisw",
+    "estoqueInsumoId": "cmqnxgpp8001pjs04xnrkgfiz",
+    "qtdFinal": 0.402,
+    "custoMedio": 1.2,
+    "custoOrigem": "PLANILHA",
+    "custoOrigemDetalhe": null,
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-25T10:14:07.904Z"
+  },
+  {
+    "id": "cmwvyuyp80097jg08yhkcw9w4",
+    "estoqueInsumoId": "cmqnxgpp8001rjs047nym6y3h",
+    "qtdFinal": 12.6,
+    "custoMedio": 7.7667,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.181Z"
+  },
+  {
+    "id": "cmwvyuypr009djg08t3z2cw5z",
+    "estoqueInsumoId": "cmqnxgpp8001sjs043qn50eh4",
+    "qtdFinal": 2.94,
+    "custoMedio": 23.8608,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.191Z"
+  },
+  {
+    "id": "cmwvyuyq7009jjg08cmpqgi78",
+    "estoqueInsumoId": "cmqnxgpp8001tjs04f2ik6qdi",
+    "qtdFinal": 32.2,
+    "custoMedio": 9.3154,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.202Z"
+  },
+  {
+    "id": "cmwvyuyqn009pjg08uavawjqq",
+    "estoqueInsumoId": "cmqnxgpp8001ujs04xcojkhco",
+    "qtdFinal": 53.795,
+    "custoMedio": 20.6481,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.214Z"
+  },
+  {
+    "id": "cmwvyuyr3009vjg08yxdavvde",
+    "estoqueInsumoId": "cmqnxgpp8001vjs04z9dt4f7w",
+    "qtdFinal": 2.46,
+    "custoMedio": 53.98,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.224Z"
+  },
+  {
+    "id": "cmwvyuyrv00a5jg08dm2cxum4",
+    "estoqueInsumoId": "cmqnxgpp8001xjs04y6dsuovm",
+    "qtdFinal": 1.52,
+    "custoMedio": 27,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.234Z"
+  },
+  {
+    "id": "cmwvyuyss00ahjg08olf23zh5",
+    "estoqueInsumoId": "cmqnxgpp80020js047u6xtyl8",
+    "qtdFinal": 26.8,
+    "custoMedio": 16.4994,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.244Z"
+  },
+  {
+    "id": "cmwvyuyta00anjg084j4o1zh2",
+    "estoqueInsumoId": "cmqnxgpp80021js04s907xi89",
+    "qtdFinal": 29.7,
+    "custoMedio": 24.7889,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.254Z"
+  },
+  {
+    "id": "cmwvyuytr00atjg08zw8bluh3",
+    "estoqueInsumoId": "cmqnxgpp80022js04z9svmsnn",
+    "qtdFinal": 18.595,
+    "custoMedio": 41.3692,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.265Z"
+  },
+  {
+    "id": "cmwvyuyu700azjg088y67ynxr",
+    "estoqueInsumoId": "cmqnxgpp80023js04tsbn700c",
+    "qtdFinal": 1.4,
+    "custoMedio": 48.9439,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.278Z"
+  },
+  {
+    "id": "cmwvyuyus00b7jg08ss3gq5fe",
+    "estoqueInsumoId": "cmqnxgpp80024js0406bdtau2",
+    "qtdFinal": 90.1,
+    "custoMedio": 28.0936,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.290Z"
+  },
+  {
+    "id": "cmwvyuyvo00bjjg08s9hrt27m",
+    "estoqueInsumoId": "cmqnxgpp80026js04lwp45aqd",
+    "qtdFinal": 24.22,
+    "custoMedio": 33.2569,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.300Z"
+  },
+  {
+    "id": "cmwvyuyw400bpjg08r355eji5",
+    "estoqueInsumoId": "cmqnxgpp80027js04bbvireyp",
+    "qtdFinal": 24.13,
+    "custoMedio": 34,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.310Z"
+  },
+  {
+    "id": "cmwvyuywk00bvjg08e249r6sv",
+    "estoqueInsumoId": "cmqnxgpp80028js04pzmgupbn",
+    "qtdFinal": 3.7,
+    "custoMedio": 10.2137,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.320Z"
+  },
+  {
+    "id": "cmwvyuywz00c1jg08q92sh12c",
+    "estoqueInsumoId": "cmqnxgpp80029js04idxjz1tt",
+    "qtdFinal": 2.75,
+    "custoMedio": 20.3077,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.331Z"
+  },
+  {
+    "id": "cmwvyuyxf00c7jg08l49x0gbq",
+    "estoqueInsumoId": "cmqnxgpp8002ajs049shxi5tv",
+    "qtdFinal": 22.85,
+    "custoMedio": 1.59,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.341Z"
+  },
+  {
+    "id": "cmwvyuyyc00cjjg08v4r6mf47",
+    "estoqueInsumoId": "cmqnxgpp8002cjs04scypb3tv",
+    "qtdFinal": 35,
+    "custoMedio": 12.732,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.353Z"
+  },
+  {
+    "id": "cmwvyuyyt00cpjg08h4eaopz2",
+    "estoqueInsumoId": "cmqnxgpp8002djs04a96olmbq",
+    "qtdFinal": 1.14,
+    "custoMedio": 14.5,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.363Z"
+  },
+  {
+    "id": "cmwvyuyz900cvjg0854z91z1q",
+    "estoqueInsumoId": "cmqnxgpp8002ejs04k7t0mmv8",
+    "qtdFinal": 46.75,
+    "custoMedio": 14.1914,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.373Z"
+  },
+  {
+    "id": "cmwvyuz1c00d5jg08x79w3s3h",
+    "estoqueInsumoId": "cmqnxgpp8002gjs04gd7nopf5",
+    "qtdFinal": 0,
+    "custoMedio": 20.9174,
+    "custoOrigem": "PLANILHA",
+    "custoOrigemDetalhe": null,
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-25T10:14:08.352Z"
+  },
+  {
+    "id": "cmwvyuz3500dbjg085o5wurhe",
+    "estoqueInsumoId": "cmqnxgpp8002hjs04zwx69rrg",
+    "qtdFinal": 0,
+    "custoMedio": null,
+    "custoOrigem": "PENDENTE",
+    "custoOrigemDetalhe": null,
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-25T10:14:08.418Z"
+  },
+  {
+    "id": "cmwvyuz3e00ddjg08hqq6tp9m",
+    "estoqueInsumoId": "cmqnxgpp8002ijs04ap7ho5ak",
+    "qtdFinal": 24.3,
+    "custoMedio": 2.077,
+    "custoOrigem": "PLANILHA",
+    "custoOrigemDetalhe": "OUTUBRO 2026 AG (restaurado)",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-27T04:30:57.350Z"
+  },
+  {
+    "id": "cmwvyuz3q00dhjg080i5ihmkl",
+    "estoqueInsumoId": "cmqnxgpp8001zjs04bmh6dz04",
+    "qtdFinal": 0,
+    "custoMedio": 21.6348,
+    "custoOrigem": "PLANILHA",
+    "custoOrigemDetalhe": null,
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-25T10:14:08.439Z"
+  },
+  {
+    "id": "cmwvyuz4300dljg08bdl7i0um",
+    "estoqueInsumoId": "cmqnxgpp9002jjs047goosubn",
+    "qtdFinal": 473,
+    "custoMedio": 1.32,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.383Z"
+  },
+  {
+    "id": "cmwvyuz4z00dxjg08752kwulo",
+    "estoqueInsumoId": "cmqnxgpp9002ljs04h3pnfc64",
+    "qtdFinal": 50,
+    "custoMedio": 1.58,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.394Z"
+  },
+  {
+    "id": "cmwvyuz5f00e3jg08bx1bob0i",
+    "estoqueInsumoId": "cmqnxgpp9002mjs0461hzoll5",
+    "qtdFinal": 892,
+    "custoMedio": 2.16,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.406Z"
+  },
+  {
+    "id": "cmwvyuz5v00e9jg08zfp6osqv",
+    "estoqueInsumoId": "cmqnxgpp9002njs042ghfz4ac",
+    "qtdFinal": 770,
+    "custoMedio": 2.85,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.419Z"
+  },
+  {
+    "id": "cmwvyuz6b00efjg08m5uh41xt",
+    "estoqueInsumoId": "cmqnxgpp9002ojs04p8b9a37l",
+    "qtdFinal": 92,
+    "custoMedio": 3.044,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.429Z"
+  },
+  {
+    "id": "cmwvyuz6r00eljg08isem5dg8",
+    "estoqueInsumoId": "cmqnxgpp9002pjs040gu5c4lu",
+    "qtdFinal": 0,
+    "custoMedio": 0.195,
+    "custoOrigem": "PLANILHA",
+    "custoOrigemDetalhe": null,
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-25T10:14:08.547Z"
+  },
+  {
+    "id": "cmwvyuz7300epjg081cqkh7th",
+    "estoqueInsumoId": "cmqnxgpp9002qjs049vu7g9d8",
+    "qtdFinal": 1500,
+    "custoMedio": 0.1078,
+    "custoOrigem": "PLANILHA",
+    "custoOrigemDetalhe": "OUTUBRO 2026 AG (restaurado)",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-27T04:30:56.231Z"
+  },
+  {
+    "id": "cmwvyuz7s00exjg0868zly3hn",
+    "estoqueInsumoId": "cmqnxgpp9002sjs04kadm6c56",
+    "qtdFinal": 22,
+    "custoMedio": 1.7035,
+    "custoOrigem": "PLANILHA",
+    "custoOrigemDetalhe": "OUTUBRO 2026 AG (restaurado)",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-27T04:30:57.999Z"
+  },
+  {
+    "id": "cmwvyuz8500f1jg08hzsahwjf",
+    "estoqueInsumoId": "cmqnxgpp9002tjs04ezwka8dj",
+    "qtdFinal": 18,
+    "custoMedio": 1.5379,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.441Z"
+  },
+  {
+    "id": "cmwvyuz8m00f7jg08qh6q7ji3",
+    "estoqueInsumoId": "cmqnxgpp9002xjs04s96jkfmw",
+    "qtdFinal": 5,
+    "custoMedio": 5.9883,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.451Z"
+  },
+  {
+    "id": "cmwvyuz9400fdjg084rm08dxw",
+    "estoqueInsumoId": "cmqnxgpp9002yjs047fl2hsa6",
+    "qtdFinal": 13,
+    "custoMedio": 5.9889,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.462Z"
+  },
+  {
+    "id": "cmwvyuz9u00fjjg08rqwxqo61",
+    "estoqueInsumoId": "cmqnxgpp9002zjs04jujtykil",
+    "qtdFinal": 57,
+    "custoMedio": 3.44,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.473Z"
+  },
+  {
+    "id": "cmwvyuzar00fvjg08sw1npolf",
+    "estoqueInsumoId": "cmqnxgpp90031js046tlp53jw",
+    "qtdFinal": 43,
+    "custoMedio": 4.2489,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.486Z"
+  },
+  {
+    "id": "cmwvyuzb700g1jg08clm25lev",
+    "estoqueInsumoId": "cmqnxgpp90032js047nfzmn1m",
+    "qtdFinal": 27,
+    "custoMedio": 4.2489,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.499Z"
+  },
+  {
+    "id": "cmwvyuzbn00g7jg08wuewmf3k",
+    "estoqueInsumoId": "cmqnxgpp90033js04xzxq8j4n",
+    "qtdFinal": 27,
+    "custoMedio": 6.6178,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.511Z"
+  },
+  {
+    "id": "cmwvyuzck00gjjg08h95ht4hv",
+    "estoqueInsumoId": "cmqnxgpp90035js04gtz7i4sc",
+    "qtdFinal": 138,
+    "custoMedio": 10.3269,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.521Z"
+  },
+  {
+    "id": "cmwvyuzd100gpjg08o1v09t50",
+    "estoqueInsumoId": "cmqnxgpp90036js04y9nnm51y",
+    "qtdFinal": 185,
+    "custoMedio": 10.5314,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.531Z"
+  },
+  {
+    "id": "cmwvyuzdh00gvjg08utm7dvqa",
+    "estoqueInsumoId": "cmqnxgpp90037js0479wny58n",
+    "qtdFinal": 8,
+    "custoMedio": 2.2909,
+    "custoOrigem": "PLANILHA",
+    "custoOrigemDetalhe": "OUTUBRO 2026 AG (restaurado)",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-27T04:30:59.429Z"
+  },
+  {
+    "id": "cmwvyuzdt00gzjg08mydzth1n",
+    "estoqueInsumoId": "cmqnxgpp9003ajs04m0kozgfj",
+    "qtdFinal": 1,
+    "custoMedio": 3.045,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.542Z"
+  },
+  {
+    "id": "cmwvyuzeq00hbjg08f58fsm43",
+    "estoqueInsumoId": "cmqnxgpp9003fjs04gzy957wj",
+    "qtdFinal": 47,
+    "custoMedio": 8.559,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.554Z"
+  },
+  {
+    "id": "cmwvyuzfn00hnjg08on9rkm4y",
+    "estoqueInsumoId": "cmqnxgpp9003gjs04n1hyv21f",
+    "qtdFinal": 8,
+    "custoMedio": 3.371,
+    "custoOrigem": "PLANILHA",
+    "custoOrigemDetalhe": "OUTUBRO 2026 AG (restaurado)",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-27T04:30:59.459Z"
+  },
+  {
+    "id": "cmwvyuzfz00hrjg08zvig7ckn",
+    "estoqueInsumoId": "cmqnxgpp9003ijs04opyinh9s",
+    "qtdFinal": 3,
+    "custoMedio": 3.0296,
+    "custoOrigem": "PLANILHA",
+    "custoOrigemDetalhe": "OUTUBRO 2026 AG (restaurado)",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-27T04:30:58.346Z"
+  },
+  {
+    "id": "cmwvyuzgc00hvjg08470zintl",
+    "estoqueInsumoId": "cmqnxgpp9003jjs041xdd9o5z",
+    "qtdFinal": 6,
+    "custoMedio": 3.2067,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.564Z"
+  },
+  {
+    "id": "cmwvyuzgu00i1jg0823yjflys",
+    "estoqueInsumoId": "cmqnxgpp9003kjs04edpqu7ev",
+    "qtdFinal": 0,
+    "custoMedio": null,
+    "custoOrigem": "PENDENTE",
+    "custoOrigemDetalhe": null,
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-25T10:14:08.910Z"
+  },
+  {
+    "id": "cmwvyuzh300i3jg08774s87le",
+    "estoqueInsumoId": "cmqnxgpp9003ojs04rwnwembu",
+    "qtdFinal": 0,
+    "custoMedio": null,
+    "custoOrigem": "PENDENTE",
+    "custoOrigemDetalhe": null,
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-25T10:14:08.920Z"
+  },
+  {
+    "id": "cmwvyuzhd00i5jg08m24wugrz",
+    "estoqueInsumoId": "cmqnxgpp9003pjs042aiv1acx",
+    "qtdFinal": 0,
+    "custoMedio": null,
+    "custoOrigem": "PENDENTE",
+    "custoOrigemDetalhe": null,
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-25T10:14:08.930Z"
+  },
+  {
+    "id": "cmwvyuzhm00i7jg087f9sy56n",
+    "estoqueInsumoId": "cmqnxgpp9003qjs04kmwnmfhr",
+    "qtdFinal": 18,
+    "custoMedio": 3.7192,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.574Z"
+  },
+  {
+    "id": "cmwvyuzi300idjg080i7shx29",
+    "estoqueInsumoId": "cmqnxgpp9003tjs046rbgmun6",
+    "qtdFinal": 15,
+    "custoMedio": 4.3845,
+    "custoOrigem": "PLANILHA",
+    "custoOrigemDetalhe": "OUTUBRO 2026 AG (restaurado)",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-27T04:30:58.771Z"
+  },
+  {
+    "id": "cmwvyuzig00ihjg08xir0hs33",
+    "estoqueInsumoId": "cmqnxgpp9003ujs04gb765w63",
+    "qtdFinal": 27,
+    "custoMedio": 3.9919,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.586Z"
+  },
+  {
+    "id": "cmwvyuziw00injg08w2p3oki4",
+    "estoqueInsumoId": "cmqnxgpp9003vjs04q14c8csy",
+    "qtdFinal": 0,
+    "custoMedio": null,
+    "custoOrigem": "PENDENTE",
+    "custoOrigemDetalhe": null,
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-25T10:14:08.984Z"
+  },
+  {
+    "id": "cmwvyuzj500ipjg08h112kc51",
+    "estoqueInsumoId": "cmqnxgpp9003wjs04ndna50jm",
+    "qtdFinal": 16,
+    "custoMedio": 3.685,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.596Z"
+  },
+  {
+    "id": "cmwvyuzjl00ivjg08zkx29rkk",
+    "estoqueInsumoId": "cmqnxgpp9003xjs04h1jhikst",
+    "qtdFinal": 26,
+    "custoMedio": 4.7482,
+    "custoOrigem": "PLANILHA",
+    "custoOrigemDetalhe": "OUTUBRO 2026 AG (restaurado)",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-27T04:30:58.067Z"
+  },
+  {
+    "id": "cmwvyuzjx00izjg08kc7pl76f",
+    "estoqueInsumoId": "cmqnxgpp9003rjs04r2m1dvhx",
+    "qtdFinal": 21,
+    "custoMedio": 4.1017,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.609Z"
+  },
+  {
+    "id": "cmwvyuzkd00j5jg08jd2sex19",
+    "estoqueInsumoId": "cmqnxgpp9003sjs048snkbis8",
+    "qtdFinal": 8,
+    "custoMedio": 3.4421,
+    "custoOrigem": "PLANILHA",
+    "custoOrigemDetalhe": "OUTUBRO 2026 AG (restaurado)",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-27T04:30:59.518Z"
+  },
+  {
+    "id": "cmwvyuzkq00j9jg085vfpq9rx",
+    "estoqueInsumoId": "cmqnxgpp9003yjs04a9mcqf0y",
+    "qtdFinal": 40,
+    "custoMedio": 3.5512,
+    "custoOrigem": "PLANILHA",
+    "custoOrigemDetalhe": "OUTUBRO 2026 AG (restaurado)",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-27T04:30:56.791Z"
+  },
+  {
+    "id": "cmwvyuzlq00jjjg08rxfor8vj",
+    "estoqueInsumoId": "cmqnxgpp90040js04gs5eo56k",
+    "qtdFinal": 29,
+    "custoMedio": 3.7131,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.619Z"
+  },
+  {
+    "id": "cmwvyuzm700jpjg08bii5xh3d",
+    "estoqueInsumoId": "cmqnxgpp90047js04hkmhs360",
+    "qtdFinal": 35,
+    "custoMedio": 3.6621,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.629Z"
+  },
+  {
+    "id": "cmwvyuzn700k3jg0865gzdmoa",
+    "estoqueInsumoId": "cmqnxgpp90043js04qxixe6te",
+    "qtdFinal": 48,
+    "custoMedio": 8.729,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.639Z"
+  },
+  {
+    "id": "cmwvyuznn00k9jg08ojtwnb1h",
+    "estoqueInsumoId": "cmqnxgpp90044js041wlwfnbq",
+    "qtdFinal": 22,
+    "custoMedio": 3.0469,
+    "custoOrigem": "PLANILHA",
+    "custoOrigemDetalhe": "OUTUBRO 2026 AG (restaurado)",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-27T04:30:57.434Z"
+  },
+  {
+    "id": "cmwvyuzo000kdjg08u38bs54y",
+    "estoqueInsumoId": "cmqnxgpp90045js04tcyhsvz9",
+    "qtdFinal": 52,
+    "custoMedio": 2.2822,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.652Z"
+  },
+  {
+    "id": "cmwvyuzog00kjjg08kw9qhpnp",
+    "estoqueInsumoId": "cmqnxgpp90046js04ebi5top9",
+    "qtdFinal": 28,
+    "custoMedio": 3.8058,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.662Z"
+  },
+  {
+    "id": "cmwvyuzow00kpjg08b4rt9b8x",
+    "estoqueInsumoId": "cmqnxgpp90048js04wgcxoaim",
+    "qtdFinal": 46,
+    "custoMedio": 7.4689,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.672Z"
+  },
+  {
+    "id": "cmwvyuzpc00kvjg08f2wcuty3",
+    "estoqueInsumoId": "cmqnxgpp90049js045i2g3dqw",
+    "qtdFinal": 38,
+    "custoMedio": 7.4258,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.682Z"
+  },
+  {
+    "id": "cmwvyuzps00l1jg08pzxelaer",
+    "estoqueInsumoId": "cmqnxgpp9004ajs04bzcvv7kb",
+    "qtdFinal": 21,
+    "custoMedio": 6.1696,
+    "custoOrigem": "PLANILHA",
+    "custoOrigemDetalhe": "OUTUBRO 2026 AG (restaurado)",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-27T04:30:59.548Z"
+  },
+  {
+    "id": "cmwvylw5r0007tjow5xqnbwpm",
+    "estoqueInsumoId": "cmqft3afq0001l504tn1zdiax",
+    "qtdFinal": 111.6,
+    "custoMedio": 3.0637,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:29.183Z"
+  },
+  {
+    "id": "cmwvylxoo0083tjowjq4zsk9l",
+    "estoqueInsumoId": "cmqft3afq001ml504mgmht0jt",
+    "qtdFinal": 37.4,
+    "custoMedio": 10.2317,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:29.197Z"
+  },
+  {
+    "id": "cmwvylyee00bttjowfro2xho1",
+    "estoqueInsumoId": "cmqft3afr002cl504rd50jl20",
+    "qtdFinal": 35,
+    "custoMedio": null,
+    "custoOrigem": "PENDENTE",
+    "custoOrigemDetalhe": null,
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T08:46:14.589Z"
+  },
+  {
+    "id": "cmwvylz9s00g5tjowcx9jw206",
+    "estoqueInsumoId": "cmqft3afr003al504t2kwfbed",
+    "qtdFinal": 1,
+    "custoMedio": 2.9013,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:29.224Z"
+  },
+  {
+    "id": "cmwvyuxzl0005jg08ono55rek",
+    "estoqueInsumoId": "cmqnxgpp70000js04254ga5ye",
+    "qtdFinal": 5.86,
+    "custoMedio": 33.9545,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.694Z"
+  },
+  {
+    "id": "cmwvyuy3c001fjg08icmpxeyf",
+    "estoqueInsumoId": "cmqnxgpp70009js04z2dkpgtk",
+    "qtdFinal": 5.01,
+    "custoMedio": 25.1476,
+    "custoOrigem": "PLANILHA",
+    "custoOrigemDetalhe": "OUTUBRO 2026 AG (restaurado)",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-27T04:30:57.406Z"
+  },
+  {
+    "id": "cmwvyuy77002rjg088btpl4uv",
+    "estoqueInsumoId": "cmqnxgpp8000kjs04uqp2bxxk",
+    "qtdFinal": 3.46,
+    "custoMedio": 18.7938,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.704Z"
+  },
+  {
+    "id": "cmwvyuy8u003djg08p4clcw2k",
+    "estoqueInsumoId": "cmqnxgpp8000pjs04m7luxu8o",
+    "qtdFinal": 7.2,
+    "custoMedio": 9.8557,
+    "custoOrigem": "PLANILHA",
+    "custoOrigemDetalhe": "OUTUBRO 2026 AG (restaurado)",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-27T04:30:59.142Z"
+  },
+  {
+    "id": "cmwvyuyc0004jjg08tc47qigw",
+    "estoqueInsumoId": "cmqnxgpp8000wjs044f7766a7",
+    "qtdFinal": 151.02,
+    "custoMedio": 20.6308,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.714Z"
+  },
+  {
+    "id": "cmwvyuyhb006fjg084vo4fgq5",
+    "estoqueInsumoId": "cmqnxgpp80019js043jocqfea",
+    "qtdFinal": 2.59,
+    "custoMedio": 49.6777,
+    "custoOrigem": "PLANILHA",
+    "custoOrigemDetalhe": "OUTUBRO 2026 AG (restaurado)",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-27T04:30:56.510Z"
+  },
+  {
+    "id": "cmwvyuyii006vjg08kkac9od1",
+    "estoqueInsumoId": "cmqnxgpp8001cjs04drikhrow",
+    "qtdFinal": 11,
+    "custoMedio": 29.975,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.724Z"
+  },
+  {
+    "id": "cmwvyuylv0083jg088r4qsyom",
+    "estoqueInsumoId": "cmqnxgpp8001jjs04pff4uct3",
+    "qtdFinal": 37.75,
+    "custoMedio": 7.3103,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.736Z"
+  },
+  {
+    "id": "cmwvyuyrj00a1jg0809q7rhmr",
+    "estoqueInsumoId": "cmqnxgpp8001wjs04r2vrb68s",
+    "qtdFinal": 11.18,
+    "custoMedio": 19.094,
+    "custoOrigem": "PLANILHA",
+    "custoOrigemDetalhe": "OUTUBRO 2026 AG (restaurado)",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-27T04:30:56.734Z"
+  },
+  {
+    "id": "cmwvyuysc00abjg08z4iudd4u",
+    "estoqueInsumoId": "cmqnxgpp8001yjs04i8yiro08",
+    "qtdFinal": 0.67,
+    "custoMedio": 12.2129,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.747Z"
+  },
+  {
+    "id": "cmwvyuyv800bdjg08bjrmfsee",
+    "estoqueInsumoId": "cmqnxgpp80025js04s1jvqhnt",
+    "qtdFinal": 4.59,
+    "custoMedio": 39.6361,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.757Z"
+  },
+  {
+    "id": "cmwvyuyzp00d1jg08715xvk9t",
+    "estoqueInsumoId": "cmqnxgpp8002fjs04vwzl3qov",
+    "qtdFinal": 1.4,
+    "custoMedio": 13.6073,
+    "custoOrigem": "PLANILHA",
+    "custoOrigemDetalhe": "OUTUBRO 2026 AG (restaurado)",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-27T04:30:58.486Z"
+  },
+  {
+    "id": "cmwvyuz4j00drjg0827wvgsbg",
+    "estoqueInsumoId": "cmqnxgpp9002kjs04dx56nrbf",
+    "qtdFinal": 100,
+    "custoMedio": 1.53,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.767Z"
+  },
+  {
+    "id": "cmwvyuz7g00etjg08qi3599eo",
+    "estoqueInsumoId": "cmqnxgpp9002rjs0422xerdty",
+    "qtdFinal": 2600,
+    "custoMedio": 0.1561,
+    "custoOrigem": "PLANILHA",
+    "custoOrigemDetalhe": "OUTUBRO 2026 AG (restaurado)",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-27T04:30:56.116Z"
+  },
+  {
+    "id": "cmwvyuzc400gdjg08iqe27y54",
+    "estoqueInsumoId": "cmqnxgpp90034js04zapdv54n",
+    "qtdFinal": 16,
+    "custoMedio": 6.6174,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.777Z"
+  },
+  {
+    "id": "cmwvyuze900h5jg08bff0wltl",
+    "estoqueInsumoId": "cmqnxgpp9003bjs04gux6fe19",
+    "qtdFinal": 53,
+    "custoMedio": 8.559,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.787Z"
+  },
+  {
+    "id": "cmwvyuzl500jdjg08ahjagmcm",
+    "estoqueInsumoId": "cmqnxgpp9003zjs04i6l1svkt",
+    "qtdFinal": 17,
+    "custoMedio": 3.1025,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.798Z"
+  },
+  {
+    "id": "cmwvylxcr006dtjowhuoqg81y",
+    "estoqueInsumoId": "cmqft3afq001cl504bvthyy99",
+    "qtdFinal": 11,
+    "custoMedio": 29.1818,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:29.237Z"
+  },
+  {
+    "id": "cmwvylxdx006jtjowuxeugom2",
+    "estoqueInsumoId": "cmqft3afq001dl504jmnvim0v",
+    "qtdFinal": 278.74,
+    "custoMedio": 14.2601,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:29.252Z"
+  },
+  {
+    "id": "cmwvyuzmr00jxjg08lxrph0rh",
+    "estoqueInsumoId": "cmqnxgpp90042js04p5huzywe",
+    "qtdFinal": 36,
+    "custoMedio": 8.7161,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.810Z"
+  },
+  {
+    "id": "cmwvyuzaa00fpjg08ldde74oo",
+    "estoqueInsumoId": "cmqnxgpp90030js04bgmmmchi",
+    "qtdFinal": 56,
+    "custoMedio": 3.4396,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.823Z"
+  },
+  {
+    "id": "cmwvyuy6e002hjg08ee0z0olh",
+    "estoqueInsumoId": "cmqnxgpp8000gjs04xh0ys7p8",
+    "qtdFinal": 8.9,
+    "custoMedio": 11.5527,
+    "custoOrigem": "PLANILHA",
+    "custoOrigemDetalhe": "OUTUBRO 2026 AG (restaurado)",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-27T04:30:58.518Z"
+  },
+  {
+    "id": "cmwvyuyi3006pjg08xjowlt38",
+    "estoqueInsumoId": "cmqnxgpp8001bjs04an4l692k",
+    "qtdFinal": 24.5,
+    "custoMedio": 39.42,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.835Z"
+  },
+  {
+    "id": "cmwvyuykm007njg08z3ffl0pi",
+    "estoqueInsumoId": "cmqnxgpp8001gjs04otae0zly",
+    "qtdFinal": 6.72,
+    "custoMedio": 22.1,
+    "custoOrigem": "MEDIA_MES_LOJA",
+    "custoOrigemDetalhe": "Média 1 compra(s) Uberaba 2026-10",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T06:27:06.847Z"
+  },
+  {
+    "id": "cmwvyuyxz00cfjg08iij8pwad",
+    "estoqueInsumoId": "cmqnxgpp8002bjs04t7w2xwn0",
+    "qtdFinal": 0.4,
+    "custoMedio": 73.6612,
+    "custoOrigem": "PLANILHA",
+    "custoOrigemDetalhe": "OUTUBRO 2026 AG (restaurado)",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-27T04:30:59.370Z"
+  },
+  {
+    "id": "cmwyhhe37000btjwckofysfw7",
+    "estoqueInsumoId": "cmwyhhe2b0007tjwc8h9t0hwa",
+    "qtdFinal": 2.739,
+    "custoMedio": 80.1205,
+    "custoOrigem": "PLANILHA",
+    "custoOrigemDetalhe": "OUTUBRO 2026 AG (restaurado)",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-27T04:30:59.732Z"
+  },
+  {
+    "id": "cmwyhhe4h000htjwcmboconm2",
+    "estoqueInsumoId": "cmwyhhe3m000dtjwcgxps46a7",
+    "qtdFinal": 2,
+    "custoMedio": 2.5746,
+    "custoOrigem": "PLANILHA",
+    "custoOrigemDetalhe": "OUTUBRO 2026 AG (restaurado)",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-11-27T04:30:59.777Z"
+  },
+  {
+    "id": "cmwyhhe1i0005tjwck08wv88d",
+    "estoqueInsumoId": "cmqnxgpp80015js045uup8k8r",
+    "qtdFinal": 4.12,
+    "custoMedio": 56.1303,
+    "custoOrigem": "PLANILHA",
+    "custoOrigemDetalhe": "OUTUBRO 2026 AG (restaurado)",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-10T05:57:32.494Z"
+  },
+  {
+    "id": "cmwvyly6r00aptjowkbr42znf",
+    "estoqueInsumoId": "cmqft3afr0025l504pah4niv6",
+    "qtdFinal": 4.59,
+    "custoMedio": 40.8639,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.456Z"
+  },
+  {
+    "id": "cmwvylyyg00ejtjowvw0pojdp",
+    "estoqueInsumoId": "cmqft3afr002yl5044fgml67q",
+    "qtdFinal": 13,
+    "custoMedio": 5.9793,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.752Z"
+  },
+  {
+    "id": "cmwvylz7u00fvtjowyq8wzf1g",
+    "estoqueInsumoId": "cmqft3afr0036l504e3hjgva5",
+    "qtdFinal": 185,
+    "custoMedio": 9.9817,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:28.848Z"
+  },
+  {
+    "id": "cmwvylznv00i7tjowry1yy0qy",
+    "estoqueInsumoId": "cmqft3afs003rl504fqqtkqzd",
+    "qtdFinal": 21,
+    "custoMedio": 4.044,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:29.008Z"
+  },
+  {
+    "id": "cmwvylwns002rtjow0oveadmf",
+    "estoqueInsumoId": "cmqft3afq000ml504atpddfv3",
+    "qtdFinal": 0.5,
+    "custoMedio": 34.5,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:29.266Z"
+  },
+  {
+    "id": "cmwvylwpp0031tjowp5tsfi9o",
+    "estoqueInsumoId": "cmqft3afq000ol504sg721pw9",
+    "qtdFinal": 6,
+    "custoMedio": 29.7821,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:27.939Z"
+  },
+  {
+    "id": "cmwvylwbe000ztjowotw2cbqp",
+    "estoqueInsumoId": "cmqft3afq0007l504z1xc30hp",
+    "qtdFinal": 2.9,
+    "custoMedio": 34.1022,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:29.280Z"
+  },
+  {
+    "id": "cmwvylxbk0067tjow5u46l8f5",
+    "estoqueInsumoId": "cmqft3afq001bl504qab5b23i",
+    "qtdFinal": 24.5,
+    "custoMedio": 39.4205,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:29.293Z"
+  },
+  {
+    "id": "cmwvyly10009vtjowwjhjie2j",
+    "estoqueInsumoId": "cmqft3afr0020l504zc6li5gp",
+    "qtdFinal": 26.8,
+    "custoMedio": 16.4993,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:29.307Z"
+  },
+  {
+    "id": "cmwvylyxc00edtjowpr8znkya",
+    "estoqueInsumoId": "cmqft3afr002xl50419nwmcnv",
+    "qtdFinal": 5,
+    "custoMedio": 6.0694,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:29.320Z"
+  },
+  {
+    "id": "cmwvylz3100f7tjowwijrys8b",
+    "estoqueInsumoId": "cmqft3afr0032l504ev7jmbsi",
+    "qtdFinal": 27,
+    "custoMedio": 4.5017,
+    "custoOrigem": "HERDADO_LOJA",
+    "custoOrigemDetalhe": "Herdado Uberaba set/2026",
+    "origem": "IMPORTACAO",
+    "updatedAt": "2026-12-11T02:13:29.334Z"
+  }
+]

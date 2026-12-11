@@ -37,7 +37,13 @@ const csvArg = process.argv.find((a) => a.startsWith('--csv='))?.split('=')[1];
 function n(v: unknown): number {
   if (v == null || v === '') return NaN;
   if (typeof v === 'number') return v;
-  const s = String(v).trim().replace(/\./g, '').replace(',', '.');
+  let s = String(v).trim().replace(/\s/g, '');
+  // BR: 1.234,56 | EN/planilha: 33.881702 | inteiro: 4
+  if (s.includes(',') && s.includes('.')) {
+    s = s.replace(/\./g, '').replace(',', '.');
+  } else if (s.includes(',')) {
+    s = s.replace(',', '.');
+  }
   return Number(s);
 }
 
@@ -74,7 +80,7 @@ function parseCsv(text: string): Array<{
   }
   const rows = [];
   for (const line of lines.slice(1)) {
-    const cols = line.split(/[;,]/).map((c) => c.trim().replace(/^"|"$/g, ''));
+    const cols = splitCsvLine(line);
     const nome = cols[iNome] ?? '';
     if (!nome) continue;
     rows.push({
@@ -85,6 +91,33 @@ function parseCsv(text: string): Array<{
     });
   }
   return rows;
+}
+
+/** Split CSV line respecting quoted fields (e.g. "CHÁ LIMÃO 1,5"). */
+function splitCsvLine(line: string): string[] {
+  const cols: string[] = [];
+  let cur = '';
+  let inQuotes = false;
+  for (let i = 0; i < line.length; i++) {
+    const ch = line[i]!;
+    if (ch === '"') {
+      if (inQuotes && line[i + 1] === '"') {
+        cur += '"';
+        i++;
+      } else {
+        inQuotes = !inQuotes;
+      }
+      continue;
+    }
+    if ((ch === ',' || ch === ';') && !inQuotes) {
+      cols.push(cur.trim());
+      cur = '';
+      continue;
+    }
+    cur += ch;
+  }
+  cols.push(cur.trim());
+  return cols;
 }
 
 async function main() {

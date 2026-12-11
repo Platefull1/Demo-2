@@ -233,6 +233,24 @@ async function main() {
             },
           },
         },
+        transferenciaItem: {
+          select: {
+            id: true,
+            lado: {
+              select: {
+                tipo: true,
+                transferencia: {
+                  select: {
+                    id: true,
+                    numeroDocumento: true,
+                    lojaOrigem: true,
+                    lojaDestino: true,
+                  },
+                },
+              },
+            },
+          },
+        },
       },
       orderBy: [{ data: 'asc' }, { id: 'asc' }],
     }),
@@ -284,12 +302,20 @@ async function main() {
   function serializeLancamento(l: (typeof lancsComp)[number]) {
     const item = l.nfeItem;
     const nota = item?.nota;
+    const transf = l.transferenciaItem?.lado?.transferencia;
+    const cfop = item?.cfop ?? null;
+    const natureza = cfop ? naturezaPorCfop(cfop) : null;
+    const bonificacao = natureza === 'BONIFICACAO';
+    const numero =
+      nota?.numero != null
+        ? String(nota.numero)
+        : transf?.numeroDocumento ?? null;
     const compraAssinada =
       l.tipo === 'COMPRA_NFE' || l.tipo === 'COMPRA_MANUAL'
         ? quantidadeEValorDeCompra({
             quantidade: n(l.quantidade),
             valor: n(l.valorTotal),
-            cfop: l.tipo === 'COMPRA_NFE' ? item?.cfop : null,
+            cfop: l.tipo === 'COMPRA_NFE' ? cfop : null,
           })
         : null;
     return {
@@ -309,9 +335,21 @@ async function main() {
       lojaOrigem: l.lojaOrigem ?? null,
       lojaDestino: l.lojaDestino ?? null,
       observacao: l.observacao ?? null,
+      cfop,
+      numero,
+      bonificacao,
       compraAssinada,
-      naturezaCfop: item?.cfop ? naturezaPorCfop(item.cfop) : null,
-      cfopDevolucao: item?.cfop ? cfopDevolucao(item.cfop) : false,
+      naturezaCfop: natureza,
+      cfopDevolucao: cfop ? cfopDevolucao(cfop) : false,
+      transferencia: transf
+        ? {
+            id: transf.id,
+            numeroDocumento: transf.numeroDocumento,
+            lojaOrigem: transf.lojaOrigem,
+            lojaDestino: transf.lojaDestino,
+            ladoTipo: l.transferenciaItem?.lado?.tipo ?? null,
+          }
+        : null,
       nfeItem: item
         ? {
             id: item.id,
