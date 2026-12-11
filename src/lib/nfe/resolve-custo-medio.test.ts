@@ -22,7 +22,7 @@ describe('resolveCustoMedio', () => {
     assert.equal(r.nComprasUsadas, 2);
   });
 
-  it('loja sem compra → null + PENDENTE', () => {
+  it('loja sem compra e sem custo anterior → null + PENDENTE', () => {
     const r = resolveCustoMedio({
       storeSlug: 'uberaba',
       competencia: '2026-11',
@@ -31,6 +31,20 @@ describe('resolveCustoMedio', () => {
     assert.equal(r.custoMedio, null);
     assert.equal(r.custoOrigem, 'PENDENTE');
     assert.equal(r.motivoPendente, 'SEM_COMPRA_LOJA');
+  });
+
+  it('loja sem compra → herda custo da mesma loja (HERDADO_LOJA)', () => {
+    const r = resolveCustoMedio({
+      storeSlug: 'uberaba',
+      competencia: '2026-11',
+      comprasLoja: [],
+      custoAnteriorLoja: 4.4217,
+      competenciaAnterior: '2026-10',
+    });
+    assert.equal(r.custoOrigem, 'HERDADO_LOJA');
+    assert.equal(r.custoMedio, 4.4217);
+    assert.match(r.custoOrigemDetalhe || '', /Uberaba/);
+    assert.equal(r.motivoPendente, null);
   });
 
   it('compra de outra loja não entra (só recebe comprasLoja)', () => {
@@ -110,6 +124,53 @@ describe('resolveCustoMedio', () => {
     });
     assert.equal(r.custoMedio, null);
     assert.equal(r.custoOrigem, 'PENDENTE');
+    assert.equal(r.motivoPendente, 'FATOR_UNIDADE');
+  });
+
+  it('FD 10X1KG com qCom já em kg (20) e fator 1 NÃO é pendente', () => {
+    const r = resolveCustoMedio({
+      storeSlug: 'uberaba',
+      competencia: '2026-11',
+      comprasLoja: [
+        {
+          quantidade: 20,
+          valor: 75.96,
+          tipo: 'COMPRA_NFE',
+          nfe: {
+            descricao: 'ACUCAR REFINADO ALTO ALEGRE 10X1KG QTD. 2.00 FD',
+            fatorConversao: 1,
+            quantidadeNota: 20,
+            quantidadeConvertida: 20,
+            unidadeComercial: 'FD',
+            unidadeConvertida: 'KG',
+          },
+        },
+      ],
+    });
+    assert.equal(r.custoOrigem, 'COMPRA_LOJA');
+    assert.ok(r.custoMedio != null && Math.abs(r.custoMedio - 3.798) < 0.0001);
+  });
+
+  it('FD com fator 1 e qCom=nFardos (sem kg na nota) continua pendente', () => {
+    const r = resolveCustoMedio({
+      storeSlug: 'uberaba',
+      competencia: '2026-11',
+      comprasLoja: [
+        {
+          quantidade: 2,
+          valor: 75.96,
+          tipo: 'COMPRA_NFE',
+          nfe: {
+            descricao: 'ACUCAR REFINADO ALTO ALEGRE 10X1KG QTD. 2.00 FD',
+            fatorConversao: 1,
+            quantidadeNota: 2,
+            quantidadeConvertida: 2,
+            unidadeComercial: 'FD',
+            unidadeConvertida: 'FD',
+          },
+        },
+      ],
+    });
     assert.equal(r.motivoPendente, 'FATOR_UNIDADE');
   });
 

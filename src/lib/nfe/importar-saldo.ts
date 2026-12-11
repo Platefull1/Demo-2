@@ -357,6 +357,24 @@ export async function resolverCustosSaldo(params: {
     competencia: params.competencia,
     estoqueInsumoIds: ids,
   });
+  const compAntPreview = competenciaAnterior(params.competencia);
+  const saldosAntPreview = ids.length
+    ? await prisma.cmvSaldoEstoque.findMany({
+        where: {
+          userId: params.tenantUserId,
+          storeSlug: params.storeSlug,
+          competencia: compAntPreview,
+          estoqueInsumoId: { in: ids },
+        },
+        select: { estoqueInsumoId: true, custoMedio: true },
+      })
+    : [];
+  const custoAntPreview = new Map(
+    saldosAntPreview.map((s) => [
+      s.estoqueInsumoId,
+      s.custoMedio != null ? Number(s.custoMedio) : null,
+    ]),
+  );
 
   return params.itens.map((i) => {
     if (!(i.qtdFinal > 0)) {
@@ -385,6 +403,8 @@ export async function resolverCustosSaldo(params: {
       storeSlug: params.storeSlug,
       competencia: params.competencia,
       comprasLoja: comprasPorProduto.get(i.estoqueInsumoId) ?? [],
+      custoAnteriorLoja: custoAntPreview.get(i.estoqueInsumoId) ?? null,
+      competenciaAnterior: compAntPreview,
     });
     const next: PreviewSaldoItem = {
       ...i,
@@ -467,6 +487,22 @@ export async function preencherCustosPendentesFechamento(params: {
     competencia: params.competenciaSaldo,
     estoqueInsumoIds: ids,
   });
+  const compAnt = competenciaAnterior(params.competenciaSaldo);
+  const saldosAnteriores = await prisma.cmvSaldoEstoque.findMany({
+    where: {
+      userId: params.tenantUserId,
+      storeSlug: params.storeSlug,
+      competencia: compAnt,
+      estoqueInsumoId: { in: ids },
+    },
+    select: { estoqueInsumoId: true, custoMedio: true },
+  });
+  const custoAntPorProduto = new Map(
+    saldosAnteriores.map((s) => [
+      s.estoqueInsumoId,
+      s.custoMedio != null ? Number(s.custoMedio) : null,
+    ]),
+  );
 
   let updated = 0;
   const bloqueados: CustoForaDoPadrao[] = [];
@@ -480,6 +516,8 @@ export async function preencherCustosPendentesFechamento(params: {
       motivoManual: it.custoOrigemDetalhe,
       custoManual: it.custoMedio,
       comprasLoja: comprasPorProduto.get(it.estoqueInsumoId) ?? [],
+      custoAnteriorLoja: custoAntPorProduto.get(it.estoqueInsumoId) ?? null,
+      competenciaAnterior: compAnt,
     });
 
     let detalhe = resolved.custoOrigemDetalhe;

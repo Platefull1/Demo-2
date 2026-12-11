@@ -2219,6 +2219,8 @@ enum CmvCustoOrigem {
   MANUAL
   /// Média ponderada das compras da própria loja no mês (regra atual).
   COMPRA_LOJA
+  /// Sem compra no mês: custo do fechamento anterior da mesma loja.
+  HERDADO_LOJA
   /// Custo informado e travado com motivo explícito.
   MANUAL_TRAVADO
   PENDENTE

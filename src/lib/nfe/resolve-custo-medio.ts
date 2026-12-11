@@ -1,11 +1,11 @@
 /**
  * Regra única de custo médio do saldo CMV Real.
  *
- * custoMedio = Σ(valor compras loja/mês) / Σ(qtd convertida loja/mês)
- * Sem compra na loja → null + PENDENTE (nunca herda outra loja/mês/planilha).
- * Bonificação/troca/devolução fora da média.
- * Fator de unidade suspeito → PENDENTE (não mistura unidade errada na média).
- * MANUAL só prevalece se MANUAL_TRAVADO com motivo.
+ * 1) Com compras na loja no mês → média ponderada (COMPRA_LOJA).
+ * 2) Sem compra → preserva custo do fechamento anterior da MESMA loja (HERDADO_LOJA).
+ *    Sem custo anterior na mesma loja → PENDENTE.
+ * 3) MANUAL_TRAVADO com motivo prevalece.
+ * 4) Bonificação/troca fora; fator de unidade suspeito → PENDENTE (só quando há compra).
  */
 
 import { mediaPonderadaCompras } from './importar-saldo-custo-resolve';
@@ -17,7 +17,11 @@ import {
 import { ignorarNoCustoDoSaldo, quantidadeEValorDeCompra } from './bonificacao';
 
 /** Origens permitidas pela regra nova (gravação). */
-export type CustoOrigemRegra = 'COMPRA_LOJA' | 'MANUAL_TRAVADO' | 'PENDENTE';
+export type CustoOrigemRegra =
+  | 'COMPRA_LOJA'
+  | 'HERDADO_LOJA'
+  | 'MANUAL_TRAVADO'
+  | 'PENDENTE';
 
 export type MotivoPendenteCusto =
   | 'SEM_COMPRA_LOJA'
@@ -31,7 +35,6 @@ export type CompraParaCusto = {
   tipo: 'COMPRA_NFE' | 'COMPRA_MANUAL' | string;
   cfop?: string | null;
   alertas?: unknown;
-  /** Dados do item NF (só COMPRA_NFE). */
   nfe?: {
     descricao?: string | null;
     fatorConversao?: number | null;
@@ -46,11 +49,16 @@ export type CompraParaCusto = {
 export type ResolveCustoMedioInput = {
   storeSlug: string;
   competencia: string;
-  /** Se true e custoManual > 0, mantém MANUAL_TRAVADO. */
   manualTravado?: boolean;
   motivoManual?: string | null;
   custoManual?: number | null;
   comprasLoja: CompraParaCusto[];
+  /**
+   * Custo do saldo da mesma loja na competência anterior (fechamento anterior).
+   * Usado só quando não há compra válida no mês.
+   */
+  custoAnteriorLoja?: number | null;
+  competenciaAnterior?: string | null;
 };
 
 export type ResolveCustoMedioResult = {
@@ -58,13 +66,10 @@ export type ResolveCustoMedioResult = {
   custoOrigem: CustoOrigemRegra;
   custoOrigemDetalhe: string | null;
   motivoPendente: MotivoPendenteCusto | null;
-  /** Compras que entraram na média. */
   nComprasUsadas: number;
   qtdTotal: number;
   valorTotal: number;
-  /** Compras excluídas por fator de unidade. */
   nComprasFatorPendente: number;
-  /** Compras excluídas por bonificação/troca/devolução. */
   nComprasIgnoradasNatureza: number;
 };
 
@@ -89,14 +94,12 @@ function fmtCompetencia(comp: string): string {
   return `${label}/${y}`;
 }
 
-/** Pack size sugerido pela descrição (ex.: C 8 CX → 8). */
 export function extrairPackDaDescricao(descricao: string | null | undefined): number | null {
   const text = String(descricao || '');
   const multi = extrairMultipackDaDescricao(text);
   if (multi != null) return multi;
   const caixa = extrairCaixaComInternas(text);
   if (caixa) return caixa.n;
-  // "C 8 CX", "C8 CX CARTAO" (Stella etc.)
   const cCx = text.match(/\bC\s*(\d+)\s*CX\b/i);
   if (cCx) {
     const n = Number(cCx[1]);
@@ -105,10 +108,6 @@ export function extrairPackDaDescricao(descricao: string | null | undefined): nu
   return null;
 }
 
-/**
- * Compra NFe com fator ausente/suspeito — não entra na média.
- * COMPRA_MANUAL não passa por esta checagem.
- */
 export function compraTemFatorUnidadePendente(compra: CompraParaCusto): boolean {
   if (compra.tipo !== 'COMPRA_NFE') return false;
   const nfe = compra.nfe;
@@ -137,12 +136,31 @@ export function compraTemFatorUnidadePendente(compra: CompraParaCusto): boolean 
     .toUpperCase()
     .replace(/[^A-Z0-9]/g, '');
 
-  // Compra em fardo/caixa comercial com fator 1 → quase sempre falta converter
+  // FD/CX com fator 1: suspeito, EXCETO quando a qtd da nota já está na unidade base
+  // (ex.: "10X1KG QTD. 2.00 FD" com qCom=20 → 2 fardos × 10 kg, fator 1 correto).
   if ((und === 'CX' || und === 'CAIXA' || und === 'FD') && Math.abs(fator - 1) < 0.001) {
+    const desc = String(nfe.descricao || '');
+    const kgPack = desc.match(/(\d+)\s*X\s*1\s*KG/i);
+    const qtdFd = desc.match(/QTD\.?\s*([\d.,]+)\s*(?:FD|CX|CAIXA)\b/i);
+    const qNota =
+      nfe.quantidadeNota != null ? Number(nfe.quantidadeNota) : null;
+    if (kgPack && qtdFd && qNota != null && Number.isFinite(qNota)) {
+      const kgPorFardo = Number(kgPack[1]);
+      const nFardos = Number(String(qtdFd[1]).replace(',', '.'));
+      if (
+        Number.isFinite(kgPorFardo) &&
+        Number.isFinite(nFardos) &&
+        kgPorFardo > 0 &&
+        nFardos > 0 &&
+        Math.abs(qNota - kgPorFardo * nFardos) < 0.05 &&
+        Math.abs(qtdConv - qNota) < 0.05
+      ) {
+        return false;
+      }
+    }
     return true;
   }
 
-  // Multipack em UN (ex.: Stella "C 8 CX" com fator 1) — não aplica a KG já convertido
   const pack = extrairPackDaDescricao(nfe.descricao);
   const unidadeDiscreta =
     und === 'UN' ||
@@ -174,9 +192,47 @@ function isManualTravado(params: {
   return c != null && Number.isFinite(c) && c > 0;
 }
 
+function herdarCustoLoja(params: {
+  storeSlug: string;
+  competenciaAnterior?: string | null;
+  custoAnteriorLoja?: number | null;
+  motivoPendente: MotivoPendenteCusto;
+  detalhePend?: string | null;
+  nFator: number;
+  nIgnNatureza: number;
+}): ResolveCustoMedioResult {
+  const ant = params.custoAnteriorLoja;
+  if (ant != null && Number.isFinite(ant) && ant > 0) {
+    const compAnt = params.competenciaAnterior
+      ? fmtCompetencia(params.competenciaAnterior)
+      : 'mês anterior';
+    return {
+      custoMedio: ant,
+      custoOrigem: 'HERDADO_LOJA',
+      custoOrigemDetalhe: `Herdado ${storeLabel(params.storeSlug)} ${compAnt}`,
+      motivoPendente: null,
+      nComprasUsadas: 0,
+      qtdTotal: 0,
+      valorTotal: 0,
+      nComprasFatorPendente: params.nFator,
+      nComprasIgnoradasNatureza: params.nIgnNatureza,
+    };
+  }
+  return {
+    custoMedio: null,
+    custoOrigem: 'PENDENTE',
+    custoOrigemDetalhe: params.detalhePend ?? null,
+    motivoPendente: params.motivoPendente,
+    nComprasUsadas: 0,
+    qtdTotal: 0,
+    valorTotal: 0,
+    nComprasFatorPendente: params.nFator,
+    nComprasIgnoradasNatureza: params.nIgnNatureza,
+  };
+}
+
 /**
  * Resolve custo médio para um (loja, competência, produto).
- * Função pura — única fonte da verdade.
  */
 export function resolveCustoMedio(params: ResolveCustoMedioInput): ResolveCustoMedioResult {
   if (
@@ -202,23 +258,17 @@ export function resolveCustoMedio(params: ResolveCustoMedioInput): ResolveCustoM
   let nIgnNatureza = 0;
   let nFator = 0;
   const partes: Array<{ quantidade: number; valor: number }> = [];
+  const temCompraBruta = params.comprasLoja.length > 0;
 
   for (const c of params.comprasLoja) {
-    if (
-      ignorarNoCustoDoSaldo({
-        cfop: c.cfop,
-        alertas: c.alertas,
-      })
-    ) {
+    if (ignorarNoCustoDoSaldo({ cfop: c.cfop, alertas: c.alertas })) {
       nIgnNatureza += 1;
       continue;
     }
-
     if (compraTemFatorUnidadePendente(c)) {
       nFator += 1;
       continue;
     }
-
     const compra = quantidadeEValorDeCompra({
       quantidade: c.quantidade,
       valor: c.valor,
@@ -229,19 +279,27 @@ export function resolveCustoMedio(params: ResolveCustoMedioInput): ResolveCustoM
     partes.push({ quantidade: compra.quantidade, valor: compra.valor });
   }
 
+  // Sem compra na loja → herda custo da mesma loja (não zera)
+  if (!temCompraBruta || (partes.length === 0 && nFator === 0 && nIgnNatureza === 0)) {
+    return herdarCustoLoja({
+      storeSlug: params.storeSlug,
+      competenciaAnterior: params.competenciaAnterior,
+      custoAnteriorLoja: params.custoAnteriorLoja,
+      motivoPendente: 'SEM_COMPRA_LOJA',
+      nFator: 0,
+      nIgnNatureza: 0,
+    });
+  }
+
+  // Houve compra(s) mas todas inválidas (fator / só bonificação)
   if (partes.length === 0) {
     const motivo: MotivoPendenteCusto =
-      nFator > 0
-        ? 'FATOR_UNIDADE'
-        : nIgnNatureza > 0
-          ? 'BONIFICACAO_OU_TROCA_SOMENTE'
-          : 'SEM_COMPRA_LOJA';
+      nFator > 0 ? 'FATOR_UNIDADE' : 'BONIFICACAO_OU_TROCA_SOMENTE';
     const detalhe =
       motivo === 'FATOR_UNIDADE'
         ? `Fator de unidade pendente (${nFator} compra(s))`
-        : motivo === 'BONIFICACAO_OU_TROCA_SOMENTE'
-          ? 'Somente bonificação/troca/devolução no mês'
-          : null;
+        : 'Somente bonificação/troca/devolução no mês';
+    // Com compra problemática: PENDENTE (não herda — precisa revisão do fator)
     return {
       custoMedio: null,
       custoOrigem: 'PENDENTE',
@@ -257,20 +315,18 @@ export function resolveCustoMedio(params: ResolveCustoMedioInput): ResolveCustoM
 
   const media = mediaPonderadaCompras(partes);
   if (!media) {
-    return {
-      custoMedio: null,
-      custoOrigem: 'PENDENTE',
-      custoOrigemDetalhe: 'Média inválida das compras da loja',
+    return herdarCustoLoja({
+      storeSlug: params.storeSlug,
+      competenciaAnterior: params.competenciaAnterior,
+      custoAnteriorLoja: params.custoAnteriorLoja,
       motivoPendente: 'MEDIA_INVALIDA',
-      nComprasUsadas: partes.length,
-      qtdTotal: 0,
-      valorTotal: 0,
-      nComprasFatorPendente: nFator,
-      nComprasIgnoradasNatureza: nIgnNatureza,
-    };
+      detalhePend: 'Média inválida das compras da loja',
+      nFator,
+      nIgnNatureza,
+    });
   }
 
-  // Havia compras com fator suspeito misturadas: não calcula (evita média contaminada)
+  // Mistura de compras boas + fator suspeito → PENDENTE
   if (nFator > 0) {
     return {
       custoMedio: null,
@@ -298,7 +354,6 @@ export function resolveCustoMedio(params: ResolveCustoMedioInput): ResolveCustoM
   };
 }
 
-/** Origem antiga MANUAL sem trava explícita → pode sobrescrever. */
 export function origemManualTravada(
   custoOrigem: string | null | undefined,
   custoOrigemDetalhe?: string | null,
@@ -307,4 +362,9 @@ export function origemManualTravada(
     return Boolean(String(custoOrigemDetalhe || '').trim());
   }
   return false;
+}
+
+/** HERDADO_LOJA e MANUAL_TRAVADO não são “divergência” vs média de compras. */
+export function origemExigeMediaCompras(custoOrigem: string | null | undefined): boolean {
+  return custoOrigem === 'COMPRA_LOJA' || custoOrigem === 'MEDIA_MES_LOJA';
 }

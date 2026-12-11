@@ -52,6 +52,7 @@ export type CustoOrigemSaldo =
   | 'CMV_TEORICO'
   | 'MANUAL'
   | 'COMPRA_LOJA'
+  | 'HERDADO_LOJA'
   | 'MANUAL_TRAVADO'
   | 'PENDENTE';
 

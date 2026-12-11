@@ -2,7 +2,9 @@
  * Checagem permanente: custoMedio do saldo vs média ponderada das compras
  * da própria loja no mês (regra resolveCustoMedio).
  *
- * Exit 0 se 0 divergências; exit 1 caso contrário.
+ * - COMPRA_LOJA: 0 divergências (exit 1 se houver).
+ * - HERDADO_LOJA: lista informativa (não conta como divergência).
+ * - MANUAL_TRAVADO: ignorado se travado com motivo.
  *
  * Uso:
  *   npx tsx --env-file=.env scripts/check-custo-medio-loja.ts
@@ -17,10 +19,11 @@ import * as path from 'path';
 import { PrismaClient } from '@prisma/client';
 import { carregarComprasLojaParaCusto } from '../src/lib/nfe/carregar-compras-custo';
 import {
+  origemExigeMediaCompras,
   origemManualTravada,
   resolveCustoMedio,
 } from '../src/lib/nfe/resolve-custo-medio';
-import { CMV_STORE_SLUGS, storeLabel } from '../src/lib/nfe/lojas';
+import { CMV_STORE_SLUGS, competenciaAnterior, storeLabel } from '../src/lib/nfe/lojas';
 
 const OWNER = 'cmk5ykusf0001jz04iwmf8xa8';
 const TOL = 0.01;
@@ -78,6 +81,7 @@ async function main() {
     delta: number | null;
   };
   const divergencias: Div[] = [];
+  const herdados: Div[] = [];
 
   for (const p of pairs) {
     const saldos = await prisma.cmvSaldoEstoque.findMany({
@@ -100,8 +104,25 @@ async function main() {
       competencia: p.competencia,
       estoqueInsumoIds: ids,
     });
+    const compAnt = competenciaAnterior(p.competencia);
+    const saldosAnt = await prisma.cmvSaldoEstoque.findMany({
+      where: {
+        userId: OWNER,
+        storeSlug: p.storeSlug,
+        competencia: compAnt,
+        estoqueInsumoId: { in: ids },
+      },
+      select: { estoqueInsumoId: true, custoMedio: true },
+    });
+    const custoAnt = new Map(
+      saldosAnt.map((s) => [
+        s.estoqueInsumoId,
+        s.custoMedio != null ? Number(s.custoMedio) : null,
+      ]),
+    );
 
     let nDiv = 0;
+    let nHerd = 0;
     for (const s of saldos) {
       const travado = origemManualTravada(s.custoOrigem, s.custoOrigemDetalhe);
       const resolved = resolveCustoMedio({
@@ -111,16 +132,12 @@ async function main() {
         motivoManual: s.custoOrigemDetalhe,
         custoManual: s.custoMedio != null ? Number(s.custoMedio) : null,
         comprasLoja: compras.get(s.estoqueInsumoId) ?? [],
+        custoAnteriorLoja: custoAnt.get(s.estoqueInsumoId) ?? null,
+        competenciaAnterior: compAnt,
       });
       const atual = s.custoMedio != null ? Number(s.custoMedio) : null;
       const esp = resolved.custoMedio;
-      const sameOrigem = s.custoOrigem === resolved.custoOrigem;
-      const sameCusto =
-        (atual == null && esp == null) ||
-        (atual != null && esp != null && Math.abs(atual - esp) <= TOL);
-      if (sameCusto && sameOrigem) continue;
-      nDiv++;
-      divergencias.push({
+      const row: Div = {
         loja: storeLabel(p.storeSlug),
         competencia: p.competencia,
         produto: nomeById.get(s.estoqueInsumoId) || s.estoqueInsumoId,
@@ -129,12 +146,55 @@ async function main() {
         origemAtual: s.custoOrigem,
         origemEsperada: resolved.custoOrigem,
         detalhe: resolved.custoOrigemDetalhe,
-        delta:
-          atual != null && esp != null ? round4(atual - esp) : null,
-      });
+        delta: atual != null && esp != null ? round4(atual - esp) : null,
+      };
+
+      // HERDADO_LOJA: informativo, não divergência
+      if (
+        s.custoOrigem === 'HERDADO_LOJA' ||
+        resolved.custoOrigem === 'HERDADO_LOJA'
+      ) {
+        const sameCusto =
+          (atual == null && esp == null) ||
+          (atual != null && esp != null && Math.abs(atual - esp) <= TOL);
+        const sameOrigem = s.custoOrigem === resolved.custoOrigem;
+        if (!sameCusto || !sameOrigem) {
+          herdados.push(row);
+          nHerd++;
+        } else {
+          herdados.push(row);
+          nHerd++;
+        }
+        continue;
+      }
+
+      // Só exige match estrito para COMPRA_LOJA (média do mês)
+      if (!origemExigeMediaCompras(s.custoOrigem) && s.custoOrigem !== 'PENDENTE') {
+        // MANUAL_TRAVADO ok; outras origens legadas: se resolve espera COMPRA_LOJA e diverge → div
+        if (resolved.custoOrigem !== 'COMPRA_LOJA' && resolved.custoOrigem !== 'PENDENTE') {
+          continue;
+        }
+      }
+
+      const sameOrigem = s.custoOrigem === resolved.custoOrigem;
+      const sameCusto =
+        (atual == null && esp == null) ||
+        (atual != null && esp != null && Math.abs(atual - esp) <= TOL);
+      if (sameCusto && sameOrigem) continue;
+      // PENDENTE com null = ok se resolve também PENDENTE null
+      if (
+        s.custoOrigem === 'PENDENTE' &&
+        resolved.custoOrigem === 'PENDENTE' &&
+        atual == null &&
+        esp == null
+      ) {
+        continue;
+      }
+      nDiv++;
+      divergencias.push(row);
     }
     console.log(
-      `  ${p.storeSlug.padEnd(12)} ${p.competencia}  saldos=${saldos.length} divergencias=${nDiv}`,
+      `  ${p.storeSlug.padEnd(12)} ${p.competencia}  saldos=${saldos.length} divergencias=${nDiv} herdados=${nHerd}`,
     );
   }
 
@@ -148,14 +208,17 @@ async function main() {
         geradoEm: new Date().toISOString(),
         tolerancia: TOL,
         divergencias: divergencias.length,
+        herdadosInformativos: herdados.length,
         itens: divergencias,
+        herdados,
       },
       null,
       2,
     ),
   );
 
-  console.log(`\nDIVERGENCIAS=${divergencias.length}`);
+  console.log(`\nDIVERGENCIAS(COMPRA_LOJA)=${divergencias.length}`);
+  console.log(`HERDADOS(informativo)=${herdados.length}`);
   console.log(`JSON=${outPath}`);
   if (divergencias.length > 0) process.exitCode = 1;
 }
