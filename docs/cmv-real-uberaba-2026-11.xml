@@ -1,0 +1,973 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<levantamentoCmvReal loja="uberaba" lojaLabel="Uberaba" competencia="2026-11" geradoEm="2026-12-11T08:56:15.753Z" totalItens="147">
+  <item id="cmqnxgpp70000js04254ga5ye" nome="ABACAXI" secao="MATERIA_PRIMA" unidade="KG" ordem="1" estoqueInicial="5.86" custoMedioInicial="33.9545" estoqueFinal="2.135" custoMedioFinal="33.7708" valorMedio="33.8183" comprasQtd="16.8" comprasValor="567.35" qtdCompras="4">
+    <compras total="4">
+      <compra idLancamento="cmxdbtjrd00gtic072w4xi4tq" tipo="COMPRA_NFE" data="2026-11-04" quantidade="4.8" valor="174.04" custoUnitario="36.2583" cfop="5102" nfeNumero="1771905" nfeChave="41261116624530000140550020017719051263621818" emitente="BOCCHI COMERCIO DE SECOS E MOLHADOS LTDA" emitenteCnpj="16624530000140" descricaoNf="ABACAXI DIVINA MESA RODELAS 6X400G QTD. 2.00 CX" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdc10tk00hric08tpithrpl" tipo="COMPRA_NFE" data="2026-11-06" quantidade="4.8" valor="165.91" custoUnitario="34.5646" cfop="5102" nfeNumero="1773915" nfeChave="41261116624530000140550020017739151111214212" emitente="BOCCHI COMERCIO DE SECOS E MOLHADOS LTDA" emitenteCnpj="16624530000140" descricaoNf="ABACAXI DIVINA MESA RODELAS 6X400G QTD. 2.00 CX" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdefy7l01pfic07lh0ri2fz" tipo="COMPRA_NFE" data="2026-11-13" quantidade="4.8" valor="149.39" custoUnitario="31.1229" cfop="5102" nfeNumero="1777576" nfeChave="41261116624530000140550020017775761692361963" emitente="BOCCHI COMERCIO DE SECOS E MOLHADOS LTDA" emitenteCnpj="16624530000140" descricaoNf="ABACAXI DIVINA MESA RODELAS 6X400G QTD. 2.00 CX" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddsxp300y9ic07fgsu5q6m" tipo="COMPRA_NFE" data="2026-11-24" quantidade="2.4" valor="78.01" custoUnitario="32.5042" cfop="5102" nfeNumero="1781579" nfeChave="41261116624530000140550020017815791231781220" emitente="BOCCHI COMERCIO DE SECOS E MOLHADOS LTDA" emitenteCnpj="16624530000140" descricaoNf="ABACAXI DIVINA MESA RODELAS 6X400G QTD. 1.00 CX" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp70001js04tcphvpq0" nome="AÇÚCAR" secao="MATERIA_PRIMA" unidade="KG" ordem="2" estoqueInicial="111.6" custoMedioInicial="3.2267" estoqueFinal="117" custoMedioFinal="3.2888" valorMedio="3.2575" comprasQtd="110" comprasValor="361.77" qtdCompras="5">
+    <compras total="5">
+      <compra idLancamento="cmxdbtjro00gvic07vzztgq02" tipo="COMPRA_NFE" data="2026-11-04" quantidade="20" valor="75.96" custoUnitario="3.798" cfop="5102" nfeNumero="1771905" nfeChave="41261116624530000140550020017719051263621818" emitente="BOCCHI COMERCIO DE SECOS E MOLHADOS LTDA" emitenteCnpj="16624530000140" descricaoNf="ACUCAR REFINADO ALTO ALEGRE 10X1KG QTD. 2.00 FD" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdbz0sk00gvic08zmg40eam" tipo="COMPRA_NFE" data="2026-11-09" quantidade="15" valor="46.5" custoUnitario="3.1" cfop="5102" nfeNumero="112991" nfeChave="41261115508580000108550020001129911196842328" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="ACUCAR PCT 5KG - 1 CX COM 3" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdejg0m01r7ic07nr0addmq" tipo="COMPRA_NFE" data="2026-11-16" quantidade="15" valor="47.97" custoUnitario="3.198" cfop="5102" nfeNumero="113658" nfeChave="41261115508580000108550020001136581197777329" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="ACUCAR PCT 5KG - 1 CX COM 3" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde0wnl01f1ic071mqpvsx2" tipo="COMPRA_NFE" data="2026-11-23" quantidade="30" valor="95.4" custoUnitario="3.18" cfop="5102" nfeNumero="114260" nfeChave="41261115508580000108550020001142601198600326" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="ACUCAR PCT 5KG - 1 CX COM 6" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddqph101npie07wdndjxzz" tipo="COMPRA_NFE" data="2026-11-30" quantidade="30" valor="95.94" custoUnitario="3.198" cfop="5102" nfeNumero="114887" nfeChave="41261115508580000108550020001148871199456322" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="ACUCAR PCT 5KG - 1 CX COM 6" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp70002js04ipo911wd" nome="ALHO MOÍDO" secao="MATERIA_PRIMA" unidade="KG" ordem="3" estoqueInicial="4" custoMedioInicial="25" estoqueFinal="4.7" custoMedioFinal="25" valorMedio="25" comprasQtd="1" comprasValor="25" qtdCompras="1">
+    <compras total="1">
+      <compra idLancamento="cmxde5lrb001hjj08jdbcxz9h" tipo="COMPRA_NFE" data="2026-11-30" quantidade="1" valor="25" custoUnitario="25" cfop="5102" nfeNumero="9205985" nfeChave="41261178393592000146558950092059851973176181" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="ALHO MOIDO" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp70003js04a9w9nkiu" nome="ALHO CROCANTE" secao="MATERIA_PRIMA" unidade="KG" ordem="4" estoqueInicial="1.41" custoMedioInicial="24.8208" estoqueFinal="5.85" custoMedioFinal="25.4" valorMedio="25.3029" comprasQtd="7" comprasValor="177.8" qtdCompras="4">
+    <compras total="4">
+      <compra idLancamento="cmxde9dq2009ljj08r4ujucim" tipo="COMPRA_NFE" data="2026-11-19" quantidade="2" valor="50.8" custoUnitario="25.4" cfop="" nfeNumero="776" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="ALHO FRITO" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde1f9601fric07hah59e2n" tipo="COMPRA_NFE" data="2026-11-23" quantidade="1" valor="25.4" custoUnitario="25.4" cfop="" nfeNumero="780" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="ALHO FRITO" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde5lpu000tjj084tenentj" tipo="COMPRA_NFE" data="2026-11-30" quantidade="2" valor="50.8" custoUnitario="25.4" cfop="5102" nfeNumero="9205985" nfeChave="41261178393592000146558950092059851973176181" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="ALHO FRITO" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddnos601mjie07bekat09c" tipo="COMPRA_NFE" data="2026-11-30" quantidade="2" valor="50.8" custoUnitario="25.4" cfop="5102" nfeNumero="9206007" nfeChave="41261178393592000146558950092060071374808660" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="ALHO FRITO" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp70004js04lcz83qfh" nome="AMACIANTE DE CARNE" secao="MATERIA_PRIMA" unidade="KG" ordem="5" estoqueInicial="0" custoMedioInicial="" estoqueFinal="0" custoMedioFinal="" valorMedio="" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp70005js04bq482fxr" nome="ANÉIS DE CEBOLA" secao="MATERIA_PRIMA" unidade="KG" ordem="6" estoqueInicial="11.5" custoMedioInicial="18.8326" estoqueFinal="11" custoMedioFinal="18.8326" valorMedio="18.8326" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp70006js04dss6s8z0" nome="AMENDOIM GRANULADO" secao="MATERIA_PRIMA" unidade="KG" ordem="7" estoqueInicial="2.8" custoMedioInicial="18.4219" estoqueFinal="0" custoMedioFinal="" valorMedio="18.4219" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp70007js04e0grruj0" nome="AMEIXA" secao="MATERIA_PRIMA" unidade="KG" ordem="8" estoqueInicial="2.9" custoMedioInicial="33.6275" estoqueFinal="3.136" custoMedioFinal="34.5" valorMedio="33.8512" comprasQtd="1" comprasValor="34.5" qtdCompras="1">
+    <compras total="1">
+      <compra idLancamento="cmxdbx9y100hnic07z2vcndfz" tipo="COMPRA_NFE" data="2026-11-03" quantidade="1" valor="34.5" custoUnitario="34.5" cfop="" nfeNumero="756" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="AMEIXA" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp70008js049i29rjw1" nome="ATUM LATA" secao="MATERIA_PRIMA" unidade="KG" ordem="9" estoqueInicial="4.9" custoMedioInicial="52.6964" estoqueFinal="6.6" custoMedioFinal="60.0149" valorMedio="56.9288" comprasQtd="6.72" comprasValor="403.3" qtdCompras="2">
+    <compras total="2">
+      <compra idLancamento="cmxdbtjru00gxic07hel0qgwl" tipo="COMPRA_NFE" data="2026-11-04" quantidade="3.36" valor="202.32" custoUnitario="60.2143" cfop="5403" nfeNumero="1771905" nfeChave="41261116624530000140550020017719051263621818" emitente="BOCCHI COMERCIO DE SECOS E MOLHADOS LTDA" emitenteCnpj="16624530000140" descricaoNf="ATUM SOLIDO 88 OLEO 6X140G QTD. 4.00 DP" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdc10tr00htic083bilktis" tipo="COMPRA_NFE" data="2026-11-06" quantidade="3.36" valor="200.98" custoUnitario="59.8155" cfop="5403" nfeNumero="1773915" nfeChave="41261116624530000140550020017739151111214212" emitente="BOCCHI COMERCIO DE SECOS E MOLHADOS LTDA" emitenteCnpj="16624530000140" descricaoNf="ATUM SOLIDO 88 OLEO 6X140G QTD. 4.00 DP" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp70009js04z2dkpgtk" nome="AZEITE DE OLIVA" secao="MATERIA_PRIMA" unidade="KG" ordem="10" estoqueInicial="5.01" custoMedioInicial="25.1476" estoqueFinal="2" custoMedioFinal="25.1476" valorMedio="25.1476" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp7000ajs046anjpika" nome="AZEITONA PRETA" secao="MATERIA_PRIMA" unidade="KG" ordem="11" estoqueInicial="4" custoMedioInicial="27" estoqueFinal="10.85" custoMedioFinal="27" valorMedio="27" comprasQtd="24" comprasValor="648" qtdCompras="5">
+    <compras total="5">
+      <compra idLancamento="cmxdblywx0009ic08skxih7kz" tipo="COMPRA_NFE" data="2026-11-02" quantidade="2" valor="54" custoUnitario="27" cfop="5102" nfeNumero="9417" nfeChave="41261100084369000120550030000094171213325130" emitente="LOCATELLI" emitenteCnpj="00084369000120" descricaoNf="AZEITONA PRETA INTEIRA VALE FERTIL 2 KG" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdc08kz0007ie07r0r42xjz" tipo="COMPRA_NFE" data="2026-11-09" quantidade="8" valor="216" custoUnitario="27" cfop="5102" nfeNumero="9590" nfeChave="41261100084369000120550030000095901213326930" emitente="LOCATELLI" emitenteCnpj="00084369000120" descricaoNf="AZEITONA PRETA INTEIRA VALE FERTIL 2 KG" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde7cvd01gxic07mzov86i6" tipo="COMPRA_NFE" data="2026-11-16" quantidade="4" valor="108" custoUnitario="27" cfop="5102" nfeNumero="9773" nfeChave="41261100084369000120550030000097731213328836" emitente="LOCATELLI" emitenteCnpj="00084369000120" descricaoNf="AZEITONA PRETA INTEIRA VALE FERTIL 2 KG" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddtr1000yhic07sldc8wg5" tipo="COMPRA_NFE" data="2026-11-24" quantidade="6" valor="162" custoUnitario="27" cfop="5102" nfeNumero="10017" nfeChave="41261100084369000120550030000100171213331352" emitente="LOCATELLI" emitenteCnpj="00084369000120" descricaoNf="AZEITONA PRETA INTEIRA VALE FERTIL 2 KG" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddo3mf01mrie07ahv64jnr" tipo="COMPRA_NFE" data="2026-11-30" quantidade="4" valor="108" custoUnitario="27" cfop="5102" nfeNumero="10154" nfeChave="41261100084369000120550030000101541213332781" emitente="LOCATELLI" emitenteCnpj="00084369000120" descricaoNf="AZEITONA PRETA INTEIRA VALE FERTIL 2 KG" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp7000bjs04cs36co9q" nome="AZEITONA VERDE" secao="MATERIA_PRIMA" unidade="KG" ordem="12" estoqueInicial="1" custoMedioInicial="26.7009" estoqueFinal="2.832" custoMedioFinal="21.9444" valorMedio="22.6876" comprasQtd="5.4" comprasValor="118.5" qtdCompras="3">
+    <compras total="3">
+      <compra idLancamento="cmxdblywv0007ic08n3n9ozvv" tipo="COMPRA_NFE" data="2026-11-02" quantidade="1.8" valor="39.5" custoUnitario="21.9444" cfop="5102" nfeNumero="9417" nfeChave="41261100084369000120550030000094171213325130" emitente="LOCATELLI" emitenteCnpj="00084369000120" descricaoNf="AZEITONA VERDE FATIADA VALE FERTIL - 2 KG" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdc08le000die079sbhyji0" tipo="COMPRA_NFE" data="2026-11-09" quantidade="1.8" valor="39.5" custoUnitario="21.9444" cfop="5102" nfeNumero="9590" nfeChave="41261100084369000120550030000095901213326930" emitente="LOCATELLI" emitenteCnpj="00084369000120" descricaoNf="AZEITONA VERDE FATIADA VALE FERTIL - 2 KG" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde7cuk01gpic07l1zy7371" tipo="COMPRA_NFE" data="2026-11-16" quantidade="1.8" valor="39.5" custoUnitario="21.9444" cfop="5102" nfeNumero="9773" nfeChave="41261100084369000120550030000097731213328836" emitente="LOCATELLI" emitenteCnpj="00084369000120" descricaoNf="AZEITONA VERDE FATIADA VALE FERTIL - 2 KG" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp7000cjs041xugx0sn" nome="BACON (CRU)" secao="MATERIA_PRIMA" unidade="KG" ordem="13" estoqueInicial="65.02" custoMedioInicial="17.9" estoqueFinal="60" custoMedioFinal="17.9" valorMedio="17.9" comprasQtd="200" comprasValor="3580" qtdCompras="5">
+    <compras total="5">
+      <compra idLancamento="cmxdbn2bk00g3ic07b08n5aaz" tipo="COMPRA_NFE" data="2026-11-02" quantidade="40" valor="716" custoUnitario="17.9" cfop="5102" nfeNumero="112390" nfeChave="41261115508580000108550020001123901195997328" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="BACON EM CUBOS BASSO 1KG -" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdbz0s700gtic084j1l7r48" tipo="COMPRA_NFE" data="2026-11-09" quantidade="20" valor="358" custoUnitario="17.9" cfop="5102" nfeNumero="112991" nfeChave="41261115508580000108550020001129911196842328" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="BACON EM CUBOS BASSO 1KG -" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdejfyq01q9ic07krecpltk" tipo="COMPRA_NFE" data="2026-11-16" quantidade="60" valor="1074" custoUnitario="17.9" cfop="5102" nfeNumero="113658" nfeChave="41261115508580000108550020001136581197777329" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="BACON EM CUBOS BASSO 1KG - 3 CXS E 0 UND" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde0wli01edic07q0t0yjid" tipo="COMPRA_NFE" data="2026-11-23" quantidade="40" valor="716" custoUnitario="17.9" cfop="5102" nfeNumero="114260" nfeChave="41261115508580000108550020001142601198600326" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="BACON EM CUBOS BASSO 1KG - 2 CXS E 0 UND" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddqpi201o5ie07b6bjb3v9" tipo="COMPRA_NFE" data="2026-11-30" quantidade="40" valor="716" custoUnitario="17.9" cfop="5102" nfeNumero="114887" nfeChave="41261115508580000108550020001148871199456322" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="BACON EM CUBOS BASSO 1KG - 2 CXS E 0 UND" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp7000djs043lyw8znu" nome="BANANA" secao="MATERIA_PRIMA" unidade="KG" ordem="14" estoqueInicial="2.8" custoMedioInicial="2.1934" estoqueFinal="8" custoMedioFinal="2.7751" valorMedio="2.7316" comprasQtd="34.6" comprasValor="96.02" qtdCompras="9">
+    <compras total="9">
+      <compra idLancamento="cmxdbx9w700h1ic07zhkgfymq" tipo="COMPRA_NFE" data="2026-11-03" quantidade="2" valor="6.4" custoUnitario="3.2" cfop="" nfeNumero="756" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="BANANA" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdd84tq00wpie07egzaedee" tipo="COMPRA_NFE" data="2026-11-06" quantidade="2.25" valor="6.4" custoUnitario="2.8444" cfop="" nfeNumero="760" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="BANANA" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdd8i3100x9ie075mvuai94" tipo="COMPRA_NFE" data="2026-11-09" quantidade="2.1" valor="6.4" custoUnitario="3.0476" cfop="" nfeNumero="764" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="BANANA" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdegata01pric07wl43tnlu" tipo="COMPRA_NFE" data="2026-11-13" quantidade="3.55" valor="9.6" custoUnitario="2.7042" cfop="" nfeNumero="768" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="BANANA" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde9dqg009tjj08cxvptywj" tipo="COMPRA_NFE" data="2026-11-19" quantidade="5.6" valor="16" custoUnitario="2.8571" cfop="" nfeNumero="776" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="BANANA" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde1f8601fhic07vcrz89o6" tipo="COMPRA_NFE" data="2026-11-23" quantidade="4.45" valor="12.8" custoUnitario="2.8764" cfop="" nfeNumero="780" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="BANANA" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde5lpg000pjj08njk8b47m" tipo="COMPRA_NFE" data="2026-11-30" quantidade="3.65" valor="6.42" custoUnitario="1.7589" cfop="5102" nfeNumero="9205985" nfeChave="41261178393592000146558950092059851973176181" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="BANANA" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddnosg01mnie07l7faah8o" tipo="COMPRA_NFE" data="2026-11-30" quantidade="6.3" valor="19.2" custoUnitario="3.0476" cfop="5102" nfeNumero="9206007" nfeChave="41261178393592000146558950092060071374808660" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="BANANA" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddnevf01e3ie07gdai4snw" tipo="COMPRA_NFE" data="2026-11-30" quantidade="4.7" valor="12.8" custoUnitario="2.7234" cfop="" nfeNumero="787" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="BANANA" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp7000ejs04yhmx2ic6" nome="BARBECUE" secao="MATERIA_PRIMA" unidade="KG" ordem="15" estoqueInicial="7" custoMedioInicial="8.5429" estoqueFinal="0.45" custoMedioFinal="8.5429" valorMedio="8.5429" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp7000fjs04pv4unvgl" nome="BATATA PALHA" secao="MATERIA_PRIMA" unidade="KG" ordem="16" estoqueInicial="12.65" custoMedioInicial="18.5" estoqueFinal="11.354" custoMedioFinal="18.5" valorMedio="18.5" comprasQtd="18" comprasValor="333" qtdCompras="4">
+    <compras total="4">
+      <compra idLancamento="cmxdbx9xv00hlic076qmdu88a" tipo="COMPRA_NFE" data="2026-11-03" quantidade="3" valor="55.5" custoUnitario="18.5" cfop="" nfeNumero="756" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="BATATA PALHA" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdd8i2l00x3ie07vfwqb64n" tipo="COMPRA_NFE" data="2026-11-09" quantidade="5" valor="92.5" custoUnitario="18.5" cfop="" nfeNumero="764" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="BATATA PALHA" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde1f9d01ftic07b3v2ftuh" tipo="COMPRA_NFE" data="2026-11-23" quantidade="5" valor="92.5" custoUnitario="18.5" cfop="" nfeNumero="780" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="BATATA PALHA" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde5lqa0011jj08ksgnypsp" tipo="COMPRA_NFE" data="2026-11-30" quantidade="5" valor="92.5" custoUnitario="18.5" cfop="5102" nfeNumero="9205985" nfeChave="41261178393592000146558950092059851973176181" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="BATATA PALHA" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp8000gjs04xh0ys7p8" nome="BATATA SORRISO" secao="MATERIA_PRIMA" unidade="KG" ordem="17" estoqueInicial="8.9" custoMedioInicial="11.5527" estoqueFinal="2" custoMedioFinal="11.5527" valorMedio="11.5527" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp8000ijs04uagp9b94" nome="BOLACHA NEGRESCO" secao="MATERIA_PRIMA" unidade="KG" ordem="19" estoqueInicial="1.29" custoMedioInicial="40.95" estoqueFinal="0.644" custoMedioFinal="40.95" valorMedio="40.95" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp8000jjs04zi59yaq4" nome="BISCOITO KIT KAT" secao="MATERIA_PRIMA" unidade="KG" ordem="20" estoqueInicial="0" custoMedioInicial="" estoqueFinal="0" custoMedioFinal="" valorMedio="" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp8000kjs04uqp2bxxk" nome="BRÓCOLIS" secao="MATERIA_PRIMA" unidade="KG" ordem="21" estoqueInicial="3.46" custoMedioInicial="18.7938" estoqueFinal="3.25" custoMedioFinal="19.9024" valorMedio="19.7102" comprasQtd="16.5" comprasValor="328.39" qtdCompras="9">
+    <compras total="9">
+      <compra idLancamento="cmxdbx9wj00h5ic07c82chdgw" tipo="COMPRA_NFE" data="2026-11-03" quantidade="1.6" valor="26.8" custoUnitario="16.75" cfop="" nfeNumero="756" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="BROCOLIS" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdd84sx00wdie07x8kf5y50" tipo="COMPRA_NFE" data="2026-11-06" quantidade="2.8" valor="40.2" custoUnitario="14.3571" cfop="" nfeNumero="760" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="BROCOLIS" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdd8i2g00x1ie07ytk1trj2" tipo="COMPRA_NFE" data="2026-11-09" quantidade="1.1" valor="20.1" custoUnitario="18.2727" cfop="" nfeNumero="764" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="BROCOLIS" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdegate01ptic0759gmf2z6" tipo="COMPRA_NFE" data="2026-11-13" quantidade="1.6" valor="30.4" custoUnitario="19" cfop="" nfeNumero="768" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="BROCOLIS" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde9dqj009vjj08s2zw1586" tipo="COMPRA_NFE" data="2026-11-19" quantidade="1.65" valor="38.7" custoUnitario="23.4545" cfop="" nfeNumero="776" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="BROCOLIS" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde1f8z01fpic07r0o7xdqx" tipo="COMPRA_NFE" data="2026-11-23" quantidade="1.85" valor="34.2" custoUnitario="18.4865" cfop="" nfeNumero="780" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="BROCOLIS" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddnev901e1ie076tswnn1q" tipo="COMPRA_NFE" data="2026-11-30" quantidade="1.8" valor="55.2" custoUnitario="30.6667" cfop="" nfeNumero="787" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="BROCOLIS" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde5lqf0013jj08cyvqko9z" tipo="COMPRA_NFE" data="2026-11-30" quantidade="2" valor="48" custoUnitario="24" cfop="5102" nfeNumero="9205985" nfeChave="41261178393592000146558950092059851973176181" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="BROCOLIS" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddnorr01mdie07a83zt511" tipo="COMPRA_NFE" data="2026-11-30" quantidade="2.1" valor="34.79" custoUnitario="16.5667" cfop="5102" nfeNumero="9206007" nfeChave="41261178393592000146558950092060071374808660" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="BROCOLIS" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp8000mjs044l29m5cq" nome="CANELA" secao="MATERIA_PRIMA" unidade="KG" ordem="23" estoqueInicial="0.5" custoMedioInicial="34.5" estoqueFinal="0" custoMedioFinal="" valorMedio="34.5" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp8000njs04lnp3r3fz" nome="CARNE EM ISCA (STROGONOFF)" secao="MATERIA_PRIMA" unidade="KG" ordem="24" estoqueInicial="14.11" custoMedioInicial="42.78" estoqueFinal="44.4" custoMedioFinal="43.98" valorMedio="43.6936" comprasQtd="45" comprasValor="1979.1" qtdCompras="3">
+    <compras total="3">
+      <compra idLancamento="cmxdboprv00gjic07radldw49" tipo="COMPRA_NFE" data="2026-11-03" quantidade="15" valor="659.7" custoUnitario="43.98" cfop="5102" nfeNumero="153991" nfeChave="41261118701719000115550010001539911413074093" emitente="FAMILIA LUZ COMERCIO DE CARNES LTDA" emitenteCnpj="18701719000115" descricaoNf="PATINHO S/ OSSO ISCAS" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdc1lbj000hie07t969fmi8" tipo="COMPRA_NFE" data="2026-11-09" quantidade="15" valor="659.7" custoUnitario="43.98" cfop="5102" nfeNumero="154255" nfeChave="41261118701719000115550010001542551415027408" emitente="FAMILIA LUZ COMERCIO DE CARNES LTDA" emitenteCnpj="18701719000115" descricaoNf="PATINHO S/ OSSO ISCAS" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddomc901n1ie07ng944093" tipo="COMPRA_NFE" data="2026-11-16" quantidade="15" valor="659.7" custoUnitario="43.98" cfop="5102" nfeNumero="154560" nfeChave="41261118701719000115550010001545601580183220" emitente="FAMILIA LUZ COMERCIO DE CARNES LTDA" emitenteCnpj="18701719000115" descricaoNf="PATINHO S/ OSSO ISCAS" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp8000ojs04r84hl76k" nome="CARNE MOÍDA (BOLONHESA)" secao="MATERIA_PRIMA" unidade="KG" ordem="25" estoqueInicial="6" custoMedioInicial="29.98" estoqueFinal="0" custoMedioFinal="" valorMedio="29.98" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp8000pjs04m7luxu8o" nome="CATCHUP GALÃO" secao="MATERIA_PRIMA" unidade="KG" ordem="26" estoqueInicial="7.2" custoMedioInicial="9.8557" estoqueFinal="4.252" custoMedioFinal="9.8557" valorMedio="9.8557" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp8000qjs04pa3pynuq" nome="CATCHUP SACHE" secao="MATERIA_PRIMA" unidade="KG" ordem="27" estoqueInicial="2.68" custoMedioInicial="11.1533" estoqueFinal="2.625" custoMedioFinal="21.6369" valorMedio="15.6539" comprasQtd="2.016" comprasValor="43.62" qtdCompras="1">
+    <compras total="1">
+      <compra idLancamento="cmxdeaaof01hbic07ialj36hn" tipo="COMPRA_NFE" data="2026-11-18" quantidade="2.016" valor="43.62" custoUnitario="21.6369" cfop="5102" nfeNumero="190739" nfeChave="41261112097046000150550020001907391841896433" emitente="BEM MAIS ALIMENTOS" emitenteCnpj="12097046000150" descricaoNf="CATCHUP HEINZ SACHE 144X7GR" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp8000rjs04osmtq7ml" nome="CEBOLA" secao="MATERIA_PRIMA" unidade="KG" ordem="28" estoqueInicial="43.69" custoMedioInicial="7.5412" estoqueFinal="39" custoMedioFinal="9.3901" valorMedio="9.0312" comprasQtd="181.365" comprasValor="1703.04" qtdCompras="9">
+    <compras total="9">
+      <compra idLancamento="cmxdbx9x700hdic07c8os8s4x" tipo="COMPRA_NFE" data="2026-11-03" quantidade="18" valor="149" custoUnitario="8.2778" cfop="" nfeNumero="756" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="CEBOLA" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdd84tl00wnie07fwyntrsy" tipo="COMPRA_NFE" data="2026-11-06" quantidade="18.2" valor="158" custoUnitario="8.6813" cfop="" nfeNumero="760" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="CEBOLA" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdd8i2w00x7ie07uunoiru4" tipo="COMPRA_NFE" data="2026-11-09" quantidade="17.95" valor="157" custoUnitario="8.7465" cfop="" nfeNumero="764" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="CEBOLA" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdegati01pvic07iohl9a3t" tipo="COMPRA_NFE" data="2026-11-13" quantidade="17.6" valor="177" custoUnitario="10.0568" cfop="" nfeNumero="768" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="CEBOLA" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde9dpu009hjj08sqpnsrr4" tipo="COMPRA_NFE" data="2026-11-19" quantidade="18.6" valor="177" custoUnitario="9.5161" cfop="" nfeNumero="776" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="CEBOLA" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde1f6w01f5ic07djt2kv4s" tipo="COMPRA_NFE" data="2026-11-23" quantidade="17.85" valor="177" custoUnitario="9.916" cfop="" nfeNumero="780" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="CEBOLA" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddnew101ebie072iyfwwt7" tipo="COMPRA_NFE" data="2026-11-30" quantidade="18.665" valor="177" custoUnitario="9.483" cfop="" nfeNumero="787" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="CEBOLA" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde5lpy000vjj08he4iidhd" tipo="COMPRA_NFE" data="2026-11-30" quantidade="35.9" valor="353.97" custoUnitario="9.8599" cfop="5102" nfeNumero="9205985" nfeChave="41261178393592000146558950092059851973176181" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="CEBOLA" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddnosb01mlie07nit8eek6" tipo="COMPRA_NFE" data="2026-11-30" quantidade="18.6" valor="177.07" custoUnitario="9.5199" cfop="5102" nfeNumero="9206007" nfeChave="41261178393592000146558950092060071374808660" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="CEBOLA" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp8000sjs04l1wdid9o" nome="CEBOLA CROCANTE" secao="MATERIA_PRIMA" unidade="KG" ordem="29" estoqueInicial="0" custoMedioInicial="39.8" estoqueFinal="0.832" custoMedioFinal="39.8" valorMedio="39.8" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp8000tjs0413e7me4r" nome="CEREJA" secao="MATERIA_PRIMA" unidade="KG" ordem="30" estoqueInicial="2.2" custoMedioInicial="48.6801" estoqueFinal="4.242" custoMedioFinal="45.75" valorMedio="47.2151" comprasQtd="2.2" comprasValor="100.65" qtdCompras="1">
+    <compras total="1">
+      <compra idLancamento="cmxdc6ifg00hric07suntt8ut" tipo="COMPRA_NFE" data="2026-11-10" quantidade="2.2" valor="100.65" custoUnitario="45.75" cfop="6102" nfeNumero="4326772" nfeChave="35261150154061000181550010043267721482461484" emitente="FILIAL SP" emitenteCnpj="50154061000181" descricaoNf="CEREJA MARASQUINO 3.3KG (2.2KG D)" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp8000ujs04evqgj7tk" nome="CHAMPIGNON" secao="MATERIA_PRIMA" unidade="KG" ordem="31" estoqueInicial="6.195" custoMedioInicial="22.5" estoqueFinal="10.19" custoMedioFinal="22.5" valorMedio="22.5" comprasQtd="18" comprasValor="405" qtdCompras="4">
+    <compras total="4">
+      <compra idLancamento="cmxdc08l40009ie07x3jphlbk" tipo="COMPRA_NFE" data="2026-11-09" quantidade="5" valor="112.5" custoUnitario="22.5" cfop="5102" nfeNumero="9590" nfeChave="41261100084369000120550030000095901213326930" emitente="LOCATELLI" emitenteCnpj="00084369000120" descricaoNf="CHAMPIGNON MARGUERITA - 1 KG" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde7cuu01gric07xqmioy24" tipo="COMPRA_NFE" data="2026-11-16" quantidade="5" valor="112.5" custoUnitario="22.5" cfop="5102" nfeNumero="9773" nfeChave="41261100084369000120550030000097731213328836" emitente="LOCATELLI" emitenteCnpj="00084369000120" descricaoNf="CHAMPIGNON MARGUERITA - 1 KG" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddtr0m00ydic07tk6mih02" tipo="COMPRA_NFE" data="2026-11-24" quantidade="5" valor="112.5" custoUnitario="22.5" cfop="5102" nfeNumero="10017" nfeChave="41261100084369000120550030000100171213331352" emitente="LOCATELLI" emitenteCnpj="00084369000120" descricaoNf="CHAMPIGNON MARGUERITA - 1 KG" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddo3mu01mxie07jtnnxl7y" tipo="COMPRA_NFE" data="2026-11-30" quantidade="3" valor="67.5" custoUnitario="22.5" cfop="5102" nfeNumero="10154" nfeChave="41261100084369000120550030000101541213332781" emitente="LOCATELLI" emitenteCnpj="00084369000120" descricaoNf="CHAMPIGNON MARGUERITA - 1 KG" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp8000vjs049ffzombg" nome="CHOCOLATE BRANCO" secao="MATERIA_PRIMA" unidade="KG" ordem="32" estoqueInicial="57.17" custoMedioInicial="20.7725" estoqueFinal="81.216" custoMedioFinal="19.6992" valorMedio="20.1136" comprasQtd="90.9" comprasValor="1790.66" qtdCompras="2">
+    <compras total="2">
+      <compra idLancamento="cmxde8gur01h1ic07giz3wrju" tipo="COMPRA_NFE" data="2026-11-16" quantidade="50.5" valor="994.81" custoUnitario="19.6992" cfop="5101" nfeNumero="7085" nfeChave="41261156944067000139550010000070851516298190" emitente="Diehl Chocolates LTDA" emitenteCnpj="56944067000139" descricaoNf="COBERTURA FORNEAVEL SABOR CHOC. BRANCO CAIXA 10 BISNAGAS" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddwkg7016hic07le26fpvu" tipo="COMPRA_NFE" data="2026-11-24" quantidade="40.4" valor="795.85" custoUnitario="19.6993" cfop="5101" nfeNumero="35" nfeChave="41261156944067000139550020000000351613944479" emitente="Diehl Chocolates LTDA" emitenteCnpj="56944067000139" descricaoNf="COBERTURA FORNEAVEL SABOR CHOC. BRANCO CAIXA 10 BISNAGAS" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp8000wjs044f7766a7" nome="CHOCOLATE PRETO" secao="MATERIA_PRIMA" unidade="KG" ordem="33" estoqueInicial="151.02" custoMedioInicial="20.6308" estoqueFinal="142.709" custoMedioFinal="20.1188" valorMedio="20.4138" comprasQtd="111.1" comprasValor="2235.2" qtdCompras="2">
+    <compras total="2">
+      <compra idLancamento="cmxde8gul01gzic070c5j9jhm" tipo="COMPRA_NFE" data="2026-11-16" quantidade="50.5" valor="1016" custoUnitario="20.1188" cfop="5101" nfeNumero="7085" nfeChave="41261156944067000139550010000070851516298190" emitente="Diehl Chocolates LTDA" emitenteCnpj="56944067000139" descricaoNf="COBERTURA FORNEAVEL SABOR CHOC. AO LEITE CAIXA 10 BISNAGAS" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddwkge016jic074w5n56fy" tipo="COMPRA_NFE" data="2026-11-24" quantidade="60.6" valor="1219.2" custoUnitario="20.1188" cfop="5101" nfeNumero="35" nfeChave="41261156944067000139550020000000351613944479" emitente="Diehl Chocolates LTDA" emitenteCnpj="56944067000139" descricaoNf="COBERTURA FORNEAVEL SABOR CHOC. AO LEITE CAIXA 10 BISNAGAS" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp8000xjs04ejr596px" nome="COCO RALADO" secao="MATERIA_PRIMA" unidade="KG" ordem="34" estoqueInicial="0.99" custoMedioInicial="37.4015" estoqueFinal="1.268" custoMedioFinal="39" valorMedio="38.2048" comprasQtd="1" comprasValor="39" qtdCompras="1">
+    <compras total="1">
+      <compra idLancamento="cmxde1f8m01flic07gussqs2n" tipo="COMPRA_NFE" data="2026-11-23" quantidade="1" valor="39" custoUnitario="39" cfop="" nfeNumero="780" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="COCO RALADO" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp8000yjs04b8zv84km" nome="CONFETE" secao="MATERIA_PRIMA" unidade="KG" ordem="35" estoqueInicial="6.69" custoMedioInicial="39.6" estoqueFinal="5.324" custoMedioFinal="39.8" valorMedio="39.646" comprasQtd="2" comprasValor="79.6" qtdCompras="1">
+    <compras total="1">
+      <compra idLancamento="cmxdejfza01qjic076d7tzgy0" tipo="COMPRA_NFE" data="2026-11-16" quantidade="2" valor="79.6" custoUnitario="39.8" cfop="5102" nfeNumero="113658" nfeChave="41261115508580000108550020001136581197777329" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="PASTILHAS SABOR CHOCOLATE (CONFETE) 12X500G - 1 CX COM 4" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp8000zjs04go9vbmjb" nome="CREME DE LEITE" secao="MATERIA_PRIMA" unidade="KG" ordem="36" estoqueInicial="5" custoMedioInicial="12.1259" estoqueFinal="8" custoMedioFinal="15.2426" valorMedio="14.2563" comprasQtd="10.8" comprasValor="164.62" qtdCompras="2">
+    <compras total="2">
+      <compra idLancamento="cmxdc10tw00hvic08i246a0wf" tipo="COMPRA_NFE" data="2026-11-06" quantidade="5.4" valor="81.65" custoUnitario="15.1204" cfop="5403" nfeNumero="1773915" nfeChave="41261116624530000140550020017739151111214212" emitente="BOCCHI COMERCIO DE SECOS E MOLHADOS LTDA" emitenteCnpj="16624530000140" descricaoNf="CREME DE LEITE PIRACANJUBA UHT 27X200G QTD. 1.00 CX" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdefy7b01pbic07raj3gqc3" tipo="COMPRA_NFE" data="2026-11-13" quantidade="5.4" valor="82.97" custoUnitario="15.3648" cfop="5403" nfeNumero="1777576" nfeChave="41261116624530000140550020017775761692361963" emitente="BOCCHI COMERCIO DE SECOS E MOLHADOS LTDA" emitenteCnpj="16624530000140" descricaoNf="CREME DE LEITE PIRACANJUBA UHT 27X200G QTD. 1.00 CX" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp80010js04u564imtx" nome="CREME BEIJINHO" secao="MATERIA_PRIMA" unidade="KG" ordem="37" estoqueInicial="0" custoMedioInicial="49.6958" estoqueFinal="1.43" custoMedioFinal="58.4125" valorMedio="58.4125" comprasQtd="2.4" comprasValor="140.19" qtdCompras="1">
+    <compras total="1">
+      <compra idLancamento="cmxdc6ifs00htic07zv4oeiak" tipo="COMPRA_NFE" data="2026-11-10" quantidade="2.4" valor="140.19" custoUnitario="58.4125" cfop="6102" nfeNumero="4326772" nfeChave="35261150154061000181550010043267721482461484" emitente="FILIAL SP" emitenteCnpj="50154061000181" descricaoNf="MASSA PRONTA P/ BEIJINHO 2.4kg" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp80012js04x7ttai12" nome="CREME CULINÁRIO" secao="MATERIA_PRIMA" unidade="KG" ordem="39" estoqueInicial="1" custoMedioInicial="8.865" estoqueFinal="11" custoMedioFinal="8.0583" valorMedio="8.1736" comprasQtd="6" comprasValor="48.35" qtdCompras="1">
+    <compras total="1">
+      <compra idLancamento="cmxdefy7p01phic076q7n8to5" tipo="COMPRA_NFE" data="2026-11-13" quantidade="6" valor="48.35" custoUnitario="8.0583" cfop="5102" nfeNumero="1777576" nfeChave="41261116624530000140550020017775761692361963" emitente="BOCCHI COMERCIO DE SECOS E MOLHADOS LTDA" emitenteCnpj="16624530000140" descricaoNf="CREME DE LEITE CULINARIO TRIANGULO TP 6X1KG QTD. 1.00 DP" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp80013js049blkbrdu" nome="CREME GALAK" secao="MATERIA_PRIMA" unidade="KG" ordem="40" estoqueInicial="5.05" custoMedioInicial="73.8792" estoqueFinal="1.384" custoMedioFinal="73.8792" valorMedio="73.8792" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp80014js04dd3qrxp1" nome="CREME KIT KAT" secao="MATERIA_PRIMA" unidade="KG" ordem="41" estoqueInicial="6.06" custoMedioInicial="71.1089" estoqueFinal="1.448" custoMedioFinal="71.1089" valorMedio="71.1089" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp80015js045uup8k8r" nome="COSTELA" secao="MATERIA_PRIMA" unidade="KG" ordem="42" estoqueInicial="4.12" custoMedioInicial="56.1303" estoqueFinal="14.11" custoMedioFinal="59.9" valorMedio="59.4165" comprasQtd="28" comprasValor="1677.2" qtdCompras="5">
+    <compras total="5">
+      <compra idLancamento="cmxdbn2b900fxic0705hcee4m" tipo="COMPRA_NFE" data="2026-11-02" quantidade="3" valor="179.7" custoUnitario="59.9" cfop="5102" nfeNumero="112390" nfeChave="41261115508580000108550020001123901195997328" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="CARNE BOVINA COZIDA DESFIADA SABOR COSTELA 6X1KG -" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdbz0v500hlic08msc2uu6b" tipo="COMPRA_NFE" data="2026-11-09" quantidade="7" valor="419.3" custoUnitario="59.9" cfop="5102" nfeNumero="112991" nfeChave="41261115508580000108550020001129911196842328" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="CARNE BOVINA COZIDA DESFIADA SABOR COSTELA 6X1KG -" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdejfz701qhic076y29wzw7" tipo="COMPRA_NFE" data="2026-11-16" quantidade="6" valor="359.4" custoUnitario="59.9" cfop="5102" nfeNumero="113658" nfeChave="41261115508580000108550020001136581197777329" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="CARNE BOVINA COZIDA DESFIADA SABOR COSTELA 6X1KG - 1 CX COM 6" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde0wlv01ehic07aaqrq5za" tipo="COMPRA_NFE" data="2026-11-23" quantidade="6" valor="359.4" custoUnitario="59.9" cfop="5102" nfeNumero="114260" nfeChave="41261115508580000108550020001142601198600326" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="CARNE BOVINA COZIDA DESFIADA SABOR COSTELA 6X1KG - 1 CX COM 6" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddqpha01ntie07fbexqa3r" tipo="COMPRA_NFE" data="2026-11-30" quantidade="6" valor="359.4" custoUnitario="59.9" cfop="5102" nfeNumero="114887" nfeChave="41261115508580000108550020001148871199456322" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="CARNE BOVINA COZIDA DESFIADA SABOR COSTELA 6X1KG - 1 CX COM 6" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp80016js046uy74mpj" nome="DOCE DE LEITE" secao="MATERIA_PRIMA" unidade="KG" ordem="43" estoqueInicial="3.8" custoMedioInicial="18.9" estoqueFinal="2.652" custoMedioFinal="18.9" valorMedio="18.9" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp80017js049yuia7fw" nome="ERVILHA" secao="MATERIA_PRIMA" unidade="KG" ordem="44" estoqueInicial="4.43" custoMedioInicial="8.6364" estoqueFinal="2.04" custoMedioFinal="10.95" valorMedio="9.356" comprasQtd="2" comprasValor="21.9" qtdCompras="1">
+    <compras total="1">
+      <compra idLancamento="cmxdejfzy01qvic07xuv40q9x" tipo="COMPRA_NFE" data="2026-11-16" quantidade="2" valor="21.9" custoUnitario="10.95" cfop="5102" nfeNumero="113658" nfeChave="41261115508580000108550020001136581197777329" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="ERVILHA PEQUENA 200 GRAMAS - 1 CX COM 10" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp80018js04xkyp9ssk" nome="ESCAROLA (CRUA)" secao="MATERIA_PRIMA" unidade="KG" ordem="45" estoqueInicial="4.95" custoMedioInicial="7.4483" estoqueFinal="2.23" custoMedioFinal="7.5702" valorMedio="7.5154" comprasQtd="6.05" comprasValor="45.8" qtdCompras="7">
+    <compras total="7">
+      <compra idLancamento="cmxdbx9wp00h7ic07xu9vldco" tipo="COMPRA_NFE" data="2026-11-03" quantidade="0.95" valor="6.6" custoUnitario="6.9474" cfop="" nfeNumero="756" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="ESCAROLA" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdd8i1n00wrie07vjm5p21o" tipo="COMPRA_NFE" data="2026-11-09" quantidade="0.6" valor="7.2" custoUnitario="12" cfop="" nfeNumero="764" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="ESCAROLA" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde9dqq009zjj08q6lq3pzs" tipo="COMPRA_NFE" data="2026-11-19" quantidade="1.2" valor="6.6" custoUnitario="5.5" cfop="" nfeNumero="776" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="ESCAROLA" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde1f8s01fnic07k4hqwamk" tipo="COMPRA_NFE" data="2026-11-23" quantidade="0.9" valor="5.6" custoUnitario="6.2222" cfop="" nfeNumero="780" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="ESCAROLA" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddnev101dzie078b3rkyf7" tipo="COMPRA_NFE" data="2026-11-30" quantidade="0.8" valor="6.6" custoUnitario="8.25" cfop="" nfeNumero="787" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="ESCAROLA" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde5lqz001bjj08781mxnus" tipo="COMPRA_NFE" data="2026-11-30" quantidade="0.5" valor="6.6" custoUnitario="13.2" cfop="5102" nfeNumero="9205985" nfeChave="41261178393592000146558950092059851973176181" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="ESCAROLA" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddnorm01mbie079wd36ihv" tipo="COMPRA_NFE" data="2026-11-30" quantidade="1.1" valor="6.6" custoUnitario="6" cfop="5102" nfeNumero="9206007" nfeChave="41261178393592000146558950092060071374808660" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="ESCAROLA" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp80019js043jocqfea" nome="DORITOS" secao="MATERIA_PRIMA" unidade="KG" ordem="46" estoqueInicial="2.59" custoMedioInicial="49.6777" estoqueFinal="0" custoMedioFinal="" valorMedio="49.6777" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp8001ajs043app9ukn" nome="FARINHA DE TRIGO" secao="MATERIA_PRIMA" unidade="KG" ordem="47" estoqueInicial="360" custoMedioInicial="2.6257" estoqueFinal="890" custoMedioFinal="2.8651" valorMedio="2.8278" comprasQtd="1950" comprasValor="5587" qtdCompras="5">
+    <compras total="5">
+      <compra idLancamento="cmxdbn2bv00g9ic07ccuibeop" tipo="COMPRA_NFE" data="2026-11-02" quantidade="450" valor="1278" custoUnitario="2.84" cfop="5102" nfeNumero="112390" nfeChave="41261115508580000108550020001123901195997328" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="TRIGO SUPREMA 5X5KG - 18 CXS E 0 UND" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdbz0sz00gzic0884udby6a" tipo="COMPRA_NFE" data="2026-11-09" quantidade="350" valor="994" custoUnitario="2.84" cfop="5102" nfeNumero="112991" nfeChave="41261115508580000108550020001129911196842328" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="TRIGO SUPREMA 5X5KG - 14 CXS E 0 UND" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdejfzi01qnic074v5ih6kn" tipo="COMPRA_NFE" data="2026-11-16" quantidade="450" valor="1278" custoUnitario="2.84" cfop="5102" nfeNumero="113658" nfeChave="41261115508580000108550020001136581197777329" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="TRIGO SUPREMA 5X5KG - 18 CXS E 0 UND" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde0wmk01epic07m68coff4" tipo="COMPRA_NFE" data="2026-11-23" quantidade="350" valor="994" custoUnitario="2.84" cfop="5102" nfeNumero="114260" nfeChave="41261115508580000108550020001142601198600326" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="TRIGO SUPREMA 5X5KG - 14 CXS E 0 UND" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddqphx01o3ie07zqbzocf9" tipo="COMPRA_NFE" data="2026-11-30" quantidade="350" valor="1043" custoUnitario="2.98" cfop="5102" nfeNumero="114887" nfeChave="41261115508580000108550020001148871199456322" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="TRIGO SUPREMA 5X5KG - 14 CXS E 0 UND" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp8001bjs04an4l692k" nome="FERMENTO BIOLÓGICO" secao="MATERIA_PRIMA" unidade="KG" ordem="48" estoqueInicial="24.5" custoMedioInicial="39.42" estoqueFinal="15.5" custoMedioFinal="39.42" valorMedio="39.42" comprasQtd="3" comprasValor="118.26" qtdCompras="1">
+    <compras total="1">
+      <compra idLancamento="cmxdc6ifz00hvic07c1bvo69u" tipo="COMPRA_NFE" data="2026-11-10" quantidade="3" valor="118.26" custoUnitario="39.42" cfop="6102" nfeNumero="4326772" nfeChave="35261150154061000181550010043267721482461484" emitente="FILIAL SP" emitenteCnpj="50154061000181" descricaoNf="FERMENTO SECO INSTAN 500G SALG UNIFERM" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp8001cjs04drikhrow" nome="FIGO EM CALDA" secao="MATERIA_PRIMA" unidade="KG" ordem="49" estoqueInicial="11" custoMedioInicial="29.975" estoqueFinal="5.6" custoMedioFinal="29.975" valorMedio="29.975" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp8001djs040g8zi8uu" nome="FILÉ DE PEITO SEM OSSO" secao="MATERIA_PRIMA" unidade="KG" ordem="50" estoqueInicial="278.74" custoMedioInicial="15.3988" estoqueFinal="38.1" custoMedioFinal="15.1825" valorMedio="15.2751" comprasQtd="372" comprasValor="5647.88" qtdCompras="6">
+    <compras total="6">
+      <compra idLancamento="cmxerou8i01w4jv08ohpitc8s" tipo="COMPRA_NFE" data="2026-10-31" quantidade="20" valor="316.77" custoUnitario="15.8385" cfop="5102" nfeNumero="182803" nfeChave="41261012097046000150550020001828031156132339" emitente="BEM MAIS ALIMENTOS" emitenteCnpj="12097046000150" descricaoNf="FILE DE PEITO FRANGAO FOODS 20KG REF2178" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdbnj3u000bic08wp1x2323" tipo="COMPRA_NFE" data="2026-11-03" quantidade="72" valor="1097.87" custoUnitario="15.2482" cfop="5102" nfeNumero="4316146" nfeChave="41261181611931000209550010043161461220832356" emitente="OESA" emitenteCnpj="81611931000209" descricaoNf="FGO PEITO S/OSSO PCT 1KG CG CHESINI" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdc49bs000pie07v128ariv" tipo="COMPRA_NFE" data="2026-11-07" quantidade="80" valor="1208.97" custoUnitario="15.1121" cfop="5102" nfeNumero="185878" nfeChave="41261112097046000150550020001858781180924817" emitente="BEM MAIS ALIMENTOS" emitenteCnpj="12097046000150" descricaoNf="FILE DE PEITO FRANGAO FOODS 20KG REF2178" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdebd2n00a1jj084cm9g3d3" tipo="COMPRA_NFE" data="2026-11-14" quantidade="80" valor="1207.44" custoUnitario="15.093" cfop="5102" nfeNumero="189186" nfeChave="41261112097046000150550020001891861108207235" emitente="BEM MAIS ALIMENTOS" emitenteCnpj="12097046000150" descricaoNf="FILE PEITO FRANGAO FOODS 20KG R2178/2837" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdeaao801h9ic07ydkikzgn" tipo="COMPRA_NFE" data="2026-11-18" quantidade="20" valor="309.86" custoUnitario="15.493" cfop="5102" nfeNumero="190739" nfeChave="41261112097046000150550020001907391841896433" emitente="BEM MAIS ALIMENTOS" emitenteCnpj="12097046000150" descricaoNf="FILE PEITO FRANGAO FOODS 20KG R2178/2837" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddzfph0005jj083j8lt0e8" tipo="COMPRA_NFE" data="2026-11-23" quantidade="100" valor="1506.97" custoUnitario="15.0697" cfop="5102" nfeNumero="192521" nfeChave="41261112097046000150550020001925211223212180" emitente="BEM MAIS ALIMENTOS" emitenteCnpj="12097046000150" descricaoNf="FILE PEITO FRANGAO FOODS 20KG R2178/2837" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp8001ejs04ci25ekef" nome="LEMON PEPPER" secao="MATERIA_PRIMA" unidade="KG" ordem="51" estoqueInicial="0.26" custoMedioInicial="25" estoqueFinal="0.13" custoMedioFinal="25" valorMedio="25" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp8001fjs047emx7hd7" nome="LINGUIÇA CALABRESA" secao="MATERIA_PRIMA" unidade="KG" ordem="52" estoqueInicial="67.4" custoMedioInicial="18.8192" estoqueFinal="117.29" custoMedioFinal="18.1129" valorMedio="18.2105" comprasQtd="420" comprasValor="7607.4" qtdCompras="6">
+    <compras total="6">
+      <compra idLancamento="cmxdbn2ao00fnic07vou0ny9u" tipo="COMPRA_NFE" data="2026-11-02" quantidade="84" valor="1566.6" custoUnitario="18.65" cfop="5102" nfeNumero="112390" nfeChave="41261115508580000108550020001123901195997328" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="CALABRESA RETA FRIMESA PCT 4X3KG -" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdc08l9000bie07fdsd3ltm" tipo="COMPRA_NFE" data="2026-11-09" quantidade="48" valor="871.2" custoUnitario="18.15" cfop="5102" nfeNumero="9590" nfeChave="41261100084369000120550030000095901213326930" emitente="LOCATELLI" emitenteCnpj="00084369000120" descricaoNf="CALABRESA INTEIRA FRIMESA - 3 KG" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdbzm560001ie0736lfrlxo" tipo="COMPRA_NFE" data="2026-11-09" quantidade="36" valor="608.4" custoUnitario="16.9" cfop="5102" nfeNumero="123494" nfeChave="41261132127738000100550010001234941001484790" emitente="FOLLADOR E GARCIA DISTRIBUIDORA DE LACTEOS LTDA" emitenteCnpj="32127738000100" descricaoNf="LINGUICA TIPO CALABRESA COZ. RETA PCT 3 Kg - Frimesa" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdejg0u01rbic07eks2o6c4" tipo="COMPRA_NFE" data="2026-11-16" quantidade="84" valor="1520.4" custoUnitario="18.1" cfop="5102" nfeNumero="113658" nfeChave="41261115508580000108550020001136581197777329" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="CALABRESA RETA FRIMESA PCT 4X3KG - 21 CXS E 0 UND" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde0wlp01efic07qyksowlv" tipo="COMPRA_NFE" data="2026-11-23" quantidade="84" valor="1520.4" custoUnitario="18.1" cfop="5102" nfeNumero="114260" nfeChave="41261115508580000108550020001142601198600326" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="CALABRESA RETA FRIMESA PCT 4X3KG - 21 CXS E 0 UND" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddqphf01nvie0749jsle2u" tipo="COMPRA_NFE" data="2026-11-30" quantidade="84" valor="1520.4" custoUnitario="18.1" cfop="5102" nfeNumero="114887" nfeChave="41261115508580000108550020001148871199456322" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="CALABRESA RETA FRIMESA PCT 4X3KG - 21 CXS E 0 UND" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp8001gjs04otae0zly" nome="LOMBO" secao="MATERIA_PRIMA" unidade="KG" ordem="53" estoqueInicial="6.72" custoMedioInicial="22.1" estoqueFinal="21.92" custoMedioFinal="22.1" valorMedio="22.1" comprasQtd="50" comprasValor="1105" qtdCompras="6">
+    <compras total="6">
+      <compra idLancamento="cmxdbn2bz00gbic077n7opav3" tipo="COMPRA_NFE" data="2026-11-02" quantidade="8" valor="176.8" custoUnitario="22.1" cfop="5102" nfeNumero="112390" nfeChave="41261115508580000108550020001123901195997328" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="LOMBO CANADENSE FATIADO SIGMA PCT 25X1KG - 1 CX COM 8" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdbz0ur00hhic08oh9gr3jm" tipo="COMPRA_NFE" data="2026-11-09" quantidade="6" valor="132.6" custoUnitario="22.1" cfop="5102" nfeNumero="112991" nfeChave="41261115508580000108550020001129911196842328" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="LOMBO CANADENSE FATIADO SIGMA PCT 25X1KG - 1 CX COM 6" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdejfyv01qbic07k6qw3w1k" tipo="COMPRA_NFE" data="2026-11-16" quantidade="8" valor="176.8" custoUnitario="22.1" cfop="5102" nfeNumero="113658" nfeChave="41261115508580000108550020001136581197777329" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="LOMBO CANADENSE FATIADO SIGMA PCT 25X1KG - 1 CX COM 8" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde54ut000njj08i2s19o9f" tipo="COMPRA_NFE" data="2026-11-19" quantidade="8" valor="176.8" custoUnitario="22.1" cfop="5102" nfeNumero="114106" nfeChave="41261115508580000108550020001141061198361321" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="LOMBO CANADENSE FATIADO SIGMA PCT 25X1KG - 1 CX COM 8" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde0wn201evic078bli3ehf" tipo="COMPRA_NFE" data="2026-11-23" quantidade="10" valor="221" custoUnitario="22.1" cfop="5102" nfeNumero="114260" nfeChave="41261115508580000108550020001142601198600326" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="LOMBO CANADENSE FATIADO SIGMA PCT 25X1KG - 1 CX COM 10" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddqpgr01nlie0704uxros2" tipo="COMPRA_NFE" data="2026-11-30" quantidade="10" valor="221" custoUnitario="22.1" cfop="5102" nfeNumero="114887" nfeChave="41261115508580000108550020001148871199456322" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="LOMBO CANADENSE FATIADO SIGMA PCT 25X1KG - 1 CX COM 10" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp8001hjs046qoagwe2" nome="MAIONESE SACHE" secao="MATERIA_PRIMA" unidade="KG" ordem="54" estoqueInicial="0.9408" custoMedioInicial="1.0982" estoqueFinal="4.526" custoMedioFinal="23.3978" valorMedio="16.3025" comprasQtd="2.016" comprasValor="47.17" qtdCompras="1">
+    <compras total="1">
+      <compra idLancamento="cmxdeaao401h7ic07986poz3d" tipo="COMPRA_NFE" data="2026-11-18" quantidade="2.016" valor="47.17" custoUnitario="23.3978" cfop="5102" nfeNumero="190739" nfeChave="41261112097046000150550020001907391841896433" emitente="BEM MAIS ALIMENTOS" emitenteCnpj="12097046000150" descricaoNf="MAIONESE HEINZ SACHE 144X7GR" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp8001ijs04hq75z11g" nome="MANJERICÃO ITALIANO" secao="MATERIA_PRIMA" unidade="KG" ordem="55" estoqueInicial="0" custoMedioInicial="83.2832" estoqueFinal="1.238" custoMedioFinal="97.6119" valorMedio="97.6119" comprasQtd="3.35" comprasValor="327" qtdCompras="9">
+    <compras total="9">
+      <compra idLancamento="cmxdbx9wv00h9ic07mh1u0fay" tipo="COMPRA_NFE" data="2026-11-03" quantidade="0.35" valor="43.6" custoUnitario="124.5714" cfop="" nfeNumero="756" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="MANJERICAO" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdd84sn00w9ie07j6ou0ibe" tipo="COMPRA_NFE" data="2026-11-06" quantidade="0.45" valor="43.6" custoUnitario="96.8889" cfop="" nfeNumero="760" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="MANJERICAO" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdd8i2r00x5ie075t200862" tipo="COMPRA_NFE" data="2026-11-09" quantidade="0.3" valor="32.7" custoUnitario="109" cfop="" nfeNumero="764" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="MANJERICAO" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdegass01pjic07tg14h09m" tipo="COMPRA_NFE" data="2026-11-13" quantidade="0.3" valor="32.7" custoUnitario="109" cfop="" nfeNumero="768" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="MANJERICAO" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde9dq5009njj085b9rb7si" tipo="COMPRA_NFE" data="2026-11-19" quantidade="0.2" valor="32.7" custoUnitario="163.5" cfop="" nfeNumero="776" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="MANJERICAO" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde1f9j01fvic07qon21bcc" tipo="COMPRA_NFE" data="2026-11-23" quantidade="0.4" valor="32.7" custoUnitario="81.75" cfop="" nfeNumero="780" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="MAJERICAO" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddnevl01e5ie07btjmw3qb" tipo="COMPRA_NFE" data="2026-11-30" quantidade="0.5" valor="43.6" custoUnitario="87.2" cfop="" nfeNumero="787" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="MANJERICAO" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde5lq2000xjj08t5zps11o" tipo="COMPRA_NFE" data="2026-11-30" quantidade="0.5" valor="32.7" custoUnitario="65.4" cfop="5102" nfeNumero="9205985" nfeChave="41261178393592000146558950092059851973176181" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="MANJERICAO" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddnos101mhie07cuh9ck51" tipo="COMPRA_NFE" data="2026-11-30" quantidade="0.35" valor="32.7" custoUnitario="93.4286" cfop="5102" nfeNumero="9206007" nfeChave="41261178393592000146558950092060071374808660" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="MANJERICAO" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp8001jjs04pff4uct3" nome="MARGARINA" secao="MATERIA_PRIMA" unidade="KG" ordem="56" estoqueInicial="37.75" custoMedioInicial="7.3103" estoqueFinal="29" custoMedioFinal="7.3103" valorMedio="7.3103" comprasQtd="72.5" comprasValor="530" qtdCompras="5">
+    <compras total="5">
+      <compra idLancamento="cmxdbn2bd00fzic07q4w4hayi" tipo="COMPRA_NFE" data="2026-11-02" quantidade="14.5" valor="106" custoUnitario="7.3103" cfop="5102" nfeNumero="112390" nfeChave="41261115508580000108550020001123901195997328" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="MARGARINA COAMO 50% DE GORDURA COM SAL BALDE 14,5 KG -" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdbz0t600h1ic08t9gajn9c" tipo="COMPRA_NFE" data="2026-11-09" quantidade="14.5" valor="106" custoUnitario="7.3103" cfop="5102" nfeNumero="112991" nfeChave="41261115508580000108550020001129911196842328" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="MARGARINA COAMO 50% DE GORDURA COM SAL BALDE 14,5 KG -" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdejfzm01qpic07x0b8gc5g" tipo="COMPRA_NFE" data="2026-11-16" quantidade="14.5" valor="106" custoUnitario="7.3103" cfop="5102" nfeNumero="113658" nfeChave="41261115508580000108550020001136581197777329" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="MARGARINA COAMO 50% DE GORDURA COM SAL BALDE 14,5 KG -" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde0wm201ejic0737k4ch46" tipo="COMPRA_NFE" data="2026-11-23" quantidade="14.5" valor="106" custoUnitario="7.3103" cfop="5102" nfeNumero="114260" nfeChave="41261115508580000108550020001142601198600326" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="MARGARINA COAMO 50% DE GORDURA COM SAL BALDE 14,5 KG -" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddqpgc01nfie075lgfs2vr" tipo="COMPRA_NFE" data="2026-11-30" quantidade="14.5" valor="106" custoUnitario="7.3103" cfop="5102" nfeNumero="114887" nfeChave="41261115508580000108550020001148871199456322" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="MARGARINA COAMO 50% DE GORDURA COM SAL BALDE 14,5 KG -" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp8001kjs04b1t8xppq" nome="MILHO" secao="MATERIA_PRIMA" unidade="KG" ordem="57" estoqueInicial="183.12" custoMedioInicial="11.3688" estoqueFinal="75.006" custoMedioFinal="11.4844" valorMedio="11.4661" comprasQtd="202.2" comprasValor="2336.28" qtdCompras="5">
+    <compras total="5">
+      <compra idLancamento="cmxdbn2au00fpic07soylga8r" tipo="COMPRA_NFE" data="2026-11-02" quantidade="27" valor="324" custoUnitario="12" cfop="5102" nfeNumero="112390" nfeChave="41261115508580000108550020001123901195997328" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="MILHO VERDE LATA 6X1,500KG - 3 CXS E 0 UND" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdbz0uy00hjic08o4z6f8bz" tipo="COMPRA_NFE" data="2026-11-09" quantidade="18" valor="216" custoUnitario="12" cfop="5102" nfeNumero="112991" nfeChave="41261115508580000108550020001129911196842328" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="MILHO VERDE LATA 6X1,500KG - 2 CXS E 0 UND" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdd7suu00xdic0788xn2u9h" tipo="COMPRA_NFE" data="2026-11-11" quantidade="102" valor="1125" custoUnitario="11.0294" cfop="5102" nfeNumero="2167644" nfeChave="41261111330623000149550020021676441671266005" emitente="STAMPA FOOD" emitenteCnpj="11330623000149" descricaoNf="QUERO MILHO VERDE LT 1,7 KG" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddjxpl01d1ie07dfmb6wp5" tipo="COMPRA_NFE" data="2026-11-11" quantidade="10.2" valor="131.28" custoUnitario="12.8706" cfop="5910" nfeNumero="2167646" nfeChave="41261111330623000149550020021676461179141460" emitente="STAMPA FOOD" emitenteCnpj="11330623000149" descricaoNf="QUERO MILHO VERDE LT 1,7 KG" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdejfyz01qdic073bw8st39" tipo="COMPRA_NFE" data="2026-11-16" quantidade="45" valor="540" custoUnitario="12" cfop="5102" nfeNumero="113658" nfeChave="41261115508580000108550020001136581197777329" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="MILHO VERDE LATA 6X1,500KG - 5 CXS E 0 UND" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp8001ljs04scux8t5u" nome="MOLHO PIZZA" secao="MATERIA_PRIMA" unidade="KG" ordem="58" estoqueInicial="87" custoMedioInicial="4.2042" estoqueFinal="83.7" custoMedioFinal="4.3548" valorMedio="4.3157" comprasQtd="248" comprasValor="1080" qtdCompras="4">
+    <compras total="4">
+      <compra idLancamento="cmxdbn2bn00g5ic07apj0dk8l" tipo="COMPRA_NFE" data="2026-11-02" quantidade="93" valor="405" custoUnitario="4.3548" cfop="5102" nfeNumero="112390" nfeChave="41261115508580000108550020001123901195997328" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="MOLHO DE TOMATE BAG 3,1KG PREDILECTA - 6 CXS E 0 UND" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdejfzq01qric07qw7ac84j" tipo="COMPRA_NFE" data="2026-11-16" quantidade="62" valor="270" custoUnitario="4.3548" cfop="5102" nfeNumero="113658" nfeChave="41261115508580000108550020001136581197777329" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="MOLHO DE TOMATE BAG 3,1KG PREDILECTA - 4 CXS E 0 UND" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde0wmw01etic076s3btzzu" tipo="COMPRA_NFE" data="2026-11-23" quantidade="46.5" valor="202.5" custoUnitario="4.3548" cfop="5102" nfeNumero="114260" nfeChave="41261115508580000108550020001142601198600326" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="MOLHO DE TOMATE BAG 3,1KG PREDILECTA - 3 CXS E 0 UND" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddqpho01nzie07xzapyqcw" tipo="COMPRA_NFE" data="2026-11-30" quantidade="46.5" valor="202.5" custoUnitario="4.3548" cfop="5102" nfeNumero="114887" nfeChave="41261115508580000108550020001148871199456322" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="MOLHO DE TOMATE BAG 3,1KG PREDILECTA - 3 CXS E 0 UND" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp8001mjs04pllu4091" nome="MOLHO TOMODORO" secao="MATERIA_PRIMA" unidade="KG" ordem="59" estoqueInicial="37.4" custoMedioInicial="10.2399" estoqueFinal="15.3" custoMedioFinal="10.2542" valorMedio="10.2455" comprasQtd="23.8" comprasValor="244.05" qtdCompras="2">
+    <compras total="2">
+      <compra idLancamento="cmxdefy7h01pdic07n3pxtoyn" tipo="COMPRA_NFE" data="2026-11-13" quantidade="10.2" valor="105.23" custoUnitario="10.3167" cfop="5102" nfeNumero="1777576" nfeChave="41261116624530000140550020017775761692361963" emitente="BOCCHI COMERCIO DE SECOS E MOLHADOS LTDA" emitenteCnpj="16624530000140" descricaoNf="EXT.T.FS.TOMADORO.BONARE GOURMET SACHE 1,7KG QTD. 6.00 UN" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddsxos00y7ic075bmephkt" tipo="COMPRA_NFE" data="2026-11-24" quantidade="13.6" valor="138.82" custoUnitario="10.2074" cfop="5102" nfeNumero="1781579" nfeChave="41261116624530000140550020017815791231781220" emitente="BOCCHI COMERCIO DE SECOS E MOLHADOS LTDA" emitenteCnpj="16624530000140" descricaoNf="EXT.T.FS.TOMADORO.BONARE GOURMET SACHE 1,7KG QTD. 8.00 UN" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp8001njs04g2frvou6" nome="MORANGO" secao="MATERIA_PRIMA" unidade="KG" ordem="60" estoqueInicial="0" custoMedioInicial="48.9507" estoqueFinal="4.28" custoMedioFinal="29.812" valorMedio="29.812" comprasQtd="29.25" comprasValor="872" qtdCompras="9">
+    <compras total="9">
+      <compra idLancamento="cmxdbx9x100hbic075p6lwolc" tipo="COMPRA_NFE" data="2026-11-03" quantidade="3" valor="135" custoUnitario="45" cfop="" nfeNumero="756" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="MORANGO" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdd84th00wlie071sqp7x65" tipo="COMPRA_NFE" data="2026-11-06" quantidade="2.85" valor="123" custoUnitario="43.1579" cfop="" nfeNumero="760" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="MORANGO" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdd8i1v00wtie073g6gpfk8" tipo="COMPRA_NFE" data="2026-11-09" quantidade="2.1" valor="70" custoUnitario="33.3333" cfop="" nfeNumero="764" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="MORANGO" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdegat201pnic07rkczru13" tipo="COMPRA_NFE" data="2026-11-13" quantidade="2" valor="70" custoUnitario="35" cfop="" nfeNumero="768" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="MORANGO" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde9dpy009jjj08uhcc7hp9" tipo="COMPRA_NFE" data="2026-11-19" quantidade="3.9" valor="102" custoUnitario="26.1538" cfop="" nfeNumero="776" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="MORANGO" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde1f8e01fjic07vazzusan" tipo="COMPRA_NFE" data="2026-11-23" quantidade="4.1" valor="98" custoUnitario="23.9024" cfop="" nfeNumero="780" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="MORANGO" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddneui01dtie07344hh31m" tipo="COMPRA_NFE" data="2026-11-30" quantidade="5" valor="102" custoUnitario="20.4" cfop="" nfeNumero="787" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="MORANGO" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde5lqp0017jj08x0jn906k" tipo="COMPRA_NFE" data="2026-11-30" quantidade="2.3" valor="50" custoUnitario="21.7391" cfop="5102" nfeNumero="9205985" nfeChave="41261178393592000146558950092059851973176181" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="MORANGO" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddnosl01mpie07ndlavb43" tipo="COMPRA_NFE" data="2026-11-30" quantidade="4" valor="122" custoUnitario="30.5" cfop="5102" nfeNumero="9206007" nfeChave="41261178393592000146558950092060071374808660" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="MORANGO" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp8001ojs04lpgvo90g" nome="MOSTARDA GALÃO" secao="MATERIA_PRIMA" unidade="KG" ordem="61" estoqueInicial="4.9" custoMedioInicial="11.8494" estoqueFinal="4.138" custoMedioFinal="11.8494" valorMedio="11.8494" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp8001pjs04xnrkgfiz" nome="MOSTARDA SACHE" secao="MATERIA_PRIMA" unidade="KG" ordem="62" estoqueInicial="0.402" custoMedioInicial="1.2" estoqueFinal="5.341" custoMedioFinal="30.2778" valorMedio="23.9318" comprasQtd="1.44" comprasValor="43.6" qtdCompras="1">
+    <compras total="1">
+      <compra idLancamento="cmxdeaaol01hdic07b8c73f58" tipo="COMPRA_NFE" data="2026-11-18" quantidade="1.44" valor="43.6" custoUnitario="30.2778" cfop="5102" nfeNumero="190739" nfeChave="41261112097046000150550020001907391841896433" emitente="BEM MAIS ALIMENTOS" emitenteCnpj="12097046000150" descricaoNf="MOSTARDA HEINZ SACHE 144X5GR" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp8001qjs04h7jf5wos" nome="MOLHO PIMENTA SACHE" secao="MATERIA_PRIMA" unidade="KG" ordem="63" estoqueInicial="0" custoMedioInicial="" estoqueFinal="0" custoMedioFinal="" valorMedio="" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp8001rjs047nym6y3h" nome="ÓLEO" secao="MATERIA_PRIMA" unidade="KG" ordem="64" estoqueInicial="12.6" custoMedioInicial="7.7667" estoqueFinal="53.1" custoMedioFinal="8.3022" valorMedio="8.2365" comprasQtd="90" comprasValor="747.2" qtdCompras="5">
+    <compras total="5">
+      <compra idLancamento="cmxdbn2br00g7ic07xmyldp0i" tipo="COMPRA_NFE" data="2026-11-02" quantidade="18" valor="149.8" custoUnitario="8.3222" cfop="5102" nfeNumero="112390" nfeChave="41261115508580000108550020001123901195997328" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="OLEO DE SOJA COCAMAR PET CX 20X900ML - 1 CX COM 20" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdbz0tl00h5ic0850xd5luv" tipo="COMPRA_NFE" data="2026-11-09" quantidade="18" valor="149.8" custoUnitario="8.3222" cfop="5102" nfeNumero="112991" nfeChave="41261115508580000108550020001129911196842328" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="OLEO DE SOJA COCAMAR PET CX 20X900ML - 1 CX COM 20" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdejfyl01q7ic07mg33fmph" tipo="COMPRA_NFE" data="2026-11-16" quantidade="18" valor="149.8" custoUnitario="8.3222" cfop="5102" nfeNumero="113658" nfeChave="41261115508580000108550020001136581197777329" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="OLEO DE SOJA COCAMAR PET CX 20X900ML - 1 CX COM 20" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde0wl801ebic07s3177w3r" tipo="COMPRA_NFE" data="2026-11-23" quantidade="18" valor="149.8" custoUnitario="8.3222" cfop="5102" nfeNumero="114260" nfeChave="41261115508580000108550020001142601198600326" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="OLEO DE SOJA COCAMAR PET CX 20X900ML - 1 CX COM 20" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddqphs01o1ie07xu8ulzqh" tipo="COMPRA_NFE" data="2026-11-30" quantidade="18" valor="148" custoUnitario="8.2222" cfop="5102" nfeNumero="114887" nfeChave="41261115508580000108550020001148871199456322" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="OLEO DE SOJA COCAMAR PET CX 20X900ML - 1 CX COM 20" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp8001sjs043qn50eh4" nome="ORÉGANO" secao="MATERIA_PRIMA" unidade="KG" ordem="65" estoqueInicial="2.94" custoMedioInicial="23.8608" estoqueFinal="1.758" custoMedioFinal="24" valorMedio="23.9311" comprasQtd="3" comprasValor="72" qtdCompras="2">
+    <compras total="2">
+      <compra idLancamento="cmxdegatm01pxic07y7w4sx15" tipo="COMPRA_NFE" data="2026-11-13" quantidade="1" valor="24" custoUnitario="24" cfop="" nfeNumero="768" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="OREGANO" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde1f7t01fdic07g27uxx8x" tipo="COMPRA_NFE" data="2026-11-23" quantidade="2" valor="48" custoUnitario="24" cfop="" nfeNumero="780" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="OREGANO" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp8001tjs04f2ik6qdi" nome="OVOS" secao="MATERIA_PRIMA" unidade="KG" ordem="66" estoqueInicial="32.2" custoMedioInicial="9.3154" estoqueFinal="41.553" custoMedioFinal="9.4476" valorMedio="9.4271" comprasQtd="174.96" comprasValor="1652.96" qtdCompras="9">
+    <compras total="9">
+      <compra idLancamento="cmxdbx9xd00hfic07ckdcv2mq" tipo="COMPRA_NFE" data="2026-11-03" quantidade="19.44" valor="177" custoUnitario="9.1049" cfop="" nfeNumero="756" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="OVOS" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdd84ss00wbie07k55yhfyf" tipo="COMPRA_NFE" data="2026-11-06" quantidade="19.44" valor="187" custoUnitario="9.6193" cfop="" nfeNumero="760" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="OVO" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdd8i2a00wzie07eod5ibg7" tipo="COMPRA_NFE" data="2026-11-09" quantidade="19.44" valor="187" custoUnitario="9.6193" cfop="" nfeNumero="764" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="OVO" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdegat601ppic07tiyg3knw" tipo="COMPRA_NFE" data="2026-11-13" quantidade="19.44" valor="187" custoUnitario="9.6193" cfop="" nfeNumero="768" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="OVOS" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde9dpp009fjj081st807x0" tipo="COMPRA_NFE" data="2026-11-19" quantidade="19.44" valor="182" custoUnitario="9.3621" cfop="" nfeNumero="776" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="OVO" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde1f7m01fbic0796abf02v" tipo="COMPRA_NFE" data="2026-11-23" quantidade="19.44" valor="182" custoUnitario="9.3621" cfop="" nfeNumero="780" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="OVO" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddnorc01m7ie07sdsbtcy5" tipo="COMPRA_NFE" data="2026-11-30" quantidade="19.44" valor="181.95" custoUnitario="9.3596" cfop="5102" nfeNumero="9206007" nfeChave="41261178393592000146558950092060071374808660" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="OVO" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddnevq01e7ie07r005l8fz" tipo="COMPRA_NFE" data="2026-11-30" quantidade="19.44" valor="182" custoUnitario="9.3621" cfop="" nfeNumero="787" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="OVO" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde5lq6000zjj085dfn6a6i" tipo="COMPRA_NFE" data="2026-11-30" quantidade="19.44" valor="187.01" custoUnitario="9.6199" cfop="5102" nfeNumero="9205985" nfeChave="41261178393592000146558950092059851973176181" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="OVO" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp8001ujs04xcojkhco" nome="PALMITO" secao="MATERIA_PRIMA" unidade="KG" ordem="67" estoqueInicial="53.795" custoMedioInicial="20.6481" estoqueFinal="21.6" custoMedioFinal="20.6481" valorMedio="20.6481" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp8001vjs04z9dt4f7w" nome="PEPPERONI" secao="MATERIA_PRIMA" unidade="KG" ordem="68" estoqueInicial="2.46" custoMedioInicial="53.98" estoqueFinal="4.15" custoMedioFinal="53.98" valorMedio="53.98" comprasQtd="13" comprasValor="701.74" qtdCompras="5">
+    <compras total="5">
+      <compra idLancamento="cmxdbn2b100ftic07rhcwsmyk" tipo="COMPRA_NFE" data="2026-11-02" quantidade="3" valor="161.94" custoUnitario="53.98" cfop="5102" nfeNumero="112390" nfeChave="41261115508580000108550020001123901195997328" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="PEPERONI FATIADO JULIATTO PCT 500G - 1 CX COM 6" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdbz0uk00hfic084sbwwros" tipo="COMPRA_NFE" data="2026-11-09" quantidade="1" valor="53.98" custoUnitario="53.98" cfop="5102" nfeNumero="112991" nfeChave="41261115508580000108550020001129911196842328" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="PEPERONI FATIADO JULIATTO PCT 500G - 1 CX COM 2" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdejfzu01qtic0747ld93bj" tipo="COMPRA_NFE" data="2026-11-16" quantidade="3" valor="161.94" custoUnitario="53.98" cfop="5102" nfeNumero="113658" nfeChave="41261115508580000108550020001136581197777329" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="PEPERONI FATIADO JULIATTO PCT 500G - 1 CX COM 6" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde0wme01enic07iyyrbhy2" tipo="COMPRA_NFE" data="2026-11-23" quantidade="3" valor="161.94" custoUnitario="53.98" cfop="5102" nfeNumero="114260" nfeChave="41261115508580000108550020001142601198600326" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="PEPERONI FATIADO JULIATTO PCT 500G - 1 CX COM 6" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddqpgh01nhie07ieoplbb3" tipo="COMPRA_NFE" data="2026-11-30" quantidade="3" valor="161.94" custoUnitario="53.98" cfop="5102" nfeNumero="114887" nfeChave="41261115508580000108550020001148871199456322" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="PEPERONI FATIADO JULIATTO PCT 500G - 1 CX COM 6" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp8001wjs04r2vrb68s" nome="PÊSSEGO EM CALDA" secao="MATERIA_PRIMA" unidade="KG" ordem="69" estoqueInicial="11.18" custoMedioInicial="19.094" estoqueFinal="7.74" custoMedioFinal="19.094" valorMedio="19.094" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp8001xjs04y6dsuovm" nome="PIMENTA CALABRESA" secao="MATERIA_PRIMA" unidade="KG" ordem="70" estoqueInicial="1.52" custoMedioInicial="27" estoqueFinal="1.392" custoMedioFinal="27" valorMedio="27" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp8001yjs04i8yiro08" nome="PIMENTÃO VERDE" secao="MATERIA_PRIMA" unidade="KG" ordem="71" estoqueInicial="0.67" custoMedioInicial="12.2129" estoqueFinal="2.275" custoMedioFinal="16.1765" valorMedio="15.821" comprasQtd="6.8" comprasValor="110" qtdCompras="7">
+    <compras total="7">
+      <compra idLancamento="cmxdbx9wd00h3ic07fbm7594a" tipo="COMPRA_NFE" data="2026-11-03" quantidade="0.45" valor="15" custoUnitario="33.3333" cfop="" nfeNumero="756" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="PIMENTAO" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdd84tc00wjie07k5su0wka" tipo="COMPRA_NFE" data="2026-11-06" quantidade="1.1" valor="15" custoUnitario="13.6364" cfop="" nfeNumero="760" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="PIMENTAO" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde9dq9009pjj08f5sagqgy" tipo="COMPRA_NFE" data="2026-11-19" quantidade="0.9" valor="15" custoUnitario="16.6667" cfop="" nfeNumero="776" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="PIMENTAO" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde1f7z01ffic074hcy27rp" tipo="COMPRA_NFE" data="2026-11-23" quantidade="1" valor="15" custoUnitario="15" cfop="" nfeNumero="780" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="PIMENTAO" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddnevv01e9ie07lzvf2mfj" tipo="COMPRA_NFE" data="2026-11-30" quantidade="1.15" valor="17.5" custoUnitario="15.2174" cfop="" nfeNumero="787" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="PIMENTAO" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde5lr3001djj08pb6nlk3x" tipo="COMPRA_NFE" data="2026-11-30" quantidade="1.2" valor="15" custoUnitario="12.5" cfop="5102" nfeNumero="9205985" nfeChave="41261178393592000146558950092059851973176181" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="PIMENTAO" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddnorh01m9ie07s23x864a" tipo="COMPRA_NFE" data="2026-11-30" quantidade="1" valor="17.5" custoUnitario="17.5" cfop="5102" nfeNumero="9206007" nfeChave="41261178393592000146558950092060071374808660" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="PIMENTAO" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp8001zjs04bmh6dz04" nome="PASTA DE ALHO" secao="MATERIA_PRIMA" unidade="KG" ordem="72" estoqueInicial="0" custoMedioInicial="21.6348" estoqueFinal="0" custoMedioFinal="" valorMedio="21.6348" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp80020js047u6xtyl8" nome="PRESUNTO" secao="MATERIA_PRIMA" unidade="KG" ordem="73" estoqueInicial="26.8" custoMedioInicial="16.4994" estoqueFinal="26.97" custoMedioFinal="16.4999" valorMedio="16.4998" comprasQtd="93.858" comprasValor="1548.65" qtdCompras="5">
+    <compras total="5">
+      <compra idLancamento="cmxdbn2bg00g1ic07lvx0f6vh" tipo="COMPRA_NFE" data="2026-11-02" quantidade="15.683" valor="258.77" custoUnitario="16.5" cfop="5102" nfeNumero="112390" nfeChave="41261115508580000108550020001123901195997328" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="APRESUNTADO FRIMESA -" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdbz0ss00gxic08a3qydrfz" tipo="COMPRA_NFE" data="2026-11-09" quantidade="31.571" valor="520.92" custoUnitario="16.5" cfop="5102" nfeNumero="112991" nfeChave="41261115508580000108550020001129911196842328" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="APRESUNTADO FRIMESA -" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdejg0e01r3ic07b4ft6j00" tipo="COMPRA_NFE" data="2026-11-16" quantidade="15.668" valor="258.52" custoUnitario="16.4999" cfop="5102" nfeNumero="113658" nfeChave="41261115508580000108550020001136581197777329" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="APRESUNTADO FRIMESA -" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde0wm801elic07xpi0rdpu" tipo="COMPRA_NFE" data="2026-11-23" quantidade="15.708" valor="259.18" custoUnitario="16.4999" cfop="5102" nfeNumero="114260" nfeChave="41261115508580000108550020001142601198600326" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="APRESUNTADO FRIMESA -" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddqphj01nxie070fh75hqt" tipo="COMPRA_NFE" data="2026-11-30" quantidade="15.228" valor="251.26" custoUnitario="16.4999" cfop="5102" nfeNumero="114887" nfeChave="41261115508580000108550020001148871199456322" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="APRESUNTADO FRIMESA -" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp80021js04s907xi89" nome="QUEIJO CATUPIRY" secao="MATERIA_PRIMA" unidade="KG" ordem="74" estoqueInicial="29.7" custoMedioInicial="24.7889" estoqueFinal="108.95" custoMedioFinal="24.8" valorMedio="24.7991" comprasQtd="345" comprasValor="8556" qtdCompras="5">
+    <compras total="5">
+      <compra idLancamento="cmxdblyws0005ic087jmo8phg" tipo="COMPRA_NFE" data="2026-11-02" quantidade="75" valor="1860" custoUnitario="24.8" cfop="5102" nfeNumero="9417" nfeChave="41261100084369000120550030000094171213325130" emitente="LOCATELLI" emitenteCnpj="00084369000120" descricaoNf="REQUEIJAO CREMOSO PURO SOFFICE - 1,5 KG" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdc08lj000fie07n0zjgyv7" tipo="COMPRA_NFE" data="2026-11-09" quantidade="60" valor="1488" custoUnitario="24.8" cfop="5102" nfeNumero="9590" nfeChave="41261100084369000120550030000095901213326930" emitente="LOCATELLI" emitenteCnpj="00084369000120" descricaoNf="REQUEIJAO CREMOSO PURO SOFFICE - 1,5 KG" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde6kf2001njj08bq4d9qlb" tipo="COMPRA_NFE" data="2026-11-16" quantidade="75" valor="1860" custoUnitario="24.8" cfop="5102" nfeNumero="123966" nfeChave="41261132127738000100550010001239661001490246" emitente="FOLLADOR E GARCIA DISTRIBUIDORA DE LACTEOS LTDA" emitenteCnpj="32127738000100" descricaoNf="REQUEIJAO CREMOSO SOFFICE 1,535 kg" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddtr0t00yfic07ovy30mvz" tipo="COMPRA_NFE" data="2026-11-24" quantidade="75" valor="1860" custoUnitario="24.8" cfop="5102" nfeNumero="10017" nfeChave="41261100084369000120550030000100171213331352" emitente="LOCATELLI" emitenteCnpj="00084369000120" descricaoNf="REQUEIJAO CREMOSO PURO SOFFICE - 1,5 KG" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddo3mk01mtie076s0nqysh" tipo="COMPRA_NFE" data="2026-11-30" quantidade="60" valor="1488" custoUnitario="24.8" cfop="5102" nfeNumero="10154" nfeChave="41261100084369000120550030000101541213332781" emitente="LOCATELLI" emitenteCnpj="00084369000120" descricaoNf="REQUEIJAO CREMOSO PURO SOFFICE - 1,5 KG" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp80022js04z9svmsnn" nome="QUEIJO CHEDDAR" secao="MATERIA_PRIMA" unidade="KG" ordem="75" estoqueInicial="18.595" custoMedioInicial="41.3692" estoqueFinal="14.6" custoMedioFinal="33.5483" valorMedio="36.6574" comprasQtd="28.18" comprasValor="945.39" qtdCompras="4">
+    <compras total="4">
+      <compra idLancamento="cmxdc4w2z000rie07aykhackz" tipo="COMPRA_NFE" data="2026-11-06" quantidade="6" valor="194.85" custoUnitario="32.475" cfop="5405" nfeNumero="327756" nfeChave="41261124782106000152550010003277561188173241" emitente="Lumar" emitenteCnpj="24782106000152" descricaoNf="REQUEIJAO CUL.CHEDDAR BIS.400 G - 0293" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdc5nyz000tie07wizaqzxt" tipo="COMPRA_NFE" data="2026-11-10" quantidade="4" valor="129.9" custoUnitario="32.475" cfop="5405" nfeNumero="328003" nfeChave="41261124782106000152550010003280031429541823" emitente="Lumar" emitenteCnpj="24782106000152" descricaoNf="REQUEIJAO CUL.CHEDDAR BIS.400 G - 0293" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde9q2401h5ic076ezk002o" tipo="COMPRA_NFE" data="2026-11-16" quantidade="12.12" valor="413.76" custoUnitario="34.1386" cfop="5102" nfeNumero="328738" nfeChave="41261124782106000152550010003287381518009837" emitente="Lumar" emitenteCnpj="24782106000152" descricaoNf="REQUEIJAO CULINARIO CHEDDAR BIS 1,01 KG -2655" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddt97h0001jj0877b319xc" tipo="COMPRA_NFE" data="2026-11-24" quantidade="6.06" valor="206.88" custoUnitario="34.1386" cfop="5102" nfeNumero="329540" nfeChave="41261124782106000152550010003295401984169692" emitente="Lumar" emitenteCnpj="24782106000152" descricaoNf="REQUEIJAO CULINARIO CHEDDAR BIS 1,01 KG -2655" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp80023js04tsbn700c" nome="QUEIJO GORGONZOLA" secao="MATERIA_PRIMA" unidade="KG" ordem="76" estoqueInicial="1.4" custoMedioInicial="48.9439" estoqueFinal="1.325" custoMedioFinal="48.9002" valorMedio="48.9174" comprasQtd="2.155" comprasValor="105.38" qtdCompras="2">
+    <compras total="2">
+      <compra idLancamento="cmxdbz0u600hbic081ih8kdr0" tipo="COMPRA_NFE" data="2026-11-09" quantidade="1.075" valor="52.57" custoUnitario="48.9023" cfop="5102" nfeNumero="112991" nfeChave="41261115508580000108550020001129911196842328" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="GORGONZOLA BURITIS CUNHA -" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdejg0a01r1ic07zio9wuff" tipo="COMPRA_NFE" data="2026-11-16" quantidade="1.08" valor="52.81" custoUnitario="48.8981" cfop="5102" nfeNumero="113658" nfeChave="41261115508580000108550020001136581197777329" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="GORGONZOLA BURITIS CUNHA - 1 CX COM 1,08" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp80024js0406bdtau2" nome="QUEIJO MUSSARELA" secao="MATERIA_PRIMA" unidade="KG" ordem="77" estoqueInicial="90.1" custoMedioInicial="28.0936" estoqueFinal="544.5" custoMedioFinal="26.9642" valorMedio="27.0399" comprasQtd="1254.072" comprasValor="33815.07" qtdCompras="9">
+    <compras total="9">
+      <compra idLancamento="cmxdblywp0003ic08thk9ehz1" tipo="COMPRA_NFE" data="2026-11-02" quantidade="48.8" valor="1354.2" custoUnitario="27.75" cfop="5102" nfeNumero="9417" nfeChave="41261100084369000120550030000094171213325130" emitente="LOCATELLI" emitenteCnpj="00084369000120" descricaoNf="MUSSARELA SEBERI 4KG" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdc08ku0005ie077hyaekc1" tipo="COMPRA_NFE" data="2026-11-09" quantidade="48.9" valor="1327.64" custoUnitario="27.1501" cfop="5102" nfeNumero="9590" nfeChave="41261100084369000120550030000095901213326930" emitente="LOCATELLI" emitenteCnpj="00084369000120" descricaoNf="MUSSARELA SEBERI 4KG" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdbz0ud00hdic085c1ms5y9" tipo="COMPRA_NFE" data="2026-11-09" quantidade="296.5" valor="8064.8" custoUnitario="27.2" cfop="5102" nfeNumero="112991" nfeChave="41261115508580000108550020001129911196842328" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="MUSSARELA DI PAULA INT KG -" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde7cv001gtic07nxjubiwv" tipo="COMPRA_NFE" data="2026-11-16" quantidade="96.5" valor="2619.98" custoUnitario="27.1501" cfop="5102" nfeNumero="9773" nfeChave="41261100084369000120550030000097731213328836" emitente="LOCATELLI" emitenteCnpj="00084369000120" descricaoNf="MUSSARELA SEBERI 4KG" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdejg0601qzic07fz7tbojl" tipo="COMPRA_NFE" data="2026-11-16" quantidade="245.9" valor="6663.89" custoUnitario="27.1" cfop="5102" nfeNumero="113658" nfeChave="41261115508580000108550020001136581197777329" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="MUSSARELA DI PAULA INT KG -" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde0wn901exic07ocnxv4l2" tipo="COMPRA_NFE" data="2026-11-23" quantidade="172.5" valor="4657.5" custoUnitario="27" cfop="5102" nfeNumero="114260" nfeChave="41261115508580000108550020001142601198600326" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="MUSSARELA DI PAULA INT KG -" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxden9d801rzic07eck0xsy0" tipo="COMPRA_NFE" data="2026-11-24" quantidade="148.872" valor="3945.11" custoUnitario="26.5" cfop="6101" nfeNumero="141385" nfeChave="42261100314794000672550010001413851004806191" emitente="LACTOVALE - GASPAR" emitenteCnpj="00314794000672" descricaoNf="QUEIJO MUSSARELA INTEIRO (M4) FD" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddqpgv01nnie07e58a1jx4" tipo="COMPRA_NFE" data="2026-11-30" quantidade="147" valor="3880.8" custoUnitario="26.4" cfop="5102" nfeNumero="114887" nfeChave="41261115508580000108550020001148871199456322" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="MUSSARELA DI PAULA INT KG - 36 CXS E 3 UNDS" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddo3my01mzie07ljcieihz" tipo="COMPRA_NFE" data="2026-11-30" quantidade="49.1" valor="1301.15" custoUnitario="26.5" cfop="5102" nfeNumero="10154" nfeChave="41261100084369000120550030000101541213332781" emitente="LOCATELLI" emitenteCnpj="00084369000120" descricaoNf="MUSSARELA SEBERI 4KG" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp80025js04s1jvqhnt" nome="QUEIJO CREAM CHEESE" secao="MATERIA_PRIMA" unidade="KG" ordem="78" estoqueInicial="4.59" custoMedioInicial="39.6361" estoqueFinal="11.29" custoMedioFinal="41.387" valorMedio="41.2626" comprasQtd="60" comprasValor="2483.22" qtdCompras="5">
+    <compras total="5">
+      <compra idLancamento="cmxdbo5dn000dic08er2szn5f" tipo="COMPRA_NFE" data="2026-11-02" quantidade="12" valor="491.78" custoUnitario="40.9817" cfop="5102" nfeNumero="1797900" nfeChave="41261105037980000382550020017979001095916279" emitente="S.O.S ALIMENTOS E TRANSPORTES LTDA" emitenteCnpj="05037980000382" descricaoNf="CREAM CHEESE BISNAGA PHILADELPHIA 1,5KG" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdby6pk00hpic070u7w5sgz" tipo="COMPRA_NFE" data="2026-11-08" quantidade="12" valor="491.78" custoUnitario="40.9817" cfop="5102" nfeNumero="1803395" nfeChave="41261105037980000382550020018033951096169089" emitente="S.O.S ALIMENTOS E TRANSPORTES LTDA" emitenteCnpj="05037980000382" descricaoNf="CREAM CHEESE BISNAGA PHILADELPHIA 1,5KG" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde8r0401h3ic077f2vwvny" tipo="COMPRA_NFE" data="2026-11-15" quantidade="12" valor="491.78" custoUnitario="40.9817" cfop="5102" nfeNumero="1809592" nfeChave="41261105037980000382550020018095921096440315" emitente="S.O.S ALIMENTOS E TRANSPORTES LTDA" emitenteCnpj="05037980000382" descricaoNf="CREAM CHEESE BISNAGA PHILADELPHIA 1,5KG" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdduovk0003jj0861kixua3" tipo="COMPRA_NFE" data="2026-11-22" quantidade="12" valor="491.78" custoUnitario="40.9817" cfop="5102" nfeNumero="1815122" nfeChave="41261105037980000382550020018151221096699733" emitente="S.O.S ALIMENTOS E TRANSPORTES LTDA" emitenteCnpj="05037980000382" descricaoNf="CREAM CHEESE BISNAGA PHILADELPHIA 1,5KG" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddoyc700y1ic07hat69aee" tipo="COMPRA_NFE" data="2026-11-29" quantidade="12" valor="516.1" custoUnitario="43.0083" cfop="5102" nfeNumero="1821633" nfeChave="41261105037980000382550020018216331097019171" emitente="S.O.S ALIMENTOS E TRANSPORTES LTDA" emitenteCnpj="05037980000382" descricaoNf="CREAM CHEESE BISNAGA PHILADELPHIA 1,5KG" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp80026js04lwp45aqd" nome="QUEIJO PARMESÃO" secao="MATERIA_PRIMA" unidade="KG" ordem="79" estoqueInicial="24.22" custoMedioInicial="33.2569" estoqueFinal="20.73" custoMedioFinal="32" valorMedio="32.5513" comprasQtd="31" comprasValor="992" qtdCompras="5">
+    <compras total="5">
+      <compra idLancamento="cmxdblywl0001ic087p5wsxmz" tipo="COMPRA_NFE" data="2026-11-02" quantidade="5.9" valor="188.8" custoUnitario="32" cfop="5102" nfeNumero="9417" nfeChave="41261100084369000120550030000094171213325130" emitente="LOCATELLI" emitenteCnpj="00084369000120" descricaoNf="(LAT) QUEIJO PARMESAO DI PAULA 5 KG" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdc08kl0003ie07gvdjjuno" tipo="COMPRA_NFE" data="2026-11-09" quantidade="6.2" valor="198.4" custoUnitario="32" cfop="5102" nfeNumero="9590" nfeChave="41261100084369000120550030000095901213326930" emitente="LOCATELLI" emitenteCnpj="00084369000120" descricaoNf="(LAT) QUEIJO PARMESAO DI PAULA 5 KG" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde7cv701gvic07dnwwq91z" tipo="COMPRA_NFE" data="2026-11-16" quantidade="6.4" valor="204.8" custoUnitario="32" cfop="5102" nfeNumero="9773" nfeChave="41261100084369000120550030000097731213328836" emitente="LOCATELLI" emitenteCnpj="00084369000120" descricaoNf="(LAT) QUEIJO PARMESAO DI PAULA 5 KG" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddtr0f00ybic07cpmdmdyu" tipo="COMPRA_NFE" data="2026-11-24" quantidade="6.1" valor="195.2" custoUnitario="32" cfop="5102" nfeNumero="10017" nfeChave="41261100084369000120550030000100171213331352" emitente="LOCATELLI" emitenteCnpj="00084369000120" descricaoNf="(LAT) QUEIJO PARMESAO DI PAULA 5 KG" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddo3mp01mvie072pe9akel" tipo="COMPRA_NFE" data="2026-11-30" quantidade="6.4" valor="204.8" custoUnitario="32" cfop="5102" nfeNumero="10154" nfeChave="41261100084369000120550030000101541213332781" emitente="LOCATELLI" emitenteCnpj="00084369000120" descricaoNf="(LAT) QUEIJO PARMESAO DI PAULA 5 KG" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp80027js04bbvireyp" nome="QUEIJO PROVOLONE" secao="MATERIA_PRIMA" unidade="KG" ordem="80" estoqueInicial="24.13" custoMedioInicial="34" estoqueFinal="11.07" custoMedioFinal="33.7865" valorMedio="33.9031" comprasQtd="20.05" comprasValor="677.42" qtdCompras="5">
+    <compras total="5">
+      <compra idLancamento="cmxdbn2ax00fric07nfnlhuzy" tipo="COMPRA_NFE" data="2026-11-02" quantidade="2.89" valor="98.26" custoUnitario="34" cfop="5102" nfeNumero="112390" nfeChave="41261115508580000108550020001123901195997328" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="PROVOLONE MATAUROS -" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdbz0tz00h9ic08hykkrh19" tipo="COMPRA_NFE" data="2026-11-09" quantidade="4.265" valor="145.01" custoUnitario="34" cfop="5102" nfeNumero="112991" nfeChave="41261115508580000108550020001129911196842328" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="PROVOLONE LAURITA 4X4,1KG -" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdejg0201qxic07oo0u7ri1" tipo="COMPRA_NFE" data="2026-11-16" quantidade="4.38" valor="148.92" custoUnitario="34" cfop="5102" nfeNumero="113658" nfeChave="41261115508580000108550020001136581197777329" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="PROVOLONE LAURITA 4X4,1KG -" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde0wnf01ezic079iwz9x7u" tipo="COMPRA_NFE" data="2026-11-23" quantidade="4.23" valor="143.82" custoUnitario="34" cfop="5102" nfeNumero="114260" nfeChave="41261115508580000108550020001142601198600326" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="PROVOLONE LAURITA 4X4,1KG -" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddqph601nrie07f7oqjsda" tipo="COMPRA_NFE" data="2026-11-30" quantidade="4.285" valor="141.41" custoUnitario="33.0012" cfop="5102" nfeNumero="114887" nfeChave="41261115508580000108550020001148871199456322" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="PROVOLONE LAURITA 4X4,1KG -" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp80028js04pzmgupbn" nome="QUEIJO RICOTA" secao="MATERIA_PRIMA" unidade="KG" ordem="81" estoqueInicial="3.7" custoMedioInicial="10.2137" estoqueFinal="3.395" custoMedioFinal="9.4" valorMedio="9.7421" comprasQtd="5.1" comprasValor="47.94" qtdCompras="2">
+    <compras total="2">
+      <compra idLancamento="cmxdbz0te00h3ic08ut4cgktf" tipo="COMPRA_NFE" data="2026-11-09" quantidade="2.58" valor="24.25" custoUnitario="9.3992" cfop="5102" nfeNumero="112991" nfeChave="41261115508580000108550020001129911196842328" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="RICOTA DI PAULA PEQUENA 300GR -" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdejfze01qlic0716iv3zmy" tipo="COMPRA_NFE" data="2026-11-16" quantidade="2.52" valor="23.69" custoUnitario="9.4008" cfop="5102" nfeNumero="113658" nfeChave="41261115508580000108550020001136581197777329" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="RICOTA DI PAULA PEQUENA 300GR - 1 CX COM 2,52" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp80029js04idxjz1tt" nome="RÚCULA" secao="MATERIA_PRIMA" unidade="KG" ordem="82" estoqueInicial="2.75" custoMedioInicial="20.3077" estoqueFinal="0.944" custoMedioFinal="10.9757" valorMedio="12.8837" comprasQtd="10.7" comprasValor="117.44" qtdCompras="8">
+    <compras total="8">
+      <compra idLancamento="cmxdbx9xj00hhic07gy84f8ll" tipo="COMPRA_NFE" data="2026-11-03" quantidade="0.7" valor="16.2" custoUnitario="23.1429" cfop="" nfeNumero="756" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="RUCULA" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdd84t600whie079en3siko" tipo="COMPRA_NFE" data="2026-11-06" quantidade="0.85" valor="16.2" custoUnitario="19.0588" cfop="" nfeNumero="760" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="RUCULA" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdd8i2000wvie07e6w1ai3h" tipo="COMPRA_NFE" data="2026-11-09" quantidade="0.85" valor="16.2" custoUnitario="19.0588" cfop="" nfeNumero="764" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="RUCULA" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde9dqn009xjj08fmpozv27" tipo="COMPRA_NFE" data="2026-11-19" quantidade="5.5" valor="12.15" custoUnitario="2.2091" cfop="" nfeNumero="776" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="RUCULA" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde1f7301f7ic07m09t9xt6" tipo="COMPRA_NFE" data="2026-11-23" quantidade="0.6" valor="12.15" custoUnitario="20.25" cfop="" nfeNumero="780" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="RUCULA" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddnor701m5ie07kk1l6kxk" tipo="COMPRA_NFE" data="2026-11-30" quantidade="0.65" valor="12.14" custoUnitario="18.6769" cfop="5102" nfeNumero="9206007" nfeChave="41261178393592000146558950092060071374808660" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="RUCULA" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddneuw01dxie07zxh6tssq" tipo="COMPRA_NFE" data="2026-11-30" quantidade="0.95" valor="20.25" custoUnitario="21.3158" cfop="" nfeNumero="787" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="RUCULA" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde5lqu0019jj08rhiu35rp" tipo="COMPRA_NFE" data="2026-11-30" quantidade="0.6" valor="12.15" custoUnitario="20.25" cfop="5102" nfeNumero="9205985" nfeChave="41261178393592000146558950092059851973176181" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="RUCULA" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp8002ajs049shxi5tv" nome="SAL" secao="MATERIA_PRIMA" unidade="KG" ordem="83" estoqueInicial="22.85" custoMedioInicial="1.59" estoqueFinal="108" custoMedioFinal="1.59" valorMedio="1.59" comprasQtd="120" comprasValor="190.8" qtdCompras="4">
+    <compras total="4">
+      <compra idLancamento="cmxdbn2b500fvic07uze3rma3" tipo="COMPRA_NFE" data="2026-11-02" quantidade="30" valor="47.7" custoUnitario="1.59" cfop="5102" nfeNumero="112390" nfeChave="41261115508580000108550020001123901195997328" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="SAL DE COZINHA MARFIN PCT 30X1KG -" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdejg0r01r9ic071izbeica" tipo="COMPRA_NFE" data="2026-11-16" quantidade="30" valor="47.7" custoUnitario="1.59" cfop="5102" nfeNumero="113658" nfeChave="41261115508580000108550020001136581197777329" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="SAL DE COZINHA MARFIN PCT 30X1KG - 1 CX COM 30" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde0wmq01eric07i5ofvxkk" tipo="COMPRA_NFE" data="2026-11-23" quantidade="30" valor="47.7" custoUnitario="1.59" cfop="5102" nfeNumero="114260" nfeChave="41261115508580000108550020001142601198600326" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="SAL DE COZINHA MARFIN PCT 30X1KG - 1 CX COM 30" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddqpgm01njie078vsr4of0" tipo="COMPRA_NFE" data="2026-11-30" quantidade="30" valor="47.7" custoUnitario="1.59" cfop="5102" nfeNumero="114887" nfeChave="41261115508580000108550020001148871199456322" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="SAL DE COZINHA MARFIN PCT 30X1KG - 1 CX COM 30" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp8002bjs04t7w2xwn0" nome="SALAME ITALIANO" secao="MATERIA_PRIMA" unidade="KG" ordem="84" estoqueInicial="0.4" custoMedioInicial="73.6612" estoqueFinal="0" custoMedioFinal="" valorMedio="73.6612" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp8002cjs04scypb3tv" nome="SÊMOLA" secao="MATERIA_PRIMA" unidade="KG" ordem="85" estoqueInicial="35" custoMedioInicial="12.732" estoqueFinal="4" custoMedioFinal="12.732" valorMedio="12.732" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp8002djs04a96olmbq" nome="TEMPERO COMPLETO" secao="MATERIA_PRIMA" unidade="KG" ordem="86" estoqueInicial="1.14" custoMedioInicial="14.5" estoqueFinal="0.4" custoMedioFinal="14.5" valorMedio="14.5" comprasQtd="1.6" comprasValor="23.2" qtdCompras="2">
+    <compras total="2">
+      <compra idLancamento="cmxdbx9xp00hjic07imtn9uor" tipo="COMPRA_NFE" data="2026-11-03" quantidade="0.8" valor="11.6" custoUnitario="14.5" cfop="" nfeNumero="756" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="TEMPERO COMPLETO" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde5lpq000rjj08h4z2bx31" tipo="COMPRA_NFE" data="2026-11-30" quantidade="0.8" valor="11.6" custoUnitario="14.5" cfop="5102" nfeNumero="9205985" nfeChave="41261178393592000146558950092059851973176181" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="TEMPERO COMPLETO" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp8002ejs04k7t0mmv8" nome="TOMATE" secao="MATERIA_PRIMA" unidade="KG" ordem="87" estoqueInicial="46.75" custoMedioInicial="14.1914" estoqueFinal="38.85" custoMedioFinal="16.3168" valorMedio="15.9686" comprasQtd="238.65" comprasValor="3894" qtdCompras="9">
+    <compras total="9">
+      <compra idLancamento="cmxdbx9vx00gzic079m8x2bwq" tipo="COMPRA_NFE" data="2026-11-03" quantidade="20" valor="307" custoUnitario="15.35" cfop="" nfeNumero="756" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="TOMATE" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdd84sg00w7ie07ucfx8ig0" tipo="COMPRA_NFE" data="2026-11-06" quantidade="20" valor="327" custoUnitario="16.35" cfop="" nfeNumero="760" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="TOMATE" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdd8i2500wxie077evvjjyt" tipo="COMPRA_NFE" data="2026-11-09" quantidade="20" valor="385" custoUnitario="19.25" cfop="" nfeNumero="764" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="TOMATE" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdegasy01plic07pzh6tttc" tipo="COMPRA_NFE" data="2026-11-13" quantidade="39.9" valor="680" custoUnitario="17.0426" cfop="" nfeNumero="768" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="TOMATE" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde9dqc009rjj082f9vtrbc" tipo="COMPRA_NFE" data="2026-11-19" quantidade="19.8" valor="287" custoUnitario="14.4949" cfop="" nfeNumero="776" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="TOMATE" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde1f6p01f3ic07ul56px6o" tipo="COMPRA_NFE" data="2026-11-23" quantidade="20" valor="307" custoUnitario="15.35" cfop="" nfeNumero="780" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="TOMATE" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddnor201m3ie07g960eucw" tipo="COMPRA_NFE" data="2026-11-30" quantidade="20" valor="307" custoUnitario="15.35" cfop="5102" nfeNumero="9206007" nfeChave="41261178393592000146558950092060071374808660" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="TOMATE" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddneur01dvie07r1p9bb46" tipo="COMPRA_NFE" data="2026-11-30" quantidade="38.95" valor="644" custoUnitario="16.534" cfop="" nfeNumero="787" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="TOMATE" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde5lqj0015jj08db63e2rb" tipo="COMPRA_NFE" data="2026-11-30" quantidade="40" valor="650" custoUnitario="16.25" cfop="5102" nfeNumero="9205985" nfeChave="41261178393592000146558950092059851973176181" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="TOMATE" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp8002fjs04vwzl3qov" nome="TOMATE SECO" secao="MATERIA_PRIMA" unidade="KG" ordem="88" estoqueInicial="1.4" custoMedioInicial="13.6073" estoqueFinal="2.108" custoMedioFinal="18.9286" valorMedio="17.5983" comprasQtd="4.2" comprasValor="79.5" qtdCompras="2">
+    <compras total="2">
+      <compra idLancamento="cmxdbz0ts00h7ic08j5l3h6sg" tipo="COMPRA_NFE" data="2026-11-09" quantidade="2.8" valor="53" custoUnitario="18.9286" cfop="5102" nfeNumero="112991" nfeChave="41261115508580000108550020001129911196842328" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="TOMATE SECO 4X2,00KG - 1 CX COM 2" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdejg0i01r5ic07gkkrvyu5" tipo="COMPRA_NFE" data="2026-11-16" quantidade="1.4" valor="26.5" custoUnitario="18.9286" cfop="5102" nfeNumero="113658" nfeChave="41261115508580000108550020001136581197777329" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="TOMATE SECO 4X2,00KG - 1 CX COM 1" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp8002gjs04gd7nopf5" nome="TOMATE CEREJA" secao="MATERIA_PRIMA" unidade="KG" ordem="89" estoqueInicial="0" custoMedioInicial="20.9174" estoqueFinal="2.416" custoMedioFinal="33.6129" valorMedio="33.6129" comprasQtd="3.1" comprasValor="104.2" qtdCompras="4">
+    <compras total="4">
+      <compra idLancamento="cmxdd84t200wfie072oqocam8" tipo="COMPRA_NFE" data="2026-11-06" quantidade="0.5" valor="16.2" custoUnitario="32.4" cfop="" nfeNumero="760" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="TOMATE CEREJA" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde1f7f01f9ic07jawcqbjc" tipo="COMPRA_NFE" data="2026-11-23" quantidade="1.1" valor="36.4" custoUnitario="33.0909" cfop="" nfeNumero="780" nfeChave="" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="TOMATE CEREJA" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde5lr7001fjj08dm3ahab4" tipo="COMPRA_NFE" data="2026-11-30" quantidade="0.75" valor="24.3" custoUnitario="32.4" cfop="5102" nfeNumero="9205985" nfeChave="41261178393592000146558950092059851973176181" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="TOMATE CEREJA" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddnorw01mfie07c5xa1y1e" tipo="COMPRA_NFE" data="2026-11-30" quantidade="0.75" valor="27.3" custoUnitario="36.4" cfop="5102" nfeNumero="9206007" nfeChave="41261178393592000146558950092060071374808660" emitente="MJ HORTIFRUTI" emitenteCnpj="46233408000104" descricaoNf="TOMATE CEREJA" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp8002hjs04zwx69rrg" nome="UVA PASSAS" secao="MATERIA_PRIMA" unidade="KG" ordem="90" estoqueInicial="0" custoMedioInicial="" estoqueFinal="0" custoMedioFinal="" valorMedio="" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp8002ijs04ap7ho5ak" nome="VINAGRE" secao="MATERIA_PRIMA" unidade="KG" ordem="91" estoqueInicial="24.3" custoMedioInicial="2.077" estoqueFinal="16.5" custoMedioFinal="2.077" valorMedio="2.077" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmusvnk95002tju04i0bftwpp" nome="LINGUIÇA BLUMENAU" secao="MATERIA_PRIMA" unidade="KG" ordem="92" estoqueInicial="10.29" custoMedioInicial="33.9002" estoqueFinal="8.29" custoMedioFinal="33.9" valorMedio="33.9001" comprasQtd="20.7" comprasValor="701.73" qtdCompras="2">
+    <compras total="2">
+      <compra idLancamento="cmxdbqafp00glic071b9oxfkj" tipo="COMPRA_NFE" data="2026-11-04" quantidade="10.3" valor="349.17" custoUnitario="33.9" cfop="5101" nfeNumero="41052" nfeChave="41261108661149000123550010000410521913313129" emitente="FRIGORIFICO STANSKI" emitenteCnpj="08661149000123" descricaoNf="MASSA BLUMENAU" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddrx1n01o7ie07w21ewj9t" tipo="COMPRA_NFE" data="2026-11-24" quantidade="10.4" valor="352.56" custoUnitario="33.9" cfop="5101" nfeNumero="41239" nfeChave="41261108661149000123550010000412391512838769" emitente="FRIGORIFICO STANSKI" emitenteCnpj="08661149000123" descricaoNf="MASSA BLUMENAU" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmw4bvkmp0005w6vwty0ikqm7" nome="RECHEIO DE MORANGO" secao="MATERIA_PRIMA" unidade="KG" ordem="93" estoqueInicial="13.13" custoMedioInicial="23.818" estoqueFinal="23.25" custoMedioFinal="23.8706" valorMedio="23.8408" comprasQtd="10.05" comprasValor="239.9" qtdCompras="1">
+    <compras total="1">
+      <compra idLancamento="cmxdejfz301qfic077qv8d9yv" tipo="COMPRA_NFE" data="2026-11-16" quantidade="10.05" valor="239.9" custoUnitario="23.8706" cfop="5102" nfeNumero="113658" nfeChave="41261115508580000108550020001136581197777329" emitente="TREVISAN &amp; VIDOTTO LTDA - EPP" emitenteCnpj="15508580000108" descricaoNf="RECHEIO DOCEIRO MORANGO 8X1,005KG - 1 CX E 2 UNDS" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmwyhhe2b0007tjwc8h9t0hwa" nome="CHOCOLATE KIT KAT BARRA" secao="MATERIA_PRIMA" unidade="KG" ordem="96" estoqueInicial="2.739" custoMedioInicial="80.1205" estoqueFinal="1.476" custoMedioFinal="80.1205" valorMedio="80.1205" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp9002qjs049vu7g9d8" nome="MESINHA" secao="EMBALAGEM" unidade="UN" ordem="1" estoqueInicial="1500" custoMedioInicial="0.1078" estoqueFinal="5" custoMedioFinal="0.1078" valorMedio="0.1078" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp9002rjs0422xerdty" nome="SEPARADOR" secao="EMBALAGEM" unidade="UN" ordem="2" estoqueInicial="2600" custoMedioInicial="0.1561" estoqueFinal="2992" custoMedioFinal="0.1561" valorMedio="0.1561" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp9002jjs047goosubn" nome="EMBALAGEM 20" secao="EMBALAGEM" unidade="UN" ordem="3" estoqueInicial="473" custoMedioInicial="1.32" estoqueFinal="383" custoMedioFinal="1.32" valorMedio="1.32" comprasQtd="100" comprasValor="132" qtdCompras="1">
+    <compras total="1">
+      <compra idLancamento="cmxddn06g00xtic07611xrqvj" tipo="COMPRA_NFE" data="2026-11-27" quantidade="100" valor="132" custoUnitario="1.32" cfop="5102" nfeNumero="39790" nfeChave="41261133598527000119550010000397901008680013" emitente="PIZZA PACK" emitenteCnpj="33598527000119" descricaoNf="CX DELIVERY OIT 20" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp9002kjs04dx56nrbf" nome="EMBALAGEM 25" secao="EMBALAGEM" unidade="UN" ordem="4" estoqueInicial="100" custoMedioInicial="1.53" estoqueFinal="289" custoMedioFinal="1.5311" valorMedio="1.5309" comprasQtd="400" comprasValor="612.43" qtdCompras="4">
+    <compras total="4">
+      <compra idLancamento="cmxermxgc01w0jv08e17hj3p5" tipo="COMPRA_NFE" data="2026-10-30" quantidade="100" valor="153" custoUnitario="1.53" cfop="5102" nfeNumero="38710" nfeChave="41261033598527000119550010000387101004858684" emitente="PIZZA PACK" emitenteCnpj="33598527000119" descricaoNf="CX CALENZANO DELIVERY OIT 25" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdel75j01rlic07vo7rz9bd" tipo="COMPRA_NFE" data="2026-11-13" quantidade="100" valor="153.43" custoUnitario="1.5343" cfop="5101" nfeNumero="53696" nfeChave="41261121947175000180550010000536961009205851" emitente="CARTOBENTO" emitenteCnpj="21947175000180" descricaoNf="CX CALENZANO DELIVERY OIT 25" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdduc1u0169ic07360i2zrr" tipo="COMPRA_NFE" data="2026-11-20" quantidade="150" valor="229.5" custoUnitario="1.53" cfop="5102" nfeNumero="39513" nfeChave="41261133598527000119550010000395131006774126" emitente="PIZZA PACK" emitenteCnpj="33598527000119" descricaoNf="CX DELIVERY OIT 25" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddn06500xric07zzlj2b2t" tipo="COMPRA_NFE" data="2026-11-27" quantidade="50" valor="76.5" custoUnitario="1.53" cfop="5102" nfeNumero="39790" nfeChave="41261133598527000119550010000397901008680013" emitente="PIZZA PACK" emitenteCnpj="33598527000119" descricaoNf="CX DELIVERY OIT 25" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp9002ljs04h3pnfc64" nome="EMBALAGEM 30" secao="EMBALAGEM" unidade="UN" ordem="5" estoqueInicial="50" custoMedioInicial="1.58" estoqueFinal="203" custoMedioFinal="1.58" valorMedio="1.58" comprasQtd="450" comprasValor="711.01" qtdCompras="4">
+    <compras total="4">
+      <compra idLancamento="cmxermxfu01vujv08y2kmfokv" tipo="COMPRA_NFE" data="2026-10-30" quantidade="100" valor="158" custoUnitario="1.58" cfop="5102" nfeNumero="38710" nfeChave="41261033598527000119550010000387101004858684" emitente="PIZZA PACK" emitenteCnpj="33598527000119" descricaoNf="CX CALENZANO DELIVERY OIT 30" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdel75n01rnic07c07jpdwf" tipo="COMPRA_NFE" data="2026-11-13" quantidade="100" valor="158.01" custoUnitario="1.5801" cfop="5101" nfeNumero="53696" nfeChave="41261121947175000180550010000536961009205851" emitente="CARTOBENTO" emitenteCnpj="21947175000180" descricaoNf="CX CALENZANO DELIVERY OIT 30" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdduc2f016fic07rgr4z7zd" tipo="COMPRA_NFE" data="2026-11-20" quantidade="150" valor="237" custoUnitario="1.58" cfop="5102" nfeNumero="39513" nfeChave="41261133598527000119550010000395131006774126" emitente="PIZZA PACK" emitenteCnpj="33598527000119" descricaoNf="CX DELIVERY OIT 30" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddn06t00xxic07hh9mqqju" tipo="COMPRA_NFE" data="2026-11-27" quantidade="100" valor="158" custoUnitario="1.58" cfop="5102" nfeNumero="39790" nfeChave="41261133598527000119550010000397901008680013" emitente="PIZZA PACK" emitenteCnpj="33598527000119" descricaoNf="CX DELIVERY OIT 30" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp9002mjs0461hzoll5" nome="EMBALAGEM 35" secao="EMBALAGEM" unidade="UN" ordem="6" estoqueInicial="892" custoMedioInicial="2.16" estoqueFinal="1421" custoMedioFinal="2.1602" valorMedio="2.1601" comprasQtd="2400" comprasValor="5184.43" qtdCompras="4">
+    <compras total="4">
+      <compra idLancamento="cmxermxgh01w2jv08qfgrhr5i" tipo="COMPRA_NFE" data="2026-10-30" quantidade="500" valor="1080" custoUnitario="2.16" cfop="5102" nfeNumero="38710" nfeChave="41261033598527000119550010000387101004858684" emitente="PIZZA PACK" emitenteCnpj="33598527000119" descricaoNf="CX CALENZANO DELIVERY OIT 35" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdel75r01rpic072dpm4dij" tipo="COMPRA_NFE" data="2026-11-13" quantidade="500" valor="1080.43" custoUnitario="2.1609" cfop="5101" nfeNumero="53696" nfeChave="41261121947175000180550010000536961009205851" emitente="CARTOBENTO" emitenteCnpj="21947175000180" descricaoNf="CX CALENZANO DELIVERY OIT 35" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdduc21016bic076acbs854" tipo="COMPRA_NFE" data="2026-11-20" quantidade="700" valor="1512" custoUnitario="2.16" cfop="5102" nfeNumero="39513" nfeChave="41261133598527000119550010000395131006774126" emitente="PIZZA PACK" emitenteCnpj="33598527000119" descricaoNf="CX DELIVERY OIT 35" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddn06m00xvic07jynyjqig" tipo="COMPRA_NFE" data="2026-11-27" quantidade="700" valor="1512" custoUnitario="2.16" cfop="5102" nfeNumero="39790" nfeChave="41261133598527000119550010000397901008680013" emitente="PIZZA PACK" emitenteCnpj="33598527000119" descricaoNf="CX DELIVERY OIT 35" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp9002njs042ghfz4ac" nome="EMBALAGEM 40" secao="EMBALAGEM" unidade="UN" ordem="7" estoqueInicial="770" custoMedioInicial="2.85" estoqueFinal="1438" custoMedioFinal="2.8497" valorMedio="2.8497" comprasQtd="2500" comprasValor="7124.13" qtdCompras="4">
+    <compras total="4">
+      <compra idLancamento="cmxermxg101vwjv08g67wv415" tipo="COMPRA_NFE" data="2026-10-30" quantidade="500" valor="1425" custoUnitario="2.85" cfop="5102" nfeNumero="38710" nfeChave="41261033598527000119550010000387101004858684" emitente="PIZZA PACK" emitenteCnpj="33598527000119" descricaoNf="CX CALENZANO DELIVERY OIT 40" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdel75v01rric075nkwirwy" tipo="COMPRA_NFE" data="2026-11-13" quantidade="600" valor="1709.13" custoUnitario="2.8486" cfop="5101" nfeNumero="53696" nfeChave="41261121947175000180550010000536961009205851" emitente="CARTOBENTO" emitenteCnpj="21947175000180" descricaoNf="CX CALENZANO DELIVERY OIT 40" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdduc28016dic07c5zqndft" tipo="COMPRA_NFE" data="2026-11-20" quantidade="700" valor="1995" custoUnitario="2.85" cfop="5102" nfeNumero="39513" nfeChave="41261133598527000119550010000395131006774126" emitente="PIZZA PACK" emitenteCnpj="33598527000119" descricaoNf="CX DELIVERY OIT 40" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddn06z00xzic077ypdfnk2" tipo="COMPRA_NFE" data="2026-11-27" quantidade="700" valor="1995" custoUnitario="2.85" cfop="5102" nfeNumero="39790" nfeChave="41261133598527000119550010000397901008680013" emitente="PIZZA PACK" emitenteCnpj="33598527000119" descricaoNf="CX DELIVERY OIT 40" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp9002ojs04p8b9a37l" nome="EMBALAGEM CALZONE" secao="EMBALAGEM" unidade="UN" ordem="8" estoqueInicial="92" custoMedioInicial="3.044" estoqueFinal="86" custoMedioFinal="3.044" valorMedio="3.044" comprasQtd="50" comprasValor="152.2" qtdCompras="1">
+    <compras total="1">
+      <compra idLancamento="cmxermxg601vyjv08j72exg5y" tipo="COMPRA_NFE" data="2026-10-30" quantidade="50" valor="152.2" custoUnitario="3.044" cfop="5102" nfeNumero="38710" nfeChave="41261033598527000119550010000387101004858684" emitente="PIZZA PACK" emitenteCnpj="33598527000119" descricaoNf="CX CALENZ. CALZ 6LG" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp9002pjs040gu5c4lu" nome="EMBALAGEM ENTRADAS" secao="EMBALAGEM" unidade="UN" ordem="9" estoqueInicial="0" custoMedioInicial="0.195" estoqueFinal="396" custoMedioFinal="0.195" valorMedio="0.195" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp9002sjs04kadm6c56" nome="ÁGUA COM GÁS" secao="BEBIDA" unidade="UN" ordem="1" estoqueInicial="22" custoMedioInicial="1.7035" estoqueFinal="24" custoMedioFinal="1.7035" valorMedio="1.7035" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp9002tjs04ezwka8dj" nome="ÁGUA SEM GÁS" secao="BEBIDA" unidade="UN" ordem="2" estoqueInicial="18" custoMedioInicial="1.5379" estoqueFinal="24" custoMedioFinal="1.5742" valorMedio="1.5621" comprasQtd="36" comprasValor="56.67" qtdCompras="3">
+    <compras total="3">
+      <compra idLancamento="cmxdbpteh008ric085xacnmve" tipo="COMPRA_NFE" data="2026-11-05" quantidade="12" valor="18.87" custoUnitario="1.5725" cfop="5102" nfeNumero="9690075" nfeChave="41261161186888014305550050096900751087540957" emitente="FEMSA BRASIL" emitenteCnpj="61186888014305" descricaoNf="CRYSTAL 500ML SEM GAS 12UN CP" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdd90a200xlic072hf3ilbx" tipo="COMPRA_NFE" data="2026-11-10" quantidade="12" valor="18.9" custoUnitario="1.575" cfop="5102" nfeNumero="9701724" nfeChave="41261161186888014305550050097017241054039098" emitente="FEMSA BRASIL" emitenteCnpj="61186888014305" descricaoNf="CRYSTAL 500ML SEM GAS 12UN CP" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddl4iq01d3ie07u5hfi6d4" tipo="COMPRA_NFE" data="2026-11-28" quantidade="12" valor="18.9" custoUnitario="1.575" cfop="5102" nfeNumero="9764652" nfeChave="41261161186888014305550050097646521006912610" emitente="FEMSA BRASIL" emitenteCnpj="61186888014305" descricaoNf="CRYSTAL 500ML SEM GAS 12UN CP" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp9002wjs04ok1obs69" nome="CERVEJA HEINEKEN LONG NECK" secao="BEBIDA" unidade="UN" ordem="5" estoqueInicial="0" custoMedioInicial="" estoqueFinal="0" custoMedioFinal="" valorMedio="" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp9002xjs04s96jkfmw" nome="CHÁ LIMÃO 1,5" secao="BEBIDA" unidade="UN" ordem="6" estoqueInicial="5" custoMedioInicial="5.9883" estoqueFinal="2" custoMedioFinal="5.9883" valorMedio="5.9883" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp9002yjs047fl2hsa6" nome="CHÁ PÊSSEGO 1,5" secao="BEBIDA" unidade="UN" ordem="7" estoqueInicial="13" custoMedioInicial="5.9889" estoqueFinal="2" custoMedioFinal="5.9889" valorMedio="5.9889" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp9002zjs04jujtykil" nome="COCA LATA" secao="BEBIDA" unidade="UN" ordem="8" estoqueInicial="57" custoMedioInicial="3.44" estoqueFinal="9" custoMedioFinal="3.44" valorMedio="3.44" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp90030js04bgmmmchi" nome="COCA LATA ZERO" secao="BEBIDA" unidade="UN" ordem="9" estoqueInicial="56" custoMedioInicial="3.4396" estoqueFinal="21" custoMedioFinal="3.4299" valorMedio="3.4341" comprasQtd="72" comprasValor="246.95" qtdCompras="3">
+    <compras total="3">
+      <compra idLancamento="cmxdbptdu008lic08qttg1hln" tipo="COMPRA_NFE" data="2026-11-05" quantidade="24" valor="82.22" custoUnitario="3.4258" cfop="5401" nfeNumero="9690075" nfeChave="41261161186888014305550050096900751087540957" emitente="FEMSA BRASIL" emitenteCnpj="61186888014305" descricaoNf="CC ZERO LT 350ml 6U FL" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde3y1t01g5ic072s1cjqmm" tipo="COMPRA_NFE" data="2026-11-17" quantidade="24" valor="82.37" custoUnitario="3.4321" cfop="5401" nfeNumero="9725697" nfeChave="41261161186888014305550050097256971027537534" emitente="FEMSA BRASIL" emitenteCnpj="61186888014305" descricaoNf="CC ZERO LT 350ml 6U FL" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddl4jz01djie07gb1tyf4h" tipo="COMPRA_NFE" data="2026-11-28" quantidade="24" valor="82.36" custoUnitario="3.4317" cfop="5401" nfeNumero="9764652" nfeChave="41261161186888014305550050097646521006912610" emitente="FEMSA BRASIL" emitenteCnpj="61186888014305" descricaoNf="CC ZERO LT 350ml 6U FL" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp90031js046tlp53jw" nome="COCA 600" secao="BEBIDA" unidade="UN" ordem="10" estoqueInicial="43" custoMedioInicial="4.2489" estoqueFinal="59" custoMedioFinal="4.2102" valorMedio="4.2233" comprasQtd="84" comprasValor="353.66" qtdCompras="3">
+    <compras total="3">
+      <compra idLancamento="cmxdd909v00xhic07ocwcuw3s" tipo="COMPRA_NFE" data="2026-11-10" quantidade="18" valor="75.79" custoUnitario="4.2106" cfop="5401" nfeNumero="9701724" nfeChave="41261161186888014305550050097017241054039098" emitente="FEMSA BRASIL" emitenteCnpj="61186888014305" descricaoNf="CC Pet 600ml 6 Pack FL" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde3y2601g9ic07fmewre3x" tipo="COMPRA_NFE" data="2026-11-17" quantidade="30" valor="126.31" custoUnitario="4.2103" cfop="5401" nfeNumero="9725697" nfeChave="41261161186888014305550050097256971027537534" emitente="FEMSA BRASIL" emitenteCnpj="61186888014305" descricaoNf="CC Pet 600ml 6 Pack FL" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddl4kj01drie07ougq5qnv" tipo="COMPRA_NFE" data="2026-11-28" quantidade="36" valor="151.56" custoUnitario="4.21" cfop="5401" nfeNumero="9764652" nfeChave="41261161186888014305550050097646521006912610" emitente="FEMSA BRASIL" emitenteCnpj="61186888014305" descricaoNf="CC Pet 600ml 6 Pack FL" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp90032js047nfzmn1m" nome="COCA 600 ZERO" secao="BEBIDA" unidade="UN" ordem="11" estoqueInicial="27" custoMedioInicial="4.2489" estoqueFinal="38" custoMedioFinal="4.2107" valorMedio="4.2195" comprasQtd="90" comprasValor="378.96" qtdCompras="4">
+    <compras total="4">
+      <compra idLancamento="cmxdbptcy008fic08gq1i1n7j" tipo="COMPRA_NFE" data="2026-11-05" quantidade="18" valor="75.69" custoUnitario="4.205" cfop="5401" nfeNumero="9690075" nfeChave="41261161186888014305550050096900751087540957" emitente="FEMSA BRASIL" emitenteCnpj="61186888014305" descricaoNf="CC Zero PET 600ml 6U FL" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdd90a500xnic07ic8rll9r" tipo="COMPRA_NFE" data="2026-11-10" quantidade="18" valor="75.82" custoUnitario="4.2122" cfop="5401" nfeNumero="9701724" nfeChave="41261161186888014305550050097017241054039098" emitente="FEMSA BRASIL" emitenteCnpj="61186888014305" descricaoNf="CC Zero PET 600ml 6U FL" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde3y1301fxic0731rjf5fx" tipo="COMPRA_NFE" data="2026-11-17" quantidade="18" valor="75.82" custoUnitario="4.2122" cfop="5401" nfeNumero="9725697" nfeChave="41261161186888014305550050097256971027537534" emitente="FEMSA BRASIL" emitenteCnpj="61186888014305" descricaoNf="CC Zero PET 600ml 6U FL" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddl4j401d7ie07lwjym39w" tipo="COMPRA_NFE" data="2026-11-28" quantidade="36" valor="151.63" custoUnitario="4.2119" cfop="5401" nfeNumero="9764652" nfeChave="41261161186888014305550050097646521006912610" emitente="FEMSA BRASIL" emitenteCnpj="61186888014305" descricaoNf="CC Zero PET 600ml 6U FL" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp90033js04xzxq8j4n" nome="COCA 1 LITRO" secao="BEBIDA" unidade="UN" ordem="12" estoqueInicial="27" custoMedioInicial="6.6178" estoqueFinal="40" custoMedioFinal="6.6283" valorMedio="6.6228" comprasQtd="24" comprasValor="159.08" qtdCompras="2">
+    <compras total="2">
+      <compra idLancamento="cmxde3y1g01g1ic07karlqhud" tipo="COMPRA_NFE" data="2026-11-17" quantidade="12" valor="79.54" custoUnitario="6.6283" cfop="5401" nfeNumero="9725697" nfeChave="41261161186888014305550050097256971027537534" emitente="FEMSA BRASIL" emitenteCnpj="61186888014305" descricaoNf="COCA COLA PET 1L CX C/06" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddl4j901d9ie077v33r3q7" tipo="COMPRA_NFE" data="2026-11-28" quantidade="12" valor="79.54" custoUnitario="6.6283" cfop="5401" nfeNumero="9764652" nfeChave="41261161186888014305550050097646521006912610" emitente="FEMSA BRASIL" emitenteCnpj="61186888014305" descricaoNf="COCA COLA PET 1L CX C/06" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp90034js04zapdv54n" nome="COCA 1 LITRO ZERO" secao="BEBIDA" unidade="UN" ordem="13" estoqueInicial="16" custoMedioInicial="6.6174" estoqueFinal="29" custoMedioFinal="6.628" valorMedio="6.6243" comprasQtd="30" comprasValor="198.84" qtdCompras="3">
+    <compras total="3">
+      <compra idLancamento="cmxdbptdm008jic088js53hqy" tipo="COMPRA_NFE" data="2026-11-05" quantidade="6" valor="39.72" custoUnitario="6.62" cfop="5401" nfeNumero="9690075" nfeChave="41261161186888014305550050096900751087540957" emitente="FEMSA BRASIL" emitenteCnpj="61186888014305" descricaoNf="CC Zero PET 1L 6U FL" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde3y2d01gbic07d3iqm5y8" tipo="COMPRA_NFE" data="2026-11-17" quantidade="12" valor="79.56" custoUnitario="6.63" cfop="5401" nfeNumero="9725697" nfeChave="41261161186888014305550050097256971027537534" emitente="FEMSA BRASIL" emitenteCnpj="61186888014305" descricaoNf="CC Zero PET 1L 6U FL" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddl4jk01ddie07dp39muzd" tipo="COMPRA_NFE" data="2026-11-28" quantidade="12" valor="79.56" custoUnitario="6.63" cfop="5401" nfeNumero="9764652" nfeChave="41261161186888014305550050097646521006912610" emitente="FEMSA BRASIL" emitenteCnpj="61186888014305" descricaoNf="CC Zero PET 1L 6U FL" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp90035js04gtz7i4sc" nome="COCA 2 LITROS" secao="BEBIDA" unidade="UN" ordem="14" estoqueInicial="138" custoMedioInicial="10.3269" estoqueFinal="98" custoMedioFinal="10.5332" valorMedio="10.4746" comprasQtd="348" comprasValor="3665.56" qtdCompras="4">
+    <compras total="4">
+      <compra idLancamento="cmxdbpte9008pic08ui7ir12s" tipo="COMPRA_NFE" data="2026-11-05" quantidade="60" valor="631.1" custoUnitario="10.5183" cfop="5401" nfeNumero="9690075" nfeChave="41261161186888014305550050096900751087540957" emitente="FEMSA BRASIL" emitenteCnpj="61186888014305" descricaoNf="COCA-COLA ORIGINAL PET 2L (6) FL" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdd909y00xjic0737e09tuo" tipo="COMPRA_NFE" data="2026-11-10" quantidade="60" valor="632.2" custoUnitario="10.5367" cfop="5401" nfeNumero="9701724" nfeChave="41261161186888014305550050097017241054039098" emitente="FEMSA BRASIL" emitenteCnpj="61186888014305" descricaoNf="COCA-COLA ORIGINAL PET 2L (6) FL" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde3y2001g7ic07942aqnbr" tipo="COMPRA_NFE" data="2026-11-17" quantidade="108" valor="1137.95" custoUnitario="10.5366" cfop="5401" nfeNumero="9725697" nfeChave="41261161186888014305550050097256971027537534" emitente="FEMSA BRASIL" emitenteCnpj="61186888014305" descricaoNf="COCA-COLA ORIGINAL PET 2L (6) FL" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddl4jf01dbie077u5npqpf" tipo="COMPRA_NFE" data="2026-11-28" quantidade="120" valor="1264.31" custoUnitario="10.5359" cfop="5401" nfeNumero="9764652" nfeChave="41261161186888014305550050097646521006912610" emitente="FEMSA BRASIL" emitenteCnpj="61186888014305" descricaoNf="COCA-COLA ORIGINAL PET 2L (6) FL" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp90036js04y9nnm51y" nome="COCA 2 LITROS ZERO" secao="BEBIDA" unidade="UN" ordem="15" estoqueInicial="185" custoMedioInicial="10.5314" estoqueFinal="93" custoMedioFinal="10.5374" valorMedio="10.535" comprasQtd="270" comprasValor="2845.11" qtdCompras="3">
+    <compras total="3">
+      <compra idLancamento="cmxdd909r00xfic07ctgy8ddz" tipo="COMPRA_NFE" data="2026-11-10" quantidade="60" valor="632.27" custoUnitario="10.5378" cfop="5401" nfeNumero="9701724" nfeChave="41261161186888014305550050097017241054039098" emitente="FEMSA BRASIL" emitenteCnpj="61186888014305" descricaoNf="Coca-Cola Zero PET 2L 6U FL" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde3y1n01g3ic07o9y4qgfu" tipo="COMPRA_NFE" data="2026-11-17" quantidade="90" valor="948.4" custoUnitario="10.5378" cfop="5401" nfeNumero="9725697" nfeChave="41261161186888014305550050097256971027537534" emitente="FEMSA BRASIL" emitenteCnpj="61186888014305" descricaoNf="Coca-Cola Zero PET 2L 6U FL" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddl4jp01dfie07cmbj8ndx" tipo="COMPRA_NFE" data="2026-11-28" quantidade="120" valor="1264.44" custoUnitario="10.537" cfop="5401" nfeNumero="9764652" nfeChave="41261161186888014305550050097646521006912610" emitente="FEMSA BRASIL" emitenteCnpj="61186888014305" descricaoNf="Coca-Cola Zero PET 2L 6U FL" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp90037js0479wny58n" nome="FANTA GUARANÁ LATA" secao="BEBIDA" unidade="UN" ordem="16" estoqueInicial="8" custoMedioInicial="2.2909" estoqueFinal="3" custoMedioFinal="2.2909" valorMedio="2.2909" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp9003ajs04m0kozgfj" nome="FANTA LARANJA LATA" secao="BEBIDA" unidade="UN" ordem="19" estoqueInicial="1" custoMedioInicial="3.045" estoqueFinal="0" custoMedioFinal="" valorMedio="3.0308" comprasQtd="18" comprasValor="54.54" qtdCompras="2">
+    <compras total="2">
+      <compra idLancamento="cmxdbpte2008nic08cnjv6jph" tipo="COMPRA_NFE" data="2026-11-05" quantidade="12" valor="36.34" custoUnitario="3.0283" cfop="5401" nfeNumero="9690075" nfeChave="41261161186888014305550050096900751087540957" emitente="FEMSA BRASIL" emitenteCnpj="61186888014305" descricaoNf="FANTA LAR LATA 350ML CX C/06" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddl4iz01d5ie07yp4wxk9e" tipo="COMPRA_NFE" data="2026-11-28" quantidade="6" valor="18.2" custoUnitario="3.0333" cfop="5401" nfeNumero="9764652" nfeChave="41261161186888014305550050097646521006912610" emitente="FEMSA BRASIL" emitenteCnpj="61186888014305" descricaoNf="FANTA LAR LATA 350ML CX C/06" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp9003bjs04gux6fe19" nome="FANTA LARANJA 2 LITROS" secao="BEBIDA" unidade="UN" ordem="20" estoqueInicial="53" custoMedioInicial="8.559" estoqueFinal="22" custoMedioFinal="8.5667" valorMedio="8.5624" comprasQtd="42" comprasValor="359.8" qtdCompras="3">
+    <compras total="3">
+      <compra idLancamento="cmxdbptev008vic088nziq2a5" tipo="COMPRA_NFE" data="2026-11-05" quantidade="12" valor="102.68" custoUnitario="8.5567" cfop="5401" nfeNumero="9690075" nfeChave="41261161186888014305550050096900751087540957" emitente="FEMSA BRASIL" emitenteCnpj="61186888014305" descricaoNf="FANTA LARANJA PET 2L (06)" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde3y1a01fzic07f7xy2rjn" tipo="COMPRA_NFE" data="2026-11-17" quantidade="12" valor="102.85" custoUnitario="8.5708" cfop="5401" nfeNumero="9725697" nfeChave="41261161186888014305550050097256971027537534" emitente="FEMSA BRASIL" emitenteCnpj="61186888014305" descricaoNf="FANTA LARANJA PET 2L (06)" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddl4ju01dhie071352tixf" tipo="COMPRA_NFE" data="2026-11-28" quantidade="18" valor="154.27" custoUnitario="8.5706" cfop="5401" nfeNumero="9764652" nfeChave="41261161186888014305550050097646521006912610" emitente="FEMSA BRASIL" emitenteCnpj="61186888014305" descricaoNf="FANTA LARANJA PET 2L (06)" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmunahtwp0001l8043gaq5x4q" nome="SPRITE 2 LITROS ZERO" secao="BEBIDA" unidade="UN" ordem="23" estoqueInicial="21" custoMedioInicial="8.4194" estoqueFinal="31" custoMedioFinal="8.5685" valorMedio="8.5348" comprasQtd="72" comprasValor="616.93" qtdCompras="4">
+    <compras total="4">
+      <compra idLancamento="cmxdbptf3008xic08n5i3s9dr" tipo="COMPRA_NFE" data="2026-11-05" quantidade="12" valor="102.68" custoUnitario="8.5567" cfop="5401" nfeNumero="9690075" nfeChave="41261161186888014305550050096900751087540957" emitente="FEMSA BRASIL" emitenteCnpj="61186888014305" descricaoNf="Sprite Limao Zero PET 2L 6U FL" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxdd90a900xpic074htmja13" tipo="COMPRA_NFE" data="2026-11-10" quantidade="18" valor="154.27" custoUnitario="8.5706" cfop="5401" nfeNumero="9701724" nfeChave="41261161186888014305550050097017241054039098" emitente="FEMSA BRASIL" emitenteCnpj="61186888014305" descricaoNf="Sprite Limao Zero PET 2L 6U FL" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde3y2q01gfic07l6pl7ozb" tipo="COMPRA_NFE" data="2026-11-17" quantidade="24" valor="205.71" custoUnitario="8.5713" cfop="5401" nfeNumero="9725697" nfeChave="41261161186888014305550050097256971027537534" emitente="FEMSA BRASIL" emitenteCnpj="61186888014305" descricaoNf="Sprite Limao Zero PET 2L 6U FL" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddl4k401dlie072vwjf4gt" tipo="COMPRA_NFE" data="2026-11-28" quantidade="18" valor="154.27" custoUnitario="8.5706" cfop="5401" nfeNumero="9764652" nfeChave="41261161186888014305550050097646521006912610" emitente="FEMSA BRASIL" emitenteCnpj="61186888014305" descricaoNf="Sprite Limao Zero PET 2L 6U FL" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp9003fjs04gzy957wj" nome="SPRITE 2 LITROS" secao="BEBIDA" unidade="UN" ordem="24" estoqueInicial="47" custoMedioInicial="8.559" estoqueFinal="20" custoMedioFinal="8.5708" valorMedio="8.563" comprasQtd="24" comprasValor="205.7" qtdCompras="2">
+    <compras total="2">
+      <compra idLancamento="cmxde3y2j01gdic07kpdui9q9" tipo="COMPRA_NFE" data="2026-11-17" quantidade="12" valor="102.85" custoUnitario="8.5708" cfop="5401" nfeNumero="9725697" nfeChave="41261161186888014305550050097256971027537534" emitente="FEMSA BRASIL" emitenteCnpj="61186888014305" descricaoNf="SPRITE ORIGINAL 2L 6U FL" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddl4k901dnie07jodl8a6q" tipo="COMPRA_NFE" data="2026-11-28" quantidade="12" valor="102.85" custoUnitario="8.5708" cfop="5401" nfeNumero="9764652" nfeChave="41261161186888014305550050097646521006912610" emitente="FEMSA BRASIL" emitenteCnpj="61186888014305" descricaoNf="SPRITE ORIGINAL 2L 6U FL" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp9003gjs04n1hyv21f" nome="SUCO MARACUJÁ" secao="BEBIDA" unidade="UN" ordem="25" estoqueInicial="8" custoMedioInicial="3.371" estoqueFinal="0" custoMedioFinal="" valorMedio="3.371" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp9003ijs04opyinh9s" nome="SUCO PÊSSEGO" secao="BEBIDA" unidade="UN" ordem="27" estoqueInicial="3" custoMedioInicial="3.0296" estoqueFinal="10" custoMedioFinal="3.2792" valorMedio="3.2293" comprasQtd="12" comprasValor="39.35" qtdCompras="1">
+    <compras total="1">
+      <compra idLancamento="cmxdbptde008hic0807zfe6w8" tipo="COMPRA_NFE" data="2026-11-05" quantidade="12" valor="39.35" custoUnitario="3.2792" cfop="5403" nfeNumero="9690075" nfeChave="41261161186888014305550050096900751087540957" emitente="FEMSA BRASIL" emitenteCnpj="61186888014305" descricaoNf="DV PESSEGO LT 290ML 6U FL" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp9003jjs041xdd9o5z" nome="SUCO UVA" secao="BEBIDA" unidade="UN" ordem="28" estoqueInicial="6" custoMedioInicial="3.2067" estoqueFinal="13" custoMedioFinal="3.2811" valorMedio="3.2625" comprasQtd="18" comprasValor="59.06" qtdCompras="2">
+    <compras total="2">
+      <compra idLancamento="cmxdbpteo008tic0887d15b5r" tipo="COMPRA_NFE" data="2026-11-05" quantidade="12" valor="39.35" custoUnitario="3.2792" cfop="5403" nfeNumero="9690075" nfeChave="41261161186888014305550050096900751087540957" emitente="FEMSA BRASIL" emitenteCnpj="61186888014305" descricaoNf="DV UVA LT 290ML 6U FL" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxddl4ke01dpie070cm1ye2g" tipo="COMPRA_NFE" data="2026-11-28" quantidade="6" valor="19.71" custoUnitario="3.285" cfop="5403" nfeNumero="9764652" nfeChave="41261161186888014305550050097646521006912610" emitente="FEMSA BRASIL" emitenteCnpj="61186888014305" descricaoNf="DV UVA LT 290ML 6U FL" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp9003kjs04edpqu7ev" nome="SUCO INTEGRAL UVA 1,5" secao="BEBIDA" unidade="UN" ordem="29" estoqueInicial="0" custoMedioInicial="" estoqueFinal="0" custoMedioFinal="" valorMedio="" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp9003ojs04rwnwembu" nome="CERVEJA BECKS LATA" secao="BEBIDA" unidade="UN" ordem="33" estoqueInicial="0" custoMedioInicial="" estoqueFinal="0" custoMedioFinal="" valorMedio="" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp9003pjs042aiv1acx" nome="CERVEJA BECKS LONG NECK" secao="BEBIDA" unidade="UN" ordem="34" estoqueInicial="0" custoMedioInicial="" estoqueFinal="0" custoMedioFinal="" valorMedio="" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp9003qjs04kmwnmfhr" nome="CERVEJA BUDWEISER LATA" secao="BEBIDA" unidade="UN" ordem="35" estoqueInicial="18" custoMedioInicial="3.7192" estoqueFinal="29" custoMedioFinal="5.5933" valorMedio="4.7901" comprasQtd="24" comprasValor="134.24" qtdCompras="1">
+    <compras total="1">
+      <compra idLancamento="cmxddjh1001cxie073g7j3c3w" tipo="COMPRA_NFE" data="2026-11-11" quantidade="24" valor="134.24" custoUnitario="5.5933" cfop="5403" nfeNumero="335295" nfeChave="41261156228356005958550400003352951256366221" emitente="CDD CURITIBA" emitenteCnpj="56228356005958" descricaoNf="BUDWEISER OW 330ML CX C/24" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp9003rjs04r2m1dvhx" nome="CERVEJA SPATEN LONG NECK" secao="BEBIDA" unidade="UN" ordem="36" estoqueInicial="21" custoMedioInicial="4.1017" estoqueFinal="10" custoMedioFinal="4.1017" valorMedio="4.1017" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp9003sjs048snkbis8" nome="CERVEJA SPATEN LATA" secao="BEBIDA" unidade="UN" ordem="37" estoqueInicial="8" custoMedioInicial="3.4421" estoqueFinal="6" custoMedioFinal="3.4421" valorMedio="3.4421" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp9003tjs046rbgmun6" nome="CERVEJA BUDWEISER LONG NECK" secao="BEBIDA" unidade="UN" ordem="38" estoqueInicial="15" custoMedioInicial="4.3845" estoqueFinal="29" custoMedioFinal="4.3845" valorMedio="4.3845" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp9003ujs04gb765w63" nome="CERVEJA ORIGINAL LATA" secao="BEBIDA" unidade="UN" ordem="39" estoqueInicial="27" custoMedioInicial="3.9919" estoqueFinal="20" custoMedioFinal="3.9919" valorMedio="3.9919" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp9003vjs04q14c8csy" nome="CERVEJA ORIGINAL LONG NECK" secao="BEBIDA" unidade="UN" ordem="40" estoqueInicial="0" custoMedioInicial="" estoqueFinal="0" custoMedioFinal="" valorMedio="" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp9003wjs04ndna50jm" nome="CERVEJA STELLA ARTOIS LATA" secao="BEBIDA" unidade="UN" ordem="41" estoqueInicial="16" custoMedioInicial="3.685" estoqueFinal="12" custoMedioFinal="3.685" valorMedio="3.685" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp9003xjs04h1jhikst" nome="CERVEJA STELLA ARTOIS LONG NECK" secao="BEBIDA" unidade="UN" ordem="42" estoqueInicial="26" custoMedioInicial="4.7482" estoqueFinal="20" custoMedioFinal="4.7482" valorMedio="4.7482" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp9003yjs04a9mcqf0y" nome="GUARANÁ ANTÁRCTICA LATA" secao="BEBIDA" unidade="UN" ordem="43" estoqueInicial="40" custoMedioInicial="3.5512" estoqueFinal="33" custoMedioFinal="3.5512" valorMedio="3.5512" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp9003zjs04i6l1svkt" nome="GUARANÁ ANTÁRCTICA LATA ZERO" secao="BEBIDA" unidade="UN" ordem="44" estoqueInicial="17" custoMedioInicial="3.1025" estoqueFinal="31" custoMedioFinal="3.2417" valorMedio="3.184" comprasQtd="24" comprasValor="77.8" qtdCompras="1">
+    <compras total="1">
+      <compra idLancamento="cmxde2olk000jjj089hdwzh5f" tipo="COMPRA_NFE" data="2026-11-21" quantidade="24" valor="77.8" custoUnitario="3.2417" cfop="5403" nfeNumero="349365" nfeChave="41261156228356005958550400003493651471966457" emitente="CDD CURITIBA" emitenteCnpj="56228356005958" descricaoNf="GUARANA CHP ANTARCTICA DIET LATA 350ML SH C/12 NPAL" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp90040js04gs5eo56k" nome="GUARANÁ ANTÁRCTICA 600" secao="BEBIDA" unidade="UN" ordem="45" estoqueInicial="29" custoMedioInicial="3.7131" estoqueFinal="16" custoMedioFinal="4.4347" valorMedio="4.1128" comprasQtd="36" comprasValor="159.65" qtdCompras="2">
+    <compras total="2">
+      <compra idLancamento="cmxddjh0h01crie07e6sg77ug" tipo="COMPRA_NFE" data="2026-11-11" quantidade="12" valor="53.59" custoUnitario="4.4658" cfop="5403" nfeNumero="335295" nfeChave="41261156228356005958550400003352951256366221" emitente="CDD CURITIBA" emitenteCnpj="56228356005958" descricaoNf="GUARANA CHP ANTARCTICA PET 600ML CX12 NPAL" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde2ole000hjj08s5s9wb0u" tipo="COMPRA_NFE" data="2026-11-21" quantidade="24" valor="106.06" custoUnitario="4.4192" cfop="5403" nfeNumero="349365" nfeChave="41261156228356005958550400003493651471966457" emitente="CDD CURITIBA" emitenteCnpj="56228356005958" descricaoNf="GUARANA CHP ANTARCTICA PET 600ML CX12 NPAL" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp90041js04pa6wmo2s" nome="GUARANÁ ANTÁRCTICA 200" secao="BEBIDA" unidade="UN" ordem="46" estoqueInicial="0" custoMedioInicial="" estoqueFinal="0" custoMedioFinal="" valorMedio="" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp90042js04p5huzywe" nome="GUARANÁ ANTÁRCTICA 2L" secao="BEBIDA" unidade="UN" ordem="47" estoqueInicial="36" custoMedioInicial="8.7161" estoqueFinal="10" custoMedioFinal="8.6345" valorMedio="8.6603" comprasQtd="78" comprasValor="673.49" qtdCompras="2">
+    <compras total="2">
+      <compra idLancamento="cmxddjh0v01cvie070zv5es73" tipo="COMPRA_NFE" data="2026-11-11" quantidade="36" valor="319.61" custoUnitario="8.8781" cfop="5403" nfeNumero="335295" nfeChave="41261156228356005958550400003352951256366221" emitente="CDD CURITIBA" emitenteCnpj="56228356005958" descricaoNf="GUARANA CHP ANTARCTICA PET 2L CAIXA C/6" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde2olq000ljj08a1a60uae" tipo="COMPRA_NFE" data="2026-11-21" quantidade="42" valor="353.88" custoUnitario="8.4257" cfop="5403" nfeNumero="349365" nfeChave="41261156228356005958550400003493651471966457" emitente="CDD CURITIBA" emitenteCnpj="56228356005958" descricaoNf="GUARANA CHP ANTARCTICA PET 2L CAIXA C/6" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp90043js04qxixe6te" nome="GUARANÁ ANTÁRCTICA 2L ZERO" secao="BEBIDA" unidade="UN" ordem="48" estoqueInicial="48" custoMedioInicial="8.729" estoqueFinal="18" custoMedioFinal="8.8356" valorMedio="8.7854" comprasQtd="54" comprasValor="477.12" qtdCompras="2">
+    <compras total="2">
+      <compra idLancamento="cmxddjh1501czie073cbcegyi" tipo="COMPRA_NFE" data="2026-11-11" quantidade="30" valor="266.33" custoUnitario="8.8777" cfop="5403" nfeNumero="335295" nfeChave="41261156228356005958550400003352951256366221" emitente="CDD CURITIBA" emitenteCnpj="56228356005958" descricaoNf="GUARANA CHP ANTARCTICA DIET PET 2L CAIXA C/6" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde2oks000bjj08vs3ahtr2" tipo="COMPRA_NFE" data="2026-11-21" quantidade="24" valor="210.79" custoUnitario="8.7829" cfop="5403" nfeNumero="349365" nfeChave="41261156228356005958550400003493651471966457" emitente="CDD CURITIBA" emitenteCnpj="56228356005958" descricaoNf="GUARANA CHP ANTARCTICA DIET PET 2L CAIXA C/6" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp90044js041wlwfnbq" nome="PEPSI LATA" secao="BEBIDA" unidade="UN" ordem="49" estoqueInicial="22" custoMedioInicial="3.0469" estoqueFinal="27" custoMedioFinal="3.0469" valorMedio="3.0469" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp90045js04tcyhsvz9" nome="PEPSI LATA ZERO" secao="BEBIDA" unidade="UN" ordem="50" estoqueInicial="52" custoMedioInicial="2.2822" estoqueFinal="41" custoMedioFinal="2.2822" valorMedio="2.2822" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp90046js04ebi5top9" nome="PEPSI 600" secao="BEBIDA" unidade="UN" ordem="51" estoqueInicial="28" custoMedioInicial="3.8058" estoqueFinal="12" custoMedioFinal="3.8058" valorMedio="3.8058" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp90047js04hkmhs360" nome="GUARANÁ ANTÁRCTICA 600 ZERO" secao="BEBIDA" unidade="UN" ordem="52" estoqueInicial="35" custoMedioInicial="3.6621" estoqueFinal="11" custoMedioFinal="4.4192" valorMedio="3.9701" comprasQtd="24" comprasValor="106.06" qtdCompras="1">
+    <compras total="1">
+      <compra idLancamento="cmxde2ol2000djj086zcwz73j" tipo="COMPRA_NFE" data="2026-11-21" quantidade="24" valor="106.06" custoUnitario="4.4192" cfop="5403" nfeNumero="349365" nfeChave="41261156228356005958550400003493651471966457" emitente="CDD CURITIBA" emitenteCnpj="56228356005958" descricaoNf="GUARANA CHP ANTARCTICA DIET PET 600ML CX12 NPAL" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp90048js04wgcxoaim" nome="PEPSI 2L" secao="BEBIDA" unidade="UN" ordem="53" estoqueInicial="46" custoMedioInicial="7.4689" estoqueFinal="0" custoMedioFinal="" valorMedio="7.4689" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmqnxgpp90049js045i2g3dqw" nome="PEPSI 2L ZERO" secao="BEBIDA" unidade="UN" ordem="54" estoqueInicial="38" custoMedioInicial="7.4258" estoqueFinal="18" custoMedioFinal="7.84" valorMedio="7.6689" comprasQtd="54" comprasValor="423.36" qtdCompras="2">
+    <compras total="2">
+      <compra idLancamento="cmxddjh0q01ctie07mzd8x18m" tipo="COMPRA_NFE" data="2026-11-11" quantidade="36" valor="283.25" custoUnitario="7.8681" cfop="5403" nfeNumero="335295" nfeChave="41261156228356005958550400003352951256366221" emitente="CDD CURITIBA" emitenteCnpj="56228356005958" descricaoNf="PEPSI ZERO PET 2L CAIXA C/6" nfeStatus="APROVADA" />
+      <compra idLancamento="cmxde2ol8000fjj08g1x31z75" tipo="COMPRA_NFE" data="2026-11-21" quantidade="18" valor="140.11" custoUnitario="7.7839" cfop="5403" nfeNumero="349365" nfeChave="41261156228356005958550400003493651471966457" emitente="CDD CURITIBA" emitenteCnpj="56228356005958" descricaoNf="PEPSI ZERO PET 2L CAIXA C/6" nfeStatus="APROVADA" />
+    </compras>
+  </item>
+  <item id="cmqnxgpp9004ajs04bzcvv7kb" nome="SODA" secao="BEBIDA" unidade="UN" ordem="55" estoqueInicial="21" custoMedioInicial="6.1696" estoqueFinal="6" custoMedioFinal="6.1696" valorMedio="6.1696" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmviykufq0001tjqocknnqd6b" nome="CHÁ PÊSSEGO ZERO 1,5" secao="BEBIDA" unidade="UN" ordem="56" estoqueInicial="0" custoMedioInicial="" estoqueFinal="0" custoMedioFinal="" valorMedio="" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <item id="cmwyhhe3m000dtjwcgxps46a7" nome="KUAT LATA" secao="BEBIDA" unidade="UN" ordem="58" estoqueInicial="2" custoMedioInicial="2.5746" estoqueFinal="0" custoMedioFinal="" valorMedio="2.5746" comprasQtd="0" comprasValor="0" qtdCompras="0">
+    <compras total="0">
+      <!-- sem compras no período -->
+    </compras>
+  </item>
+  <totais itensCatalogo="147" itensComMovimento="135" comprasQtd="14197.582" comprasValor="125707.07" />
+</levantamentoCmvReal>

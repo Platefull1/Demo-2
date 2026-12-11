@@ -58,7 +58,7 @@ describe('resolveCustoMedio', () => {
     assert.equal(r.custoOrigem, 'COMPRA_LOJA');
   });
 
-  it('bonificação excluída da média', () => {
+  it('bonificação entra com valor 0 e dilui a média', () => {
     const r = resolveCustoMedio({
       storeSlug: 'ahu',
       competencia: '2026-11',
@@ -79,13 +79,14 @@ describe('resolveCustoMedio', () => {
         },
       ],
     });
-    assert.equal(r.custoMedio, 40);
-    assert.equal(r.nComprasIgnoradasNatureza, 1);
+    // (0 + 80) / (10 + 2) = 6.666...
+    assert.ok(Math.abs((r.custoMedio ?? 0) - 80 / 12) < 1e-9);
+    assert.equal(r.nComprasIgnoradasNatureza, 0);
     assert.equal(r.custoOrigem, 'COMPRA_LOJA');
   });
 
-  it('só bonificação → PENDENTE', () => {
-    const r = resolveCustoMedio({
+  it('só bonificação → herda custo anterior (ou PENDENTE sem anterior)', () => {
+    const semAnterior = resolveCustoMedio({
       storeSlug: 'ahu',
       competencia: '2026-11',
       comprasLoja: [
@@ -98,8 +99,26 @@ describe('resolveCustoMedio', () => {
         },
       ],
     });
-    assert.equal(r.custoMedio, null);
-    assert.equal(r.motivoPendente, 'BONIFICACAO_OU_TROCA_SOMENTE');
+    assert.equal(semAnterior.custoMedio, null);
+    assert.equal(semAnterior.motivoPendente, 'BONIFICACAO_OU_TROCA_SOMENTE');
+
+    const comAnterior = resolveCustoMedio({
+      storeSlug: 'ahu',
+      competencia: '2026-11',
+      competenciaAnterior: '2026-10',
+      custoAnteriorLoja: 15.5,
+      comprasLoja: [
+        {
+          quantidade: 10,
+          valor: 1,
+          tipo: 'COMPRA_NFE',
+          cfop: '5910',
+          nfe: { fatorConversao: 1, quantidadeConvertida: 10 },
+        },
+      ],
+    });
+    assert.equal(comAnterior.custoMedio, 15.5);
+    assert.equal(comAnterior.custoOrigem, 'HERDADO_LOJA');
   });
 
   it('fator de unidade ausente/suspeito → PENDENTE', () => {

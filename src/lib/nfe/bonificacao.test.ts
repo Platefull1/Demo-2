@@ -22,8 +22,10 @@ describe('bonificação e troca no custo do saldo', () => {
       'BONIFICACAO',
     );
     assert.equal(naturezaDoItem({ cfop: '5102', alertas: ['TROCA_MANUAL'] }), 'TROCA');
-    assert.equal(ignorarNoCustoDoSaldo({ cfop: '5910' }), true);
+    // Bonificação entra na média com valor 0 (não é ignorada).
+    assert.equal(ignorarNoCustoDoSaldo({ cfop: '5910' }), false);
     assert.equal(ignorarNoCustoDoSaldo({ cfop: '5102' }), false);
+    assert.equal(ignorarNoCustoDoSaldo({ cfop: '1410' }), true);
   });
 
   it('CFOP de entrada é devolução e vira compra negativa', () => {
@@ -51,6 +53,19 @@ describe('bonificação e troca no custo do saldo', () => {
       cfop: '5102',
     });
     assert.deepEqual(normal, { quantidade: 6, valor: 50 });
+    const bonif = quantidadeEValorDeCompra({
+      quantidade: 10.2,
+      valor: 131.28,
+      cfop: '5910',
+    });
+    assert.deepEqual(bonif, { quantidade: 10.2, valor: 0 });
+    const bonifManual = quantidadeEValorDeCompra({
+      quantidade: 2,
+      valor: 40,
+      cfop: '5102',
+      alertas: ['BONIFICACAO_MANUAL'],
+    });
+    assert.deepEqual(bonifManual, { quantidade: 2, valor: 0 });
     const lanc = valoresLancamentoCompra({
       quantidade: 6,
       valor: 51.35,

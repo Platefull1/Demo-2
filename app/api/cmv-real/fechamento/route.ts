@@ -398,6 +398,25 @@ export async function PATCH(req: NextRequest) {
       storeSlug: body.storeSlug,
       competencia: body.competencia,
     });
+    // Grava valorMedio do fechamento no saldo do mês (herdado pelo mês seguinte).
+    const detalheFechamento = `Valor medio fechamento ${body.competencia}`;
+    await prisma.$transaction(
+      snap.linhas.map((linha) =>
+        prisma.cmvSaldoEstoque.updateMany({
+          where: {
+            userId: tenant.tenantUserId,
+            storeSlug: body.storeSlug,
+            competencia: body.competencia,
+            estoqueInsumoId: linha.estoqueInsumoId,
+          },
+          data: {
+            custoMedio: decimal(linha.valorMedio),
+            custoOrigem: 'HERDADO_LOJA',
+            custoOrigemDetalhe: detalheFechamento.slice(0, 240),
+          },
+        }),
+      ),
+    );
     fechamento = await prisma.cmvFechamento.update({
       where: { id: fechamento.id },
       data: {

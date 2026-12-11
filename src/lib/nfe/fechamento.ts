@@ -1,19 +1,20 @@
 /**
  * Cálculo do fechamento CMV Real por produto / semana.
  *
- * consumo = inicial + compras + transfRecebida - transfEnviada - desperdicio - final
- * (transf enviada abate do consumo da loja que envia, como na planilha)
- *
- * Regra: consumo negativo (qtd ou R$) é zerado — vale para todas as competências.
- * Ex.: item que entra na contagem com final > entradas fica Consumo/R$ = 0.
+ * Alinhado à planilha Calenzano:
+ * - valorMedio = (ini×custoIni + comprasValor + transfRecValor) / (ini + comprasQtd + transfRecQtd)
+ *   (denominador 0 → herda custoIni)
+ * - consumoQtd = ini + compras + recebida − enviada − desperdício − final
+ * - consumoValor = max(0, consumoQtd) × valorMedio
+ * - Bonificação (5910/6910): qtd soma, valor = 0
+ * - Consumo negativo (qtd) é zerado
  */
 
 import { prisma } from '@/lib/prisma';
 import { calcularCustoRefeicoes, cmvMpDeConsumo } from '@/lib/cmv-real/refeicoes';
 import { quantidadeEValorDeCompra } from './bonificacao';
-import { aplicarRegraConsumoNaoNegativo } from './consumo-nao-negativo';
+import { calcularConsumoDaLinha } from './calcular-linha-cmv';
 import { semanaFromDataEntrada } from './dates';
-import { preencherCustosPendentesFechamento } from './importar-saldo';
 import { competenciaAnterior, storeLabel } from './lojas';
 import { notasListHref } from './notas-list-query';
 import { pendenciasDocumentoTransferencia } from './transferencia-concilicao';
@@ -65,6 +66,8 @@ export type LinhaFechamento = {
   custoMedioFinal: number | null;
   custoOrigemFinal: string | null;
   custoOrigemDetalheFinal: string | null;
+  /** Média ponderada da planilha (AG) — usada no CMV e gravada no fechar. */
+  valorMedio: number;
   consumoQtd: number;
   consumoValor: number;
 };
@@ -121,6 +124,12 @@ export async function montarFechamento(params: {
   tenantUserId: string;
   storeSlug: string;
   competencia: string;
+  /**
+   * Somente leitura: não faz upsert de fechamento nem grava/recalcula custos
+   * (`preencherCustosPendentesFechamento`). Usa os saldos já persistidos.
+   * Exige fechamento já existente.
+   */
+  readOnly?: boolean;
 }): Promise<{
   fechamento: Awaited<ReturnType<typeof garantirFechamentoAberto>>;
   linhas: LinhaFechamento[];
@@ -180,7 +189,22 @@ export async function montarFechamento(params: {
   /** Seções onde há movimento mas o saldo final não foi registrado */
   secoesSemSaldoFinal: string[];
 }> {
-  const fechamento = await garantirFechamentoAberto(params);
+  const fechamento = params.readOnly
+    ? await prisma.cmvFechamento.findUnique({
+        where: {
+          userId_storeSlug_competencia: {
+            userId: params.tenantUserId,
+            storeSlug: params.storeSlug,
+            competencia: params.competencia,
+          },
+        },
+      })
+    : await garantirFechamentoAberto(params);
+  if (!fechamento) {
+    throw new Error(
+      `Fechamento não encontrado${params.readOnly ? ' (readOnly)' : ''}: ${params.storeSlug} ${params.competencia}`,
+    );
+  }
   const ant = competenciaAnterior(params.competencia);
 
   const configs = await prisma.cmvRealInsumoConfig.findMany({
@@ -215,57 +239,75 @@ export async function montarFechamento(params: {
         storeSlug: params.storeSlug,
         competencia: params.competencia,
       },
-      include: { nfeItem: { select: { cfop: true } } },
+      include: { nfeItem: { select: { cfop: true, alertas: true } } },
     }),
   ]);
 
-  // Auto-preenche custo quando há quantidade e custo vazio/inválido
-  const [, recFim] = await Promise.all([
-    preencherCustosPendentesFechamento({
-      tenantUserId: params.tenantUserId,
-      storeSlug: params.storeSlug,
-      competenciaSaldo: ant,
-      itens: saldosIni.map((s) => ({
-        estoqueInsumoId: s.estoqueInsumoId,
-        nome: nomeById.get(s.estoqueInsumoId) || s.estoqueInsumoId,
-        qtd: n(s.qtdFinal),
-        custoMedio: s.custoMedio != null ? n(s.custoMedio) : null,
-        custoOrigem: s.custoOrigem,
-        custoOrigemDetalhe: s.custoOrigemDetalhe,
-      })),
-    }),
-    preencherCustosPendentesFechamento({
-      tenantUserId: params.tenantUserId,
-      storeSlug: params.storeSlug,
-      competenciaSaldo: params.competencia,
-      recalcularExistentes: fechamento.status !== 'FECHADO',
-      itens: saldosFim.map((s) => ({
-        estoqueInsumoId: s.estoqueInsumoId,
-        nome: nomeById.get(s.estoqueInsumoId) || s.estoqueInsumoId,
-        qtd: n(s.qtdFinal),
-        custoMedio: s.custoMedio != null ? n(s.custoMedio) : null,
-        custoOrigem: s.custoOrigem,
-        custoOrigemDetalhe: s.custoOrigemDetalhe,
-      })),
-    }),
-  ]);
+  // Auto-preenche custo quando há quantidade e custo vazio/inválido (exceto readOnly).
+  // importar-saldo é dinâmico para scripts read-only não puxarem a cadeia Stack Auth.
+  let recFim: {
+    atualizados: number;
+    bloqueados: Array<{
+      estoqueInsumoId: string;
+      nome: string;
+      custoAtual: number;
+      custoNovo: number;
+      detalhe: string | null;
+    }>;
+  } = {
+    atualizados: 0,
+    bloqueados: [],
+  };
+  if (!params.readOnly) {
+    const { preencherCustosPendentesFechamento } = await import('./importar-saldo');
+    const [, rec] = await Promise.all([
+      preencherCustosPendentesFechamento({
+        tenantUserId: params.tenantUserId,
+        storeSlug: params.storeSlug,
+        competenciaSaldo: ant,
+        itens: saldosIni.map((s) => ({
+          estoqueInsumoId: s.estoqueInsumoId,
+          nome: nomeById.get(s.estoqueInsumoId) || s.estoqueInsumoId,
+          qtd: n(s.qtdFinal),
+          custoMedio: s.custoMedio != null ? n(s.custoMedio) : null,
+          custoOrigem: s.custoOrigem,
+          custoOrigemDetalhe: s.custoOrigemDetalhe,
+        })),
+      }),
+      preencherCustosPendentesFechamento({
+        tenantUserId: params.tenantUserId,
+        storeSlug: params.storeSlug,
+        competenciaSaldo: params.competencia,
+        recalcularExistentes: fechamento.status !== 'FECHADO',
+        itens: saldosFim.map((s) => ({
+          estoqueInsumoId: s.estoqueInsumoId,
+          nome: nomeById.get(s.estoqueInsumoId) || s.estoqueInsumoId,
+          qtd: n(s.qtdFinal),
+          custoMedio: s.custoMedio != null ? n(s.custoMedio) : null,
+          custoOrigem: s.custoOrigem,
+          custoOrigemDetalhe: s.custoOrigemDetalhe,
+        })),
+      }),
+    ]);
+    recFim = rec;
 
-  [saldosIni, saldosFim] = await Promise.all([
-    prisma.cmvSaldoEstoque.findMany({
-      where: {
-        userId: params.tenantUserId,
-        storeSlug: params.storeSlug,
-        competencia: ant,
-      },
-    }),
-    prisma.cmvSaldoEstoque.findMany({
-      where: {
-        userId: params.tenantUserId,
-        storeSlug: params.storeSlug,
-        competencia: params.competencia,
-      },
-    }),
-  ]);
+    [saldosIni, saldosFim] = await Promise.all([
+      prisma.cmvSaldoEstoque.findMany({
+        where: {
+          userId: params.tenantUserId,
+          storeSlug: params.storeSlug,
+          competencia: ant,
+        },
+      }),
+      prisma.cmvSaldoEstoque.findMany({
+        where: {
+          userId: params.tenantUserId,
+          storeSlug: params.storeSlug,
+          competencia: params.competencia,
+        },
+      }),
+    ]);
+  }
 
   const iniMap = new Map(saldosIni.map((s) => [s.estoqueInsumoId, s]));
   const fimMap = new Map(saldosFim.map((s) => [s.estoqueInsumoId, s]));
@@ -294,6 +336,7 @@ export async function montarFechamento(params: {
           quantidade: q,
           valor: v,
           cfop: l.tipo === 'COMPRA_NFE' ? l.nfeItem?.cfop : null,
+          alertas: l.tipo === 'COMPRA_NFE' ? l.nfeItem?.alertas : null,
         });
         comprasQtd += compra.quantidade;
         comprasValor += compra.valor;
@@ -321,49 +364,17 @@ export async function montarFechamento(params: {
     const custoOrigemDetalheInicial = ini?.custoOrigemDetalhe ?? null;
     const custoOrigemDetalheFinal = fim?.custoOrigemDetalhe ?? null;
 
-    // consumo: inicial + compras + recebida − enviada − desperdício − final
-    const consumoQtdBruto =
-      estoqueInicial +
-      comprasQtd +
-      transfRecebidaQtd -
-      transfEnviadaQtd -
-      desperdicioQtd -
-      estoqueFinal;
-
-    // Custo médio ponderado (mantido para referência e fallback de custos ausentes)
-    const entradasQtd = estoqueInicial + comprasQtd + transfRecebidaQtd;
-    const entradasValor =
-      estoqueInicial * (custoMedioInicial ?? 0) +
-      comprasValor +
-      transfRecebidaValor;
-    const custoMedio =
-      entradasQtd > 0 ? entradasValor / entradasQtd : custoMedioFinal ?? custoMedioInicial ?? 0;
-
-    // Fórmula de valor direto (value-flow):
-    //   ini_valor + compras + transfRecebida − transfEnviada − desperdício − fim_valor = CMV
-    // Usar valores gravados nos lançamentos garante simetria centavo a centavo entre lojas.
-    // Para desperdício sem valorTotal no lançamento, estima pelo custo médio (compatibilidade).
-    const iniValor = estoqueInicial * (custoMedioInicial ?? custoMedio);
-    const fimValor = estoqueFinal * (custoMedioFinal ?? custoMedio);
-    const despValorEfetivo =
-      desperdicioValor > 0 || desperdicioQtd === 0
-        ? desperdicioValor
-        : desperdicioQtd * custoMedio;
-    const consumoValorBruto =
-      Math.round(
-        (iniValor +
-          comprasValor +
-          transfRecebidaValor -
-          transfEnviadaValor -
-          despValorEfetivo -
-          fimValor) *
-          100,
-      ) / 100;
-
-    const { consumoQtd, consumoValor } = aplicarRegraConsumoNaoNegativo(
-      consumoQtdBruto,
-      consumoValorBruto,
-    );
+    const { valorMedio, consumoQtd, consumoValor } = calcularConsumoDaLinha({
+      estoqueInicial,
+      custoMedioInicial,
+      comprasQtd,
+      comprasValor,
+      transfRecebidaQtd,
+      transfRecebidaValor,
+      transfEnviadaQtd,
+      desperdicioQtd,
+      estoqueFinal,
+    });
 
     return {
       estoqueInsumoId: id,
@@ -388,6 +399,7 @@ export async function montarFechamento(params: {
       custoMedioFinal,
       custoOrigemFinal,
       custoOrigemDetalheFinal,
+      valorMedio,
       consumoQtd,
       consumoValor,
     };

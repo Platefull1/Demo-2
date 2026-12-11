@@ -273,6 +273,7 @@ export function resolveCustoMedio(params: ResolveCustoMedioInput): ResolveCustoM
       quantidade: c.quantidade,
       valor: c.valor,
       cfop: c.cfop,
+      alertas: c.alertas,
     });
     if (!Number.isFinite(compra.quantidade) || !Number.isFinite(compra.valor)) continue;
     if (compra.quantidade === 0 && compra.valor === 0) continue;
@@ -311,6 +312,23 @@ export function resolveCustoMedio(params: ResolveCustoMedioInput): ResolveCustoM
       nComprasFatorPendente: nFator,
       nComprasIgnoradasNatureza: nIgnNatureza,
     };
+  }
+
+  // Só bonificação (qtd>0, valor 0): dilui no fechamento; no saldo herda o mês anterior.
+  const soBonusValorZero =
+    partes.length > 0 &&
+    partes.every((p) => p.valor === 0) &&
+    partes.some((p) => p.quantidade > 0);
+  if (soBonusValorZero) {
+    return herdarCustoLoja({
+      storeSlug: params.storeSlug,
+      competenciaAnterior: params.competenciaAnterior,
+      custoAnteriorLoja: params.custoAnteriorLoja,
+      motivoPendente: 'BONIFICACAO_OU_TROCA_SOMENTE',
+      detalhePend: 'Somente bonificação no mês (valor zero)',
+      nFator,
+      nIgnNatureza,
+    });
   }
 
   const media = mediaPonderadaCompras(partes);

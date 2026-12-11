@@ -68,6 +68,7 @@ export function valoresLancamentoCompra(params: {
     quantidade: params.quantidade,
     valor: params.valor,
     cfop: params.cfop,
+    alertas: params.alertas,
   });
   return {
     quantidade: assinada.quantidade,
@@ -76,26 +77,44 @@ export function valoresLancamentoCompra(params: {
   };
 }
 
+/**
+ * Compra no fechamento / média ponderada.
+ * - Devolução (CFOP 1xxx/2xxx): inverte sinal de qtd e valor.
+ * - Bonificação (CFOP 5910/6910 ou marca): qtd entra, valor = 0 (dilui a média).
+ */
 export function quantidadeEValorDeCompra(params: {
   quantidade: number;
   valor: number;
   cfop?: string | null;
+  alertas?: unknown;
 }): { quantidade: number; valor: number } {
-  if (!cfopDevolucao(params.cfop)) {
-    return { quantidade: params.quantidade, valor: params.valor };
+  if (cfopDevolucao(params.cfop)) {
+    return {
+      quantidade: -Math.abs(params.quantidade),
+      valor: -Math.abs(params.valor),
+    };
   }
-  return {
-    quantidade: -Math.abs(params.quantidade),
-    valor: -Math.abs(params.valor),
-  };
+  const natureza = naturezaDoItem({
+    cfop: params.cfop,
+    alertas: params.alertas,
+  });
+  if (natureza === 'BONIFICACAO') {
+    return { quantidade: params.quantidade, valor: 0 };
+  }
+  return { quantidade: params.quantidade, valor: params.valor };
 }
 
-/** Compra que não define o custo do saldo. Bonificação soma; devolução subtrai. */
+/**
+ * Compra excluída da média COMPRA_LOJA do saldo (resolveCustoMedio).
+ * Devolução/troca ficam de fora; bonificação entra com valor 0 via
+ * quantidadeEValorDeCompra (dilui), então NÃO é ignorada aqui.
+ */
 export function ignorarNoCustoDoSaldo(params: {
   cfop?: string | null;
   alertas?: unknown;
 }): boolean {
-  return naturezaDoItem(params) != null;
+  const nat = naturezaDoItem(params);
+  return nat === 'DEVOLUCAO' || nat === 'TROCA';
 }
 
 export function preservarMarcasManuais(alertas: unknown): string[] {

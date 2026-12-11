@@ -37,6 +37,7 @@ function linha(partial: Partial<LinhaFechamento> & Pick<LinhaFechamento, 'nome' 
     custoMedioFinal: partial.custoMedioFinal ?? 10,
     custoOrigemFinal: partial.custoOrigemFinal ?? 'NF',
     custoOrigemDetalheFinal: partial.custoOrigemDetalheFinal ?? null,
+    valorMedio: partial.valorMedio ?? partial.custoMedioFinal ?? 10,
     consumoQtd: partial.consumoQtd ?? 0,
     consumoValor: partial.consumoValor ?? 0,
   };
